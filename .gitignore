@@ -25,3 +25,8 @@ logs/
 throttle.ctrl
 pywikibot.lwp
 .vercel
+
+# Kept outside Git: the final WikiPortraits story PDF (Current Focus says keep it)
+# and the cache that scripts/wikipedia-portraits.js reads on every run.
+/output/pdf/wikiportraits-story.pdf
+/output/wikipedia-usage/cache/
