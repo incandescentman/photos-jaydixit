@@ -1,0 +1,22 @@
+{
+  "approved": "yes replace it. the old image has incorrect coloring",
+  "date": "2026-10-05T04:29:23.662Z",
+  "publicId": "highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02",
+  "before": {
+    "version": 1767680425,
+    "width": 2898,
+    "height": 3623,
+    "bytes": 2958650,
+    "sha1": "75442425111ce431da670823f0cce261e580a013"
+  },
+  "after": {
+    "version": 1791174561,
+    "width": 2400,
+    "height": 3000,
+    "bytes": 1591456,
+    "url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1791174561/highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+    "overwritten": true
+  },
+  "sourceSha1": "e4374f3449f3ff6795da8c7cab5162f96dfa47fa",
+  "invalidationRequested": true
+}

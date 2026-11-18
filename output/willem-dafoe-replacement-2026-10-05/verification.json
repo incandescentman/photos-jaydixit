@@ -1,0 +1,70 @@
+{
+  "cdn": [
+    {
+      "width": 480,
+      "matchesCorrected": true
+    },
+    {
+      "width": 960,
+      "matchesCorrected": true
+    },
+    {
+      "width": 1000,
+      "matchesCorrected": true
+    },
+    {
+      "width": 1440,
+      "matchesCorrected": true
+    },
+    {
+      "width": 2400,
+      "matchesCorrected": true
+    },
+    {
+      "width": 2898,
+      "matchesCorrected": true
+    }
+  ],
+  "browser": [
+    {
+      "viewport": {
+        "width": 1728,
+        "height": 1117
+      },
+      "attributes": {
+        "width": "2400",
+        "height": "3000",
+        "full": "https://res.cloudinary.com/dszpm7yps/image/upload/f_auto,q_auto,w_2400/highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02"
+      },
+      "image": [
+        {
+          "width": 2400,
+          "height": 3000,
+          "src": "https://res.cloudinary.com/dszpm7yps/image/upload/f_auto,q_auto,w_2400/highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02"
+        }
+      ],
+      "closed": true,
+      "errors": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "attributes": {
+        "width": "2400",
+        "height": "3000",
+        "full": "https://res.cloudinary.com/dszpm7yps/image/upload/f_auto,q_auto,w_2400/highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02"
+      },
+      "image": [
+        {
+          "width": 2400,
+          "height": 3000,
+          "src": "https://res.cloudinary.com/dszpm7yps/image/upload/f_auto,q_auto,w_2400/highlights/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02"
+        }
+      ],
+      "closed": true,
+      "errors": []
+    }
+  ]
+}

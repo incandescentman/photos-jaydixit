@@ -8,7 +8,7 @@ Jay approved the completed shallower-header prototype on 2026-09-10, as relayed 
 * Compare
 
 - Current homepage: [[http://localhost:4336/][http://localhost:4336/]].
-- Approved prototype: [[http://localhost:4336/experiments/home-header-clearance.html][http://localhost:4336/experiments/home-header-clearance.html]].
+- Approved prototype: home-header-clearance.html (deleted 2026-11-18).
 - Earlier halo-only 1728-pixel capture: [[file+emacs:/Users/jay/Dropbox/screenshots/photos-home-header-20260910-d1CTsN/nav-halo-1728.png][earlier header with halo]].
 - Approved prototype at 1728 by 1117: [[file+emacs:/Users/jay/Dropbox/screenshots/photos-home-header-20260910-d1CTsN/shallow-header-1728-1117.png][shallower header]].
 - Approved prototype at 3008 by 1692: [[file+emacs:/Users/jay/Dropbox/screenshots/photos-home-header-20260910-d1CTsN/shallow-header-3008-1692.png][preserved large-display header]].
@@ -35,7 +35,7 @@ Clearance is measured from the bottom of the navigation text's bounding rectangl
 
 Fourteen desktop/mobile viewport checks passed. Header branding and inline navigation remain vertically centered together; seals remain fully on screen. Photograph bounds matched the current homepage in the thirteen desktop cases checked. The phone header matches its previous capture pixel for pixel. PhotoSwipe opens the correct first image, advances, and closes with Escape at 1728 by 1117, 3008 by 1692, and 390 by 844. Keyboard focus and the seal hover passed at 1728 pixels. There were no page or console errors in the final checks. Full measurements are in [[file+emacs:/Users/jay/Dropbox/screenshots/photos-home-header-20260910-d1CTsN/shallow-header-measurements.json][the verification JSON]].
 
-The [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/experiments/home-header-clearance.html][HTML prototype]] was created as a snapshot of the then-current production-built homepage. At creation, removing its noindex meta tag and prototype stylesheet link restored that build byte for byte, including all photographs, prose, links, scripts, and 39 PhotoSwipe item markers. The treatment is isolated in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/experiments/home-header-clearance.css][the prototype stylesheet]], which passed Prettier. Both prototype files stay out of commits. The prototyping turn made no further changes to the canonical header or homepage source; the later approved promotion is recorded below.
+The HTML prototype (deleted 2026-11-18) was created as a snapshot of the then-current production-built homepage. At creation, removing its noindex meta tag and prototype stylesheet link restored that build byte for byte, including all photographs, prose, links, scripts, and 39 PhotoSwipe item markers. The treatment is isolated in the prototype stylesheet (deleted 2026-11-18), which passed Prettier. Both prototype files stay out of commits. The prototyping turn made no further changes to the canonical header or homepage source; the later approved promotion is recorded below.
 
 * Approved working-tree implementation — 2026-09-10
 
