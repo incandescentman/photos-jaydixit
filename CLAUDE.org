@@ -458,6 +458,7 @@ manifest.
 
 * Reading typography
 - 2026-09-23 — Jay approved 26px as the default and minimum for main Arno reading text, including phones. Captions, navigation, and metadata may remain smaller. This is a floor, not a cap. Preserve larger display treatments, including the About essay opening and quotation; About introductory text grows to 28px on larger desktops. Its essay body uses ~clamp(30px, 1.85vw, 34px)~ above 900px and 26px on phones; the local override lives in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/about.astro][about.astro]]. The shared rules live in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/global.css][global.css]].
+- 2026-11-26 — Exception, chosen by Jay from a phone side-by-side of 26, 22, and 20px: below 760px, the two bounce flash pages (cheat sheet and homework) set body text at 22px. At 26px a phone line held about five words and the 32px section headings barely stood above the body. The rule is in the 760px block of [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/bounce-flash.css][bounce-flash.css]]; the 26px floor still governs every other page.
 
 * Instruction Work Log
 ** 2026-11-09 — Galleries directory address

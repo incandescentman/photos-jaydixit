@@ -38,6 +38,27 @@ for (const m of rest.matchAll(
 	parent.children.push({ id: m[3], label });
 }
 if (toc.length < 2) throw new Error('Cheat sheet contents list found too few sections');
+
+// On phones the "At a glance" table stacks into one block per setup (bounce-flash.css), so each
+// body cell carries its column name from the table's header row as a data-label.
+const labelled = rest.replace(/<table>([\s\S]*?)<\/table>/g, (table, inner: string) => {
+	const head = inner.match(/<thead>([\s\S]*?)<\/thead>/);
+	if (!head) return table;
+	const names = [...head[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) =>
+		plain(m[1]).replace(/"/g, '&quot;'),
+	);
+	const labelledInner = inner.replace(/<tbody>([\s\S]*?)<\/tbody>/, (tbody) =>
+		tbody.replace(/<tr>([\s\S]*?)<\/tr>/g, (_row, cells: string) => {
+			let column = 0;
+			const out = cells.replace(/<(th|td)(\s[^>]*)?>/g, (tag, name: string, attrs = '') => {
+				const label = names[column++];
+				return name === 'td' && label ? `<td${attrs} data-label="${label}">` : tag;
+			});
+			return `<tr>${out}</tr>`;
+		}),
+	);
+	return `<table>${labelledInner}</table>`;
+});
 ---
 
 <MainLayout
@@ -91,7 +112,7 @@ if (toc.length < 2) throw new Error('Cheat sheet contents list found too few sec
 					))}
 				</ol>
 			</nav>
-			<div class="bfcs-wrap bfcs-body" set:html={rest} />
+			<div class="bfcs-wrap bfcs-body" set:html={labelled} />
 		</div>
 	</div>
 	<PhotoSwipeLightbox

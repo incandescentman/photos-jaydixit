@@ -539,14 +539,82 @@
 }
 
 @media (max-width: 760px) {
+	/* 22px on phones, an exception to the site's 26px reading floor that Jay chose on 2026-11-26:
+	   at 26px a phone line held about five words and the 32px section headings barely stood
+	   above the body. */
+	.bfcs {
+		font-size: 22px;
+	}
 	.bfcs h1 {
 		font-size: clamp(2.75rem, 12vw, 3.75rem);
+	}
+	/* "At a glance" stacks: one block per setup, each value beside its column name, which the
+	   cheat sheet page copies from the header row into data-label. */
+	.bfcs .table-wrap {
+		overflow-x: visible;
+	}
+	.bfcs table,
+	.bfcs tbody,
+	.bfcs tbody tr,
+	.bfcs tbody th {
+		display: block;
+	}
+	.bfcs table {
+		min-width: 0;
+	}
+	.bfcs thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		white-space: nowrap;
+	}
+	.bfcs tbody tr {
+		padding: 0.9rem 0;
+		border-bottom: 1px solid var(--hairline);
+	}
+	.bfcs tbody tr:first-child {
+		border-top: 1px solid var(--ink);
+	}
+	.bfcs tbody th,
+	.bfcs tbody td {
+		padding: 0;
+		border-bottom: 0;
+	}
+	.bfcs tbody th {
+		margin-bottom: 0.4rem;
+		white-space: normal;
+	}
+	.bfcs tbody td {
+		display: grid;
+		grid-template-columns: 7rem minmax(0, 1fr);
+		align-items: baseline;
+		gap: 0 0.75rem;
+	}
+	.bfcs tbody td::before {
+		content: attr(data-label);
+		font-family: var(--sans);
+		font-size: 0.78rem;
+		font-weight: 600;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--muted);
 	}
 	.bfcs .legend-figs {
 		grid-template-columns: 1fr;
 	}
 	.bfcs .setup {
 		padding: 1.1rem 1rem 1.2rem;
+	}
+	/* A long dial value ("Toward the column" on the homework page) wraps instead of pushing the
+	   readout past the screen's right edge. */
+	.bfcs .dial > div {
+		min-width: 0;
+	}
+	.bfcs .dial-value {
+		white-space: normal;
+		line-height: 1.1;
 	}
 	.bfcs .setup-figs figure {
 		width: 100%;
