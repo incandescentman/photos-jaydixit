@@ -1324,15 +1324,18 @@ const blogStructuredData = {
 		}
 	}
 
+	@media (max-width: 767px) {
+		:global(body.reading-face-arno[data-reading-face='arno'])
+			.blog-article:not(.blog-article--feature)
+			.article-content
+			:global(:is(p, li, blockquote)) {
+			font-size: 23px;
+		}
+	}
+
 	@media (max-width: 640px) {
 		.blog-title {
 			font-size: 3rem;
-		}
-
-		.blog-article:not(.blog-article--feature) .article-content :global(p),
-		.blog-article:not(.blog-article--feature) .article-content :global(li),
-		.blog-article:not(.blog-article--feature) .article-content :global(blockquote) {
-			font-size: 26px;
 		}
 
 		.article-content :global(.before-after-grid) {

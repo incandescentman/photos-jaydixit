@@ -148,19 +148,18 @@ if (mapped === 0 || body.includes('"img/'))
 		background-repeat: no-repeat;
 	}
 
-	/* Phones: tilt and swivel share one compact row, leaving the space to the photos. */
+	/* Keep both dials together when they fit. A long swivel value can take the next row. */
 	@media (max-width: 600px) {
 		.bfcs-homework .setup-top {
 			gap: 0.6rem;
 			padding-bottom: 0.8rem;
 		}
 		.bfcs-homework .readout {
-			flex-wrap: nowrap;
-			gap: 1rem;
+			gap: 0.6rem 1rem;
 		}
 		.bfcs-homework .dial {
 			gap: 0.4rem;
-			min-width: 0;
+			flex: 1 1 min-content;
 		}
 		.bfcs-homework .dial > div {
 			min-width: 0;

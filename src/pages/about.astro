@@ -745,12 +745,17 @@ const [issaFull, quoteFull] = await Promise.all([lightboxVariant(issaPhoto), lig
 			font-size: clamp(2.4rem, 11vw, 3.5rem);
 		}
 
-		.ed-lead p {
-			font-size: 1.3rem;
+		.ed-lead,
+		.ed-essay {
+			row-gap: 20px;
 		}
 
-		.ed-essay p {
-			font-size: 1.3rem;
+		:global(body.reading-face-arno[data-reading-face='arno'])
+			.ed.ed--about
+			:is(.ed-lead, .ed-essay)
+			p {
+			font-size: 23px;
+			margin-bottom: 0;
 		}
 
 		.ed-quote {
