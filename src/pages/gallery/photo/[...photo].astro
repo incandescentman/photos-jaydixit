@@ -1,5 +1,7 @@
 ---
 import { withRemotePhotos, remotePhotoForPath } from '../../../lib/remotePhotos';
+import ArtSpiegelmanCaption from '../../../components/ArtSpiegelmanCaption.astro';
+import ArtSpiegelmanCredit from '../../../components/ArtSpiegelmanCredit.astro';
 import Image from '../../../components/PortfolioImage.astro';
 import type { ImageMetadata } from 'astro:assets';
 import path from 'node:path';
@@ -15,7 +17,8 @@ import { photoSubjects } from '../../../lib/photoSubjects';
 import siteConfig from '../../../../site.config.mts';
 import {
 	buildCaptionAndTags,
-	formatPhrase,
+	galleryDisplayName,
+	getGalleryFileMetadata,
 	type GalleryTagsFile,
 } from '../../../lib/galleryMetadata';
 import { ogImageFromAsset, photoImageObject } from '../../../lib/seo';
@@ -58,13 +61,6 @@ const tagsByFolder = Object.entries(tagModules).reduce<TagsByFolder>((acc, [key,
 	acc[relativeFolder] = value;
 	return acc;
 }, {});
-
-function formatFolderName(folderSlug: string) {
-	return folderSlug
-		.split('/')
-		.map((part) => formatPhrase(part))
-		.join(' → ');
-}
 
 function toPhotoHref(folderSlug: string, file: string) {
 	const slug = file.replace(/\.[^/.]+$/, '');
@@ -244,8 +240,12 @@ const exifItems = [
 ].filter((item): item is { label: string; value: string } => Boolean(item.value));
 
 const siteUrl = Astro.site?.origin ?? siteConfig.siteUrl ?? 'https://photos.jaydixit.com';
-const displayName = formatFolderName(folderPath);
+const displayName = galleryDisplayName(folderPath);
+const folderSlugs = new Set(folderPath.split('/'));
+const editorialTags = remotePhoto?.tags ?? getGalleryFileMetadata(tagsByFolder[folderPath], currentPhoto.filename).tags;
+const displayTags = editorialTags.filter((tag) => !folderSlugs.has(tag.toLowerCase()));
 const pageTitle = currentPhoto.caption;
+const hasSpiegelmanCaption = folderPath === 'red-carpet/doc-nyc-2026-harvey-kurtzman' && photoSlug === 'art-spiegelman_doc-nyc_2026_06885';
 const creatorName =
 	(await embeddedCreator(photoFilePath, 'src/pages/gallery/photo/[...photo].astro')) ??
 	siteConfig.owner;
@@ -261,24 +261,10 @@ const [publication, attribution] = await Promise.all([
 		sourceDetailUrl: canonicalUrl,
 	}),
 ]);
-const folderSegments = folderPath.split('/').filter(Boolean);
-const galleryPaths = new Set(
-	Object.keys(imageModules).map((key) =>
-		key.replace('../../../gallery/photos/', '').split('/').slice(0, -1).join('/'),
-	),
-);
 const breadcrumbs = [
 	{ name: 'Home', url: '/' },
 	{ name: 'Galleries', url: '/galleries' },
-	...folderSegments.map((segment, index) => {
-		const folder = folderSegments.slice(0, index + 1).join('/');
-		return {
-			name: formatPhrase(segment),
-			url: galleryPaths.has(folder)
-				? `/gallery/${folder.split('/').map(encodeURIComponent).join('/')}`
-				: undefined,
-		};
-	}),
+	{ name: displayName, url: `/gallery/${folderPath}` },
 	{ name: currentPhoto.caption, url: currentPhoto.detailHref },
 ];
 
@@ -352,6 +338,7 @@ export const getStaticPaths = () => {
 	imageAlt={currentPhoto.caption}
 	ogImages={[socialCard]}
 	ogType="article"
+	useArnoPro={hasSpiegelmanCaption || undefined}
 	structuredData={[photoStructuredData, breadcrumbStructuredData]}
 >
 	<section class="py-16 pt-(--nav-clearance)">
@@ -362,7 +349,7 @@ export const getStaticPaths = () => {
 						breadcrumbs.map((crumb, index) => (
 							<li class="inline-flex items-center gap-2">
 								{index > 0 && <span aria-hidden="true">/</span>}
-								{index === breadcrumbs.length - 1 || !crumb.url ? (
+								{index === breadcrumbs.length - 1 ? (
 									<span class="text-gray-700">{crumb.name}</span>
 								) : (
 									<a href={crumb.url} class="hover:text-gray-900 hover:underline">
@@ -375,13 +362,7 @@ export const getStaticPaths = () => {
 				</ol>
 			</nav>
 
-			<nav class="mb-6 flex flex-wrap items-center gap-3 text-sm">
-				<a
-					href={`/gallery/${folderPath}`}
-					class="rounded-full border border-gray-300 px-3 py-1.5 hover:bg-gray-50"
-				>
-					Back to {displayName}
-				</a>
+			{(prevPhoto || nextPhoto) && <nav aria-label="Adjacent photographs" class="mb-6 flex flex-wrap items-center gap-3 text-sm">
 				{
 					prevPhoto && (
 						<a
@@ -402,11 +383,10 @@ export const getStaticPaths = () => {
 						</a>
 					)
 				}
-			</nav>
+			</nav>}
 
 			<header class="mb-8">
 				<h1 class="photo-caption text-3xl md:text-4xl mb-2">{currentPhoto.caption}</h1>
-				<p class="photo-credit">{displayName}</p>
 			</header>
 
 			<div class="overflow-hidden rounded-2xl bg-gray-100 shadow-sm" data-photo-detail-gallery>
@@ -441,6 +421,14 @@ export const getStaticPaths = () => {
 					/>
 				</a>
 			</div>
+			{
+				hasSpiegelmanCaption && (
+					<>
+						<ArtSpiegelmanCredit />
+						<div class="my-8"><ArtSpiegelmanCaption /></div>
+					</>
+				)
+			}
 			{
 				(subjects.length > 0 || publication) && (
 					<nav
@@ -484,15 +472,15 @@ export const getStaticPaths = () => {
 				)
 			}
 
-			<div class="mt-6 flex flex-wrap gap-2">
+			{displayTags.length > 0 && <div class="mt-6 flex flex-wrap gap-2">
 				{
-					currentPhoto.tags.map((tag) => (
+					displayTags.map((tag) => (
 						<span class="photo-credit inline-flex items-center rounded-full border border-gray-300 px-3 py-1">
 							{tag}
 						</span>
 					))
 				}
-			</div>
+			</div>}
 
 			<div class="mt-4">
 				<PhotoLikeButton photoId={`${folderPath}/${currentPhoto.slug}`} />

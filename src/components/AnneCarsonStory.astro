@@ -3,8 +3,13 @@ import { Image } from 'astro:assets';
 import carneyPost from '../assets/images/anne-carson/carney-facebook-photo-credit.png';
 
 // Jay's five paragraphs, supplied and approved for this page on October 10, 2026.
+const { homepage = false } = Astro.props as { homepage?: boolean };
+const homepageOpening =
+	'When Canadian poet Anne Carson won the Nobel Prize in Literature, the photos I took of her at the National Book Awards were featured in dozens of publications around the world, including Wikipedia, Princeton, Berkeley, The Conversation, and the official Nobel Prize website.';
 const paragraphs = [
-	'Since Anne Carson won the Nobel Prize in Literature, I’ve been happy to see that my photos of her have been featured in dozens of publications around the world, including Wikipedia, Princeton, Berkeley, The Conversation, and the official Nobel Prize website.',
+	homepage
+		? homepageOpening
+		: 'Since Anne Carson won the Nobel Prize in Literature, I’ve been happy to see that my photos of her have been featured in dozens of publications around the world, including Wikipedia, Princeton, Berkeley, The Conversation, and the official Nobel Prize website.',
 	'Canadian Prime Minister Mark Carney even used my photo in his official note congratulating her.',
 	'I took this portrait of her at the National Book Awards in New York City in 2024 as a volunteer with WikiPortraits (we photograph notable people for Wikipedia).',
 	'I also had the privilege of photographing the Nobel Prizes themselves in Stockholm and Oslo in 2024.',
@@ -29,60 +34,74 @@ const linkedNames =
 	/(WikiPortraits|Wikipedia|Princeton|Berkeley|The Conversation|official Nobel Prize website|Canadian Prime Minister Mark Carney)/;
 ---
 
-<div class="ed anne-carson-story">
+<div class:list={['ed anne-carson-story', { 'homepage-story': homepage }]}>
 	<div class="ed-essay">
 		{
-			paragraphs.map((paragraph, index) => (
-				<>
-					<p>
-						{index < 3
-							? paragraph
-									.split(linkedNames)
-									.map((part) =>
-										publicationLinks[part] ? (
-											<a class="editorial-link" href={publicationLinks[part]} set:text={part} />
-										) : (
-											part
-										),
-									)
-							: paragraph}
-					</p>
-					{index === 1 && (
-						<figure class="post-evidence">
-							<a
-								class="post-evidence-image"
-								href={carneyPost.src}
-								data-pswp-item="true"
-								data-pswp-width={carneyPost.width}
-								data-pswp-height={carneyPost.height}
-								data-pswp-caption="Prime Minister of Canada’s Facebook post — photo credit to Jay Dixit"
-								data-exhibition-story={publicationLinks['Canadian Prime Minister Mark Carney']}
-								data-exhibition-story-label="View Facebook post"
-								aria-label="Prime Minister of Canada’s Facebook post — view full size"
-							>
-								<Image
-									src={carneyPost}
-									alt="Screenshot of the Prime Minister of Canada’s Anne Carson post, including the credit: Photo by Jay Dixit used under CC BY-SA 4.0."
-									width={840}
-									widths={[420, 840, 1260, 1680, 2098]}
-									sizes="(min-width: 1680px) 780px, (min-width: 1000px) 47vw, calc(100vw - 48px)"
-									format="png"
-									loading="lazy"
-								/>
-							</a>
-						</figure>
-					)}
-				</>
-			))
+			paragraphs.map(
+				(paragraph, index) =>
+					(!homepage || [0, 1, 3].includes(index)) && (
+						<>
+							<p>
+								{index < 3
+									? paragraph
+											.split(linkedNames)
+											.map((part) =>
+												publicationLinks[part] ? (
+													<a class="editorial-link" href={publicationLinks[part]} set:text={part} />
+												) : (
+													part
+												),
+											)
+									: paragraph}
+							</p>
+							{index === 1 && (
+								<figure class="post-evidence">
+									<a
+										class="post-evidence-image"
+										href={carneyPost.src}
+										data-pswp-item="true"
+										data-pswp-width={carneyPost.width}
+										data-pswp-height={carneyPost.height}
+										data-pswp-caption="Prime Minister of Canada’s Facebook post — photo credit to Jay Dixit"
+										data-exhibition-story={publicationLinks['Canadian Prime Minister Mark Carney']}
+										data-exhibition-story-label="View Facebook post"
+										aria-label="Prime Minister of Canada’s Facebook post — view full size"
+									>
+										<Image
+											src={carneyPost}
+											alt="Screenshot of the Prime Minister of Canada’s Anne Carson post, including the credit: Photo by Jay Dixit used under CC BY-SA 4.0."
+											width={840}
+											widths={[420, 840, 1260, 1680, 2098]}
+											sizes={
+												homepage
+													? '(min-width: 1200px) 560px, (min-width: 821px) 44vw, calc(100vw - 48px)'
+													: '(min-width: 1680px) 780px, (min-width: 1000px) 47vw, calc(100vw - 48px)'
+											}
+											format="png"
+											loading="lazy"
+										/>
+									</a>
+								</figure>
+							)}
+						</>
+					),
+			)
 		}
 	</div>
 	<nav class="story-links" aria-label="Related photographs">
-		<a
-			class="editorial-link"
-			href="https://www.nobelprize.org/prizes/literature/2026/carson/photo-gallery/?gallery_style=page"
-			>Official Nobel Prize photo gallery &rarr;</a
+		{
+			!homepage && (
+				<a
+					class="editorial-link"
+					href="https://www.nobelprize.org/prizes/literature/2026/carson/photo-gallery/?gallery_style=page"
+				>
+					Official Nobel Prize photo gallery &rarr;
+				</a>
+			)
+		}
+		<a class={homepage ? 'profile-link' : 'editorial-link'} href="/nobel-2024/"
+			>My Nobel Prizes photographs, 2024 <span aria-hidden="true">→</span></a
 		>
-		<a class="editorial-link" href="/nobel-2024/">My Nobel Prizes photographs, 2024 &rarr;</a>
 	</nav>
 </div>
 
@@ -110,5 +129,12 @@ const linkedNames =
 		align-items: flex-start;
 		gap: 1rem;
 		margin-top: 2rem;
+	}
+	.homepage-story .ed-essay p {
+		margin: 0.9em 0 0;
+		font: 300 clamp(26px, 1.9vw, 32px) / 1.3 var(--serif);
+	}
+	.homepage-story .story-links {
+		margin-top: 0;
 	}
 </style>

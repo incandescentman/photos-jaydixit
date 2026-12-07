@@ -1,1 +1,19 @@
-[]
+[
+	{
+		"gallery": "red-carpet/doc-nyc-2026-harvey-kurtzman",
+		"filename": "art-spiegelman_doc-nyc_2026_06885.jpeg",
+		"publicId": "photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885",
+		"version": 1796632840,
+		"width": 1824,
+		"height": 2336,
+		"format": "jpg",
+		"sha256": "ac9e8055b269bf146fdab8a7bdf52390b40959179623e5b1cd54b6d3a8564dbb",
+		"caption": "Art Spiegelman at the DOC NYC premiere of The Mad World of Harvey Kurtzman in 2026.",
+		"tags": ["Art Spiegelman", "DOC NYC", "The Mad World of Harvey Kurtzman", "2026"],
+		"embedded": {
+			"dc": {},
+			"xmpRights": {}
+		},
+		"exif": {}
+	}
+]

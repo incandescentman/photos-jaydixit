@@ -29,6 +29,13 @@
 		"wikipedia": "https://en.wikipedia.org/wiki/Anne_Carson"
 	},
 	{
+		"slug": "art-spiegelman",
+		"name": "Art Spiegelman",
+		"match": ["art-spiegelman"],
+		"featuredPhotoSlug": "art-spiegelman_doc-nyc_2026_06885",
+		"wikipedia": "https://en.wikipedia.org/wiki/Art_Spiegelman"
+	},
+	{
 		"slug": "ben-jackson",
 		"name": "Ben Jackson",
 		"seoTitle": "Ben Jackson Photos",

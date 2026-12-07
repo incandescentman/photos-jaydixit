@@ -1,0 +1,56 @@
+---
+import post from '../data/art-spiegelman-instagram.json';
+
+const websiteCaption = post.caption.replace(
+	/^What an honor to take\b/,
+	'I felt profoundly honored to take',
+);
+
+const mentions: Record<string, { name: string; href: string }> = {
+	'@Wikipedia': { name: 'Wikipedia', href: 'https://en.wikipedia.org/wiki/Art_Spiegelman' },
+	'@docnycfest': {
+		name: 'DOC NYC',
+		href: 'https://www.docnyc.net/film/the-mad-world-of-harvey-kurtzman/',
+	},
+	'@jaydixit': { name: 'Jay Dixit', href: 'https://jaydixit.com/about' },
+	'@WikiPortraits': { name: 'WikiPortraits', href: 'https://www.wikiportraits.org/' },
+};
+---
+
+<div class="spiegelman-caption" data-person-story>
+	{
+		websiteCaption
+			.trim()
+			.split(/\n\s*\n/)
+			.map((paragraph) => (
+				<p>
+					{paragraph
+						.trim()
+						.split(/(@\w+)/)
+						.map((part) => {
+							const mention = mentions[part];
+							return mention ? (
+								<a class="editorial-link" href={mention.href}>
+									{mention.name}
+								</a>
+							) : (
+								part
+							);
+						})}
+				</p>
+			))
+	}
+	<a class="editorial-link text-base" href={post.permalink}>Original Instagram post</a>
+</div>
+
+<style>
+	.spiegelman-caption {
+		max-width: 60ch;
+		font-family: var(--arno-text);
+		font-size: clamp(26px, 1.85vw, 32px);
+		line-height: 1.45;
+	}
+	.spiegelman-caption p {
+		margin: 0 0 1em;
+	}
+</style>

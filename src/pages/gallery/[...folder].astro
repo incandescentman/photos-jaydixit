@@ -7,11 +7,12 @@ import MainLayout from '../../layouts/MainLayout.astro';
 import PhotoComments from '../../components/PhotoComments.astro';
 import SocialShare from '../../components/SocialShare.astro';
 import PhotoLikeButton from '../../components/PhotoLikeButton.astro';
+import ArtSpiegelmanCredit from '../../components/ArtSpiegelmanCredit.astro';
 import siteConfig from '../../../site.config.mts';
 import { embeddedAttribution, embeddedCreator } from '../../lib/embeddedAttribution';
 import { photoPublication } from '../../lib/photoPublication';
 import { photoSubjects } from '../../lib/photoSubjects';
-import { buildCaptionAndTags, formatPhrase, type GalleryTagsFile } from '../../lib/galleryMetadata';
+import { buildCaptionAndTags, galleryDisplayName, formatPhrase, type GalleryTagsFile } from '../../lib/galleryMetadata';
 import { dimensionsOf } from '../../lib/image-variants';
 import { ogImageFromAsset, photographer, photoImageObject } from '../../lib/seo';
 import gallerySeo from '../../data/gallery-seo.json';
@@ -136,7 +137,7 @@ if (images.length === 0) {
 const allTags = [...new Set(images.flatMap((img) => img.tags))];
 
 // Keep the taxonomy in the breadcrumb while presenting a clean collection title.
-const displayName = formatPhrase(folderPath.split('/').at(-1) ?? folderPath);
+const displayName = galleryDisplayName(folderPath);
 
 const siteUrl = Astro.site?.origin ?? siteConfig.siteUrl ?? 'https://photos.jaydixit.com';
 const galleryUrl = `/gallery/${folderPath}`;
@@ -165,7 +166,7 @@ const breadcrumbs = [
 	...folderSegments.map((segment, index) => {
 		const folder = folderSegments.slice(0, index + 1).join('/');
 		return {
-			name: formatPhrase(segment),
+			name: index === folderSegments.length - 1 ? displayName : formatPhrase(segment),
 			url: galleryPaths.has(folder)
 				? `/gallery/${folder.split('/').map(encodeURIComponent).join('/')}`
 				: undefined,
@@ -385,6 +386,9 @@ export const getStaticPaths = () => {
 								</a>
 								<footer class="gallery-photo-meta">
 									<p>{image.caption}</p>
+									{image.filename === 'art-spiegelman_doc-nyc_2026_06885.jpeg' && (
+										<ArtSpiegelmanCredit />
+									)}
 									<div class="gallery-photo-actions">
 										<a
 											class="photo-detail-link"

@@ -10,6 +10,22 @@ import HomepageClosing from '../components/HomepageClosing.astro';
 import IssaRaeSequence from '../components/IssaRaeSequence.astro';
 import MainLayout from '../layouts/MainLayout.astro';
 import PortfolioHeader from '../components/PortfolioHeader.astro';
+import HomepagePortraitStory from '../components/HomepagePortraitStory.astro';
+import AnneCarsonReuse from '../components/AnneCarsonReuse.astro';
+import AnneCarsonStory from '../components/AnneCarsonStory.astro';
+import carsonPhoto from '../gallery/photos/events/national-book-awards/anne-carson_national-book-awards_2024.jpg';
+import ArtSpiegelmanCredit from '../components/ArtSpiegelmanCredit.astro';
+import type { ImageMetadata } from 'astro:assets';
+import { withRemotePhotos } from '../lib/remotePhotos';
+
+const spiegelmanFile = '../gallery/photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885.jpeg';
+const spiegelmanImages = withRemotePhotos(
+	import.meta.glob<{ default: ImageMetadata }>('../gallery/photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885.jpeg', { eager: true }),
+	'../gallery/photos/',
+);
+const spiegelmanPhoto = spiegelmanImages[spiegelmanFile]?.default;
+const spiegelmanExcerpt = 'When I photographed Art Spiegelman at the DOC NYC film festival, I was amused to see that instead of just smiling for the camera, he spent the whole time pulling on his vape and blowing plumes of vapor at the lens.';
+const exploreHref = spiegelmanPhoto ? '#art-spiegelman' : '#selected-portraits';
 
 type HomepageImage = {
 	filename: string;
@@ -402,14 +418,28 @@ const description =
 
 			<div class="hero-footer" data-reveal>
 				<span>Selected portraits</span>
-				<a href="#selected-portraits">Scroll to explore <i aria-hidden="true">↓</i></a>
+				<a href={exploreHref}>Scroll to explore <i aria-hidden="true">↓</i></a>
 			</div>
 
-			<a class="scroll-cue" href="#selected-portraits" data-scroll-cue>
+			<a class="scroll-cue" href={exploreHref} data-scroll-cue>
 				<span>Scroll</span>
 				<i aria-hidden="true">↓</i>
 			</a>
 		</section>
+
+		{spiegelmanPhoto && (
+			<HomepagePortraitStory
+				slug="art-spiegelman"
+				name="Art Spiegelman"
+				event="DOC NYC 2026"
+				photo={spiegelmanPhoto}
+				alt="Art Spiegelman in a fedora, blowing vapor toward the camera"
+				caption="Art Spiegelman at DOC NYC, 2026"
+				excerpt={spiegelmanExcerpt}
+			>
+				<ArtSpiegelmanCredit />
+			</HomepagePortraitStory>
+		)}
 
 		<section
 			class="editorial-profile"
@@ -467,6 +497,20 @@ const description =
 		</section>
 
 		<IssaRaeSequence />
+
+		<HomepagePortraitStory
+			slug="anne-carson"
+			name="Anne Carson"
+			event="Nobel Prize in Literature 2026"
+			photo={carsonPhoto}
+			alt="Anne Carson at the 2024 National Book Awards"
+			caption="Anne Carson at the 2024 National Book Awards"
+			photoRight
+		>
+			<p class="photo-credit mt-2">National Book Awards, 2024</p>
+			<AnneCarsonReuse />
+			<AnneCarsonStory slot="copy" homepage />
+		</HomepagePortraitStory>
 
 		<section class="portrait-section" id="selected-portraits" aria-labelledby="portraits-title">
 			<header class="section-header">

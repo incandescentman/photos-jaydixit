@@ -1,5 +1,6 @@
 ---
 import { withRemotePhotos } from '../../lib/remotePhotos';
+import ArtSpiegelmanCaption from '../../components/ArtSpiegelmanCaption.astro';
 import Image from '../../components/PortfolioImage.astro';
 import { getImage } from '../../lib/portfolioImage';
 import type { ImageMetadata } from 'astro:assets';
@@ -9,6 +10,7 @@ import AnneCarsonStory from '../../components/AnneCarsonStory.astro';
 import AnneCarsonReuse from '../../components/AnneCarsonReuse.astro';
 import FrancesHaugenStory from '../../components/FrancesHaugenStory.astro';
 import NobelPortraitStory from '../../components/NobelPortraitStory.astro';
+import ArtSpiegelmanCredit from '../../components/ArtSpiegelmanCredit.astro';
 import PhotoReuseLinks from '../../components/PhotoReuseLinks.astro';
 import { nobelPortraitStories } from '../../data/nobel-story';
 import siteConfig from '../../../site.config.mts';
@@ -18,7 +20,7 @@ import { cldUrl, cldSrcset } from '../../lib/cloudinary';
 import { photoPublication } from '../../lib/photoPublication';
 import { images as homepageImages } from '../../data/homepage-images.js';
 import { embeddedAttribution, embeddedCreator } from '../../lib/embeddedAttribution';
-import { buildCaptionAndTags, formatPhrase, type GalleryTagsFile } from '../../lib/galleryMetadata';
+import { buildCaptionAndTags, type GalleryTagsFile } from '../../lib/galleryMetadata';
 import { lightboxVariant } from '../../lib/image-variants';
 import { ogImageFromAsset, photographer, photoImageObject } from '../../lib/seo';
 
@@ -138,7 +140,6 @@ type PhotoEntry = {
 	folder: string;
 	slug: string;
 	caption: string;
-	galleryName: string;
 	moduleKey: string;
 	detailHref: string | null;
 	source: keyof typeof sourcePriority;
@@ -173,17 +174,6 @@ function collectMatchingPhotos(
 					: captionByFilename.get(filename)) ??
 				galleryCaption ??
 				buildCaptionAndTags(filename, folder, undefined, personData.name).caption;
-			const galleryName =
-				source === 'sequence'
-					? 'Toronto International Film Festival'
-					: source === 'highlights'
-						? 'Highlights'
-						: source === 'wikiportraits'
-							? 'WikiPortraits'
-							: folder
-									.split('/')
-									.map((part) => formatPhrase(part))
-									.join(' / ');
 
 			return {
 				metadata,
@@ -191,7 +181,6 @@ function collectMatchingPhotos(
 				folder,
 				slug,
 				caption,
-				galleryName,
 				moduleKey: key,
 				detailHref: source === 'gallery' ? toPhotoHref(folder, filename) : null,
 				source,
@@ -272,7 +261,6 @@ const remotePhotos = publishedPortraits
 		metadata: undefined,
 		folder: '',
 		slug: photo.filename.replace(/\.[^/.]+$/, ''),
-		galleryName: photo.publishedOn === '/' ? 'Highlights' : 'Toronto International Film Festival',
 		detailHref: null,
 		source: 'published' as const,
 		thumbnailSrc: cldUrl(photo.publicId, 160),
@@ -302,8 +290,9 @@ const siteUrl = Astro.site?.origin ?? siteConfig.siteUrl ?? 'https://photos.jayd
 const canonicalUrl = new URL(`/red-carpet/${personData.slug}`, siteUrl).toString();
 const hasStory = personData.slug === 'anne-carson';
 const hasFrancesStory = personData.slug === 'frances-haugen';
+const hasSpiegelmanCaption = personData.slug === 'art-spiegelman' && hasFeaturedPhoto;
 const hasNobelStory = Boolean(nobelPortraitStories[personData.slug]);
-const hasPortraitEssay = hasFrancesStory || hasNobelStory;
+const hasPortraitEssay = hasFrancesStory || hasNobelStory || hasSpiegelmanCaption;
 const pageTitle = personData.seoTitle ?? `${personData.name} Photos`;
 const pageDescription =
 	personData.seoDescription ?? `Photographs of ${personData.name} by ${siteConfig.owner}.`;
@@ -311,13 +300,9 @@ const pageDescription =
 // a resized copy before it is written.
 const firstPhoto = photos[0];
 const sharedCaption =
-	(photos.length > 1 || hasNobelStory) &&
+	(photos.length > 1 || hasNobelStory || hasSpiegelmanCaption) &&
 	photos.every((photo) => photo.caption === firstPhoto.caption)
 		? firstPhoto.caption
-		: undefined;
-const sharedGalleryName =
-	sharedCaption && photos.every((photo) => photo.galleryName === firstPhoto.galleryName)
-		? firstPhoto.galleryName
 		: undefined;
 const socialCard = firstPhoto.metadata
 	? await ogImageFromAsset(firstPhoto.metadata, `Portrait of ${personData.name}`)
@@ -514,9 +499,6 @@ export function getStaticPaths() {
 					sharedCaption && !hasPortraitEssay && (
 						<div class="mb-8 text-center" data-person-shared-caption>
 							<p class="text-base font-medium text-gray-800">{sharedCaption}</p>
-							{sharedGalleryName && !hasFeaturedPhoto && (
-								<p class="photo-credit mt-1">{sharedGalleryName}</p>
-							)}
 						</div>
 					)
 				}
@@ -526,6 +508,7 @@ export function getStaticPaths() {
 				hasPortraitEssay && (
 					<article class="person-essay" aria-label={`Photographing ${personData.name}`}>
 						{hasFrancesStory && <FrancesHaugenStory />}
+						{hasSpiegelmanCaption && <ArtSpiegelmanCaption />}
 						{hasNobelStory && (
 							<NobelPortraitStory personSlug={personData.slug} wikipedia={personData.wikipedia} />
 						)}
@@ -560,7 +543,6 @@ export function getStaticPaths() {
 									data-pswp-width={photo.lightboxWidth}
 									data-pswp-height={photo.lightboxHeight}
 									data-pswp-caption={photo.caption}
-									data-exhibition-details={photo.detailHref ?? undefined}
 									data-exhibition-person={canonicalUrl}
 									data-exhibition-person-label={personData.name}
 									data-exhibition-gallery={
@@ -635,6 +617,7 @@ export function getStaticPaths() {
 											{sharedCaption}
 										</p>
 									)}
+									{hasSpiegelmanCaption && index === 0 && <ArtSpiegelmanCredit />}
 									{hasFrancesStory && index === 0 && (
 										<p class="photo-credit mt-1">
 											Photo by{' '}
@@ -648,9 +631,6 @@ export function getStaticPaths() {
 											{photo.caption}
 										</p>
 									)}
-									{!sharedGalleryName && !hasNobelStory && (
-										<p class="photo-credit mt-0.5">{photo.galleryName}</p>
-									)}
 									{hasNobelStory && (
 										<PhotoReuseLinks
 											creatorName={photo.creatorName}
@@ -658,11 +638,6 @@ export function getStaticPaths() {
 										/>
 									)}
 									{hasStory && <AnneCarsonReuse />}
-									{photo.detailHref && (
-										<a href={photo.detailHref} class="editorial-link mt-2 inline-block text-sm">
-											Details
-										</a>
-									)}
 								</div>
 							</div>
 						))

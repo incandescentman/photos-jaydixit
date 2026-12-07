@@ -1,4 +1,5 @@
 import { remotePhotos } from './remotePhotos';
+import people from '../data/people.json';
 
 export type GalleryFileOverride = {
 	title?: string;
@@ -62,6 +63,11 @@ export function getGalleryFileMetadata(tagsFile: GalleryTagsFile | undefined, fi
 }
 
 const MINOR_WORDS = new Set(['a', 'an', 'and', 'at', 'for', 'in', 'of', 'on', 'the', 'to', 'with']);
+const namesBySubject = new Map(
+	people.flatMap((person) =>
+		person.match.map((alias) => [alias.toLowerCase(), person.name] as const),
+	),
+);
 
 function formatWord(word: string) {
 	const normalized = word.toLowerCase();
@@ -81,8 +87,26 @@ export function formatPhrase(value: string) {
 	return value
 		.split(/[\s-]+/)
 		.filter(Boolean)
-		.map((word, index) => (index > 0 && MINOR_WORDS.has(word.toLowerCase()) ? word.toLowerCase() : formatWord(word)))
+		.map((word, index) =>
+			index > 0 && MINOR_WORDS.has(word.toLowerCase()) ? word.toLowerCase() : formatWord(word),
+		)
 		.join(' ');
+}
+
+const galleryNames: Record<string, string> = {
+	'events/international-journalism-festival-2024': '2024 International Journalism Festival',
+	'events/moca-gala-2023': '2023 Museum of Chinese in America Gala',
+	'events/nfg-collective-pianos-2026': 'NFG Collective at Pianos',
+	'events/nobel': 'Nobel Prize Portraits',
+	'events/nobel-prizes-2024': '2024 Nobel Prizes',
+	'events/olive-gymnopedie-2025': 'Olive at Gymnopedie',
+	'red-carpet/doc-nyc-2026-harvey-kurtzman': 'The Mad World of Harvey Kurtzman at DOC NYC',
+	'red-carpet/sundance': 'Sundance Film Festival',
+	'red-carpet/tiff': 'Toronto International Film Festival',
+};
+
+export function galleryDisplayName(folder: string) {
+	return galleryNames[folder] ?? formatPhrase(folder.split('/').at(-1) ?? folder);
 }
 
 export function buildCaptionAndTags(
@@ -95,14 +119,19 @@ export function buildCaptionAndTags(
 		(photo) => photo.gallery === folderSlug && photo.filename === filename,
 	);
 	if (remote) return { caption: remote.caption, tags: [...remote.tags] };
-	const baseName = filename.replace(/\.[^/.]+$/, '');
+	// Published filenames can end in a capture year followed by a camera frame number.
+	const baseName = filename.replace(/\.[^/.]+$/, '').replace(/(_(?:19|20)\d{2})_\d{5}$/, '$1');
 	const parts = baseName.split('_');
 	let subject = subjectName ?? '';
 	let event = '';
 	let year = '';
 
 	if (!subject && parts.length > 0) {
-		subject = formatPhrase(parts[0]);
+		const key = parts[0].toLowerCase();
+		subject =
+			namesBySubject.get(key) ??
+			namesBySubject.get(key.replace(/-\d+$/, '')) ??
+			formatPhrase(parts[0]);
 	}
 
 	if (parts.length > 1) {

@@ -1,0 +1,180 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-07T07:55:59.095Z",
+	"approved_at": "2026-12-07T08:40:38.935771+00:00",
+	"approval_note": "Approved Cloudinary portfolio upload of the smoke edit, rated great and a favorite, and homepage story placement. No Commons upload or push.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-11-13_mad-world-of-Harvey-Kurtzman",
+		"gallery": "red-carpet/doc-nyc-2026-harvey-kurtzman",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 1,
+		"ready_count": 1
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-11-13_mad-world-of-Harvey-Kurtzman/art-spiegelman-smoke-edit.jpeg",
+			"relative_path": "art-spiegelman-smoke-edit.jpeg",
+			"asset_id": "74f2c2d7e65ff5d73346aafb3104e6b0",
+			"sha256": "ac9e8055b269bf146fdab8a7bdf52390b40959179623e5b1cd54b6d3a8564dbb",
+			"file_size": 3176319,
+			"metadata": {
+				"people": [
+					"Art Spiegelman"
+				],
+				"title": "Art Spiegelman at the DOC NYC premiere of The Mad World of Harvey Kurtzman, 2026",
+				"caption": "Art Spiegelman at the DOC NYC premiere of The Mad World of Harvey Kurtzman in 2026.",
+				"event": "DOC NYC North American premiere of The Mad World of Harvey Kurtzman",
+				"keywords": [
+					"Art Spiegelman",
+					"DOC NYC",
+					"The Mad World of Harvey Kurtzman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-11-13",
+				"event_date": "2026-11-13",
+				"date": "2026-11-13",
+				"camera": {}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "great",
+				"favorite": true,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Smoke edit selected for the homepage portrait story. The Wikipedia version of frame 06885 is a separate asset."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": true,
+					"delivery": "cloudinary",
+					"gallery": "red-carpet/doc-nyc-2026-harvey-kurtzman",
+					"filename": "art-spiegelman_doc-nyc_2026_06885.jpeg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885.jpeg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - ac9e8055.jpeg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-12-05\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "art-spiegelman_doc-nyc_2026_06885.jpeg",
+					"size": "portrait",
+					"caption": "Art Spiegelman at the DOC NYC premiere of The Mad World of Harvey Kurtzman, 2026",
+					"public_id": "highlights/art-spiegelman_doc-nyc_2026_06885"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796632840,
+					"width": 1824,
+					"height": 2336,
+					"format": "jpg",
+					"public_id": "photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796632840/photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885.jpg",
+					"verified_at": "2026-12-07T08:40:41.728Z",
+					"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-11-13_mad-world-of-Harvey-Kurtzman/art-spiegelman-smoke-edit.jpeg",
+					"source_sha256": "ac9e8055b269bf146fdab8a7bdf52390b40959179623e5b1cd54b6d3a8564dbb"
+				},
+				"portfolio": {
+					"status": "registered",
+					"public_id": "photos/red-carpet/doc-nyc-2026-harvey-kurtzman/art-spiegelman_doc-nyc_2026_06885",
+					"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-11-13_mad-world-of-Harvey-Kurtzman/art-spiegelman-smoke-edit.jpeg",
+					"source_sha256": "ac9e8055b269bf146fdab8a7bdf52390b40959179623e5b1cd54b6d3a8564dbb",
+					"verified_at": "2026-12-07T08:40:41.921Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 1824,
+				"height": 2336,
+				"long_edge": 2336,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"instagram": {
+				"permalink": "https://www.instagram.com/jaydixit/p/DfxQwmVlSL_/",
+				"caption": "What an honor to take @Wikipedia’s portrait of legendary cartoonist Art Spiegelman, an artist I’ve admired for years. \n\nSpiegelman is the author of Maus, the Pulitzer Prize-winning Holocaust memoir in which Jews, once portrayed in Nazi propaganda as “vermin,” are drawn as terrified mice — as he put it, “turning this notion of the subhuman back on itself and letting these mice stand on their hind legs and insist on their humanity.” \n\nThe book also tells Spiegelman’s own story about his tortured relationship with his father — and his efforts, after years of conflict and estrangement, to understand and connect with his father by interviewing him about how he survived the camps at Auschwitz. Maus is widely seen as the greatest graphic novel ever written, a landmark of Holocaust literature and a masterpiece of visual storytelling that instantly redefined the possibilities of the comic book medium.\n\nWhat an honor, then, to photograph Mr. Spiegelman at the North American premiere of The Mad World of Harvey Kurtzman at @docnycfest. My mind is still blown that I got to meet him. \n\nAs I shot my first few frames, I was amused to see that instead of just smiling for the camera, he spent the whole time pulling on his vape and blowing plumes of vapor at the lens. \n\nAt first I figured he was just being playful, having fun with the camera, which of course he was. Then I remembered that in Maus, he consistently depicts himself with a cigarette dangling from his lips. He even signs books with a little drawing of a mouse with a cigarette hanging from its lips, his signature arising out of the smoke.\n\nSmoke is also a recurring theme in Maus. There’s even a panel where the smoke from a crematorium at Auschwitz commingles with the smoke from his own cigarette. \n\nSo smoking is part of how Spiegelman sees himself, or at least how he draws himself. Maybe it’s fitting that his Wikipedia portrait depicts him the way he’s always depicted himself — with a cloud of smoke coming out of his mouth.\n\n📸 @jaydixit for @WikiPortraits"
+			},
+			"inventory_id": "09df50ac-9b15-4c34-b0fc-6053cc1d253a"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-07T08:40:39.079Z",
+				"completed_at": "2026-12-07T08:40:39.704Z"
+			},
+			"portfolio": {
+				"status": "complete",
+				"started_at": "2026-12-07T08:40:39.706Z",
+				"completed_at": "2026-12-07T08:40:39.713Z"
+			},
+			"commons": {
+				"status": "skipped",
+				"completed_at": "2026-12-07T08:40:39.715Z"
+			},
+			"cloudinary": {
+				"status": "complete",
+				"started_at": "2026-12-07T08:40:39.716Z",
+				"completed_at": "2026-12-07T08:40:41.849Z"
+			},
+			"remote-portfolio": {
+				"status": "complete",
+				"started_at": "2026-12-07T08:40:41.850Z",
+				"completed_at": "2026-12-07T08:40:41.923Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-07T08:40:41.923Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-07T08:40:41.923Z"
+			},
+			"inventory-commons": {
+				"status": "skipped",
+				"completed_at": "2026-12-07T08:40:41.923Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-07T08:40:41.924Z",
+				"completed_at": "2026-12-07T08:40:43.014Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-07T08:40:43.015Z"
+}
