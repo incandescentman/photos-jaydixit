@@ -87,7 +87,9 @@ Internal experiment URLs are disposable review surfaces. When an experiment is p
 
 The former Packery homepage is preserved for reference in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/photo-wall.astro][📄 /Users/jay/Dropbox/github/photos-jaydixit/src/pages/photo-wall.astro]] at ~/photo-wall/~. It is noindexed and intentionally absent from public navigation.
 
-The abstract red-carpet mark from the business-card source is available as the reusable transparent website asset [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/brand/red-carpet-seal.svg][📄 /Users/jay/Dropbox/github/photos-jaydixit/public/brand/red-carpet-seal.svg]]. As of 2026-09-09, the shared [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/components/PortfolioHeader.astro][PortfolioHeader]] uses this seal beside the wordmark throughout the site. Desktop and compact navigation share one link list; the opaque menu is available through 1500px and closes on Escape or an outside click.
+The current [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/brand/red-carpet-seal.svg][Jay Dixit Photos logo]] depicts a red carpet. The reusable transparent SVG comes from the business-card artwork, and the shared [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/components/PortfolioHeader.astro][PortfolioHeader]] has used it beside the wordmark throughout the site since 2026-09-09. The [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/jaydixit-photos-logo.png][circular Cannes illustration of Jay taking photos]] is the older logo. Jay confirmed the distinction on 2026-12-07.
+
+Desktop and compact navigation share one link list. The opaque menu is available through 1500px and closes on Escape or an outside click.
 
 * Start Here
 
