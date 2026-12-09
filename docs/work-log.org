@@ -1,6 +1,14 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-09 - Expand the Sundance Film Festival album
+
+The [[file:../src/content/albums/sundance-film-festival.json][Sundance album]] includes Jay’s 2025 Bubble & Squeak photographs from Wikimedia Commons and retains the two matching Cloudinary portraits as the first two photographs. The prior album also included an SXSW photograph of Conan O’Brien and a TIFF photograph of Kaia Gerber and Cory Michael Smith. Both were removed from this album. The [[file:../src/components/Gallery.astro][album renderer]] uses Commons thumbnails and originals alongside its existing Cloudinary delivery and carries the fixed header’s clearance into album pages.
+
+* 2026-12-09 - Add the yearly view count to My Photos on Wikipedia
+
+The opening paragraph of [[file:../src/pages/wikipedia.astro][My Photos on Wikipedia]] ends with a sentence Jay approved: his photos on Wikipedia have been viewed more than 175 million times in the past year alone. The figure is 175,113,792 article pageviews from August 2025 through July 2026 and is written into the page by hand, so it needs a recount before it is updated.
+
 * 2026-09-06 - Keep contact-form senders on the page with an inline confirmation
 
 ** Changed

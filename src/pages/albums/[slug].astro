@@ -9,31 +9,49 @@ const entry = await getEntry('albums', String(slug));
 const album = entry?.data;
 
 if (!album) {
-  return Astro.redirect('/404');
+	return Astro.redirect('/404');
 }
 
 const albumDescriptions: Record<string, string> = {
-  'sundance-film-festival':
-    'Jay Dixit photographs Steven Yeun, Dave Franco, Conan O’Brien, and other film figures at Sundance in 2024 and 2025.',
-  'sxsw-2024':
-    'Photographs of Judd Apatow, Conan O’Brien, Nick Kroll, Ron Livingston, and other performers at SXSW 2024 by Jay Dixit.',
-  'tiff-2024':
-    'Red carpet portraits of Vanessa Kirby, Sydney Sweeney, Ana de Armas, and other actors at the 2024 Toronto International Film Festival by Jay Dixit.',
+	'sxsw-2024':
+		'Photographs of Judd Apatow, Conan O’Brien, Nick Kroll, Ron Livingston, and other performers at SXSW 2024 by Jay Dixit.',
+	'tiff-2024':
+		'Red carpet portraits of Vanessa Kirby, Sydney Sweeney, Ana de Armas, and other actors at the 2024 Toronto International Film Festival by Jay Dixit.',
 };
-const pageDescription = albumDescriptions[String(slug)] ?? `Photographs from ${album.title} by Jay Dixit.`;
-const coverImage = album.coverPublicId ? cldUrl(album.coverPublicId, 1200) : undefined;
+const pageDescription =
+	albumDescriptions[String(slug)] ?? `Photographs from ${album.title} by Jay Dixit.`;
+const coverWidth = 1200;
+const coverImage = album.coverPublicId
+	? cldUrl(`f_jpg/${album.coverPublicId}.jpg`, coverWidth)
+	: undefined;
+const coverPhoto = album.photos.find(
+	(photo) => 'publicId' in photo && photo.publicId === album.coverPublicId,
+);
+const ogImages =
+	coverImage && coverPhoto?.width && coverPhoto.height
+		? [
+				{
+					url: coverImage,
+					alt: coverPhoto.alt,
+					type: 'image/jpeg',
+					width: coverWidth,
+					height: Math.round((coverWidth * coverPhoto.height) / coverPhoto.width),
+				},
+			]
+		: undefined;
 
 export const getStaticPaths = async () => {
-  const albums = (await getCollection('albums')).filter((album) => !album.data.draft);
-  return albums.map((a) => ({ params: { slug: a.id } }));
+	const albums = (await getCollection('albums')).filter((album) => !album.data.draft);
+	return albums.map((a) => ({ params: { slug: a.id } }));
 };
 ---
 
 <MainLayout
-  title={album.title}
-  description={pageDescription}
-  image={coverImage}
-  imageAlt={album.photos[0]?.alt}
+	title={album.title}
+	description={pageDescription}
+	image={coverImage}
+	imageAlt={album.photos[0]?.alt}
+	ogImages={ogImages}
 >
-  <Gallery album={album} />
+	<Gallery album={album} />
 </MainLayout>

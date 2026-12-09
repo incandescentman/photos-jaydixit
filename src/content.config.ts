@@ -30,12 +30,20 @@ const albums = defineCollection({
     coverPublicId: z.string().optional(),
     tags: z.array(z.string()).optional(),
     photos: z.array(
-      z.object({
-        publicId: z.string(),
-        alt: z.string().default(''),
-        width: z.number().optional(),
-        height: z.number().optional(),
-      }),
+      z.union([
+        z.object({
+          publicId: z.string(),
+          alt: z.string().default(''),
+          width: z.number().optional(),
+          height: z.number().optional(),
+        }),
+        z.object({
+          commonsOriginalUrl: z.url({ hostname: /^upload\.wikimedia\.org$/ }),
+          alt: z.string(),
+          width: z.number().positive(),
+          height: z.number().positive(),
+        }),
+      ]),
     ),
   }),
 });

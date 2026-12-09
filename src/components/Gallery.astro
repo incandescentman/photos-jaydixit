@@ -3,18 +3,13 @@ import { cldUrl, cldSrcset, cldSizes } from '../lib/cloudinary';
 import PhotoSwipeLightbox from './PortfolioLightbox.astro';
 import type { CollectionEntry } from 'astro:content';
 
-interface PhotoItem {
-	publicId: string;
-	alt?: string;
-	width?: number;
-	height?: number;
-}
 interface AlbumData {
 	title?: string;
 	photos: PhotoItem[];
 }
 
-const { album } = Astro.props as { album: CollectionEntry<'albums'>['data'] | AlbumData };
+type PhotoItem = CollectionEntry<'albums'>['data']['photos'][number];
+const { album } = Astro.props as { album: AlbumData };
 const sizes = cldSizes();
 const largeWidth = 2200;
 const defaultWidth = 1024;
@@ -29,23 +24,57 @@ function lightboxWidthsFor(width: number) {
 		),
 	);
 }
+
+function commonsThumb(originalUrl: string, width: number) {
+	const path = new URL(originalUrl).pathname.replace('/commons/', '/commons/thumb/');
+	const filename = path.slice(path.lastIndexOf('/') + 1);
+	return `https://thumb.wikimedia.org${path}/${width}px-${filename}`;
+}
+
+function photoSources(photo: PhotoItem) {
+	if ('commonsOriginalUrl' in photo) {
+		const original = photo.commonsOriginalUrl;
+		const candidates = [330, 500, 960, 1280, 1920]
+			.filter((width) => width < photo.width)
+			.map((width) => `${commonsThumb(original, width)} ${width}w`);
+		candidates.push(`${original} ${photo.width}w`);
+		const srcset = candidates.join(', ');
+		return {
+			src: photo.width > 500 ? commonsThumb(original, 500) : original,
+			srcset,
+			href: original,
+			thumb: photo.width > 120 ? commonsThumb(original, 120) : original,
+			lightboxWidth: photo.width,
+			lightboxHeight: photo.height,
+			lightboxSrcset: srcset,
+		};
+	}
+
+	const publicId = photo.publicId;
+	const lightboxWidth = photo.width ? Math.min(photo.width, largeWidth) : largeWidth;
+	const lightboxHeight =
+		photo.width && photo.height
+			? Math.round((photo.height / photo.width) * lightboxWidth)
+			: Math.round(largeWidth * 0.667);
+	return {
+		src: cldUrl(publicId, defaultWidth),
+		srcset: cldSrcset(publicId),
+		href: cldUrl(publicId, largeWidth),
+		thumb: cldUrl(publicId, 160),
+		lightboxWidth,
+		lightboxHeight,
+		lightboxSrcset: cldSrcset(publicId, lightboxWidthsFor(lightboxWidth)),
+	};
+}
 ---
 
-<section class="mx-auto max-w-7xl px-4 md:px-6">
+<section class="mx-auto max-w-7xl px-4 pt-(--nav-clearance) md:px-6">
 	{album.title && <h1 class="text-2xl md:text-3xl font-semibold mb-4">{album.title}</h1>}
 	<div id={galleryId} class="columns-1 sm:columns-2 lg:columns-3 gap-4 [column-fill:_balance]">
 		{
 			album.photos.map((p, i) => {
-				const src = cldUrl(p.publicId, defaultWidth);
-				const srcset = cldSrcset(p.publicId);
-				const href = cldUrl(p.publicId, largeWidth);
-				const lightboxWidth = p.width ? Math.min(p.width, largeWidth) : largeWidth;
-				const lightboxHeight =
-					p.width && p.height
-						? Math.round((p.height / p.width) * lightboxWidth)
-						: Math.round(largeWidth * 0.667);
-				const lightboxWidths = lightboxWidthsFor(lightboxWidth);
-				const lightboxSrcset = cldSrcset(p.publicId, lightboxWidths);
+				const { src, srcset, href, thumb, lightboxWidth, lightboxHeight, lightboxSrcset } =
+					photoSources(p);
 				return (
 					<a
 						href={href}
@@ -57,13 +86,15 @@ function lightboxWidthsFor(width: number) {
 						data-pswp-srcset={lightboxSrcset}
 						data-full-src={href}
 						data-pswp-index={i}
-						data-exhibition-thumb={cldUrl(p.publicId, 160)}
+						data-exhibition-thumb={thumb}
 					>
 						<img
 							src={src}
 							srcset={srcset}
 							sizes={sizes}
 							alt={p.alt || ''}
+							width={p.width}
+							height={p.height}
 							loading="lazy"
 							decoding="async"
 							class="w-full h-auto rounded-xl shadow-sm"
