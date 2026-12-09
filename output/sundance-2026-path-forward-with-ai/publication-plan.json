@@ -1,0 +1,581 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-09T20:32:06.291Z",
+	"approved_at": "2026-12-09T22:36:20.181655+00:00",
+	"approval_note": "Finalized in the Sundance panel picker. Five photos rated fine for Cloudinary delivery in the Sundance album.",
+	"batch": {
+		"source_root": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai",
+		"gallery": "albums/sundance-film-festival",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [],
+		"photo_count": 5,
+		"ready_count": 5
+	},
+	"photos": [
+		{
+			"source": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai/2026-01-28_path-forward-with-ai_sundance_01395.jpg",
+			"relative_path": "2026-01-28_path-forward-with-ai_sundance_01395.jpg",
+			"asset_id": "5da45703840690d0de1e3b3c14fc5a55",
+			"sha256": "ab05823face77e24a64037f7102b8182cc88d00b8ee398620212b9561010a99c",
+			"file_size": 1296493,
+			"metadata": {
+				"people": [],
+				"title": "The Path Forward with AI",
+				"caption": "A speaker addresses the audience at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+				"event": "The Path Forward with AI",
+				"keywords": [
+					"Sundance Film Festival",
+					"Park City",
+					"The Path Forward with AI",
+					"Panel discussion"
+				],
+				"city": "Park City",
+				"state": "Utah",
+				"country": "United States",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "Jay Dixit",
+				"rights": "",
+				"capture_date": "2026-01-28",
+				"event_date": "2026-01-28",
+				"date": "2026-01-28",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "1600",
+					"Focal length": "85 mm",
+					"Captured": "2026:01:28 17:16:35"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "fine",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Cloudinary delivery for the Sundance Film Festival portfolio album. This file comes from Jay Dixit’s shared Google Photos album."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "albums/sundance-film-festival",
+					"filename": "unidentified-person_event_2026_ab05823f.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/albums/sundance-film-festival/unidentified-person_event_2026_ab05823f.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - ab05823f.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-01-28\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": false,
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01395"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_ab05823f.jpg",
+					"size": "landscape",
+					"caption": "The Path Forward with AI",
+					"public_id": "highlights/unidentified-person_event_2026_ab05823f"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796855781,
+					"width": 3000,
+					"height": 2400,
+					"format": "jpg",
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01395",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796855781/photos/albums/sundance-film-festival/2026-path-forward-with-ai-01395.jpg",
+					"verified_at": "2026-12-09T22:36:23.004Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2400,
+				"long_edge": 3000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "f8031ddd-e7d3-4e24-9d6b-7cecac853180"
+		},
+		{
+			"source": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai/2026-01-28_path-forward-with-ai_sundance_01565.jpg",
+			"relative_path": "2026-01-28_path-forward-with-ai_sundance_01565.jpg",
+			"asset_id": "9d7f2a66b7adb456888b3bf5a221d3c5",
+			"sha256": "365b701aa4af952f10b3aa69aa80b43bb609dbe87886a30eb9dd87f10e22ad53",
+			"file_size": 1776574,
+			"metadata": {
+				"people": [],
+				"title": "The Path Forward with AI",
+				"caption": "Two panelists address the audience at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+				"event": "The Path Forward with AI",
+				"keywords": [
+					"Sundance Film Festival",
+					"Park City",
+					"The Path Forward with AI",
+					"Panel discussion"
+				],
+				"city": "Park City",
+				"state": "Utah",
+				"country": "United States",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "Jay Dixit",
+				"rights": "",
+				"capture_date": "2026-01-28",
+				"event_date": "2026-01-28",
+				"date": "2026-01-28",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "1600",
+					"Focal length": "85 mm",
+					"Captured": "2026:01:28 17:32:48"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "fine",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Cloudinary delivery for the Sundance Film Festival portfolio album. This file comes from Jay Dixit’s shared Google Photos album."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "albums/sundance-film-festival",
+					"filename": "unidentified-person_event_2026_365b701a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/albums/sundance-film-festival/unidentified-person_event_2026_365b701a.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - 365b701a.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-01-28\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": false,
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01565"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_365b701a.jpg",
+					"size": "landscape",
+					"caption": "The Path Forward with AI",
+					"public_id": "highlights/unidentified-person_event_2026_365b701a"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796855783,
+					"width": 3000,
+					"height": 2000,
+					"format": "jpg",
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01565",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796855783/photos/albums/sundance-film-festival/2026-path-forward-with-ai-01565.jpg",
+					"verified_at": "2026-12-09T22:36:24.368Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "ef2b5f5d-f330-4188-96f3-71759c55a734"
+		},
+		{
+			"source": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai/2026-01-28_path-forward-with-ai_sundance_01416.jpg",
+			"relative_path": "2026-01-28_path-forward-with-ai_sundance_01416.jpg",
+			"asset_id": "1441c509ea9bfa5e64af62fe9fadeca3",
+			"sha256": "2a2351f531d3cf5ee59aa6fdef5146bc88b94d3d704cc2b7784cefe66e0b6bae",
+			"file_size": 1526262,
+			"metadata": {
+				"people": [],
+				"title": "The Path Forward with AI",
+				"caption": "Two panelists in conversation at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+				"event": "The Path Forward with AI",
+				"keywords": [
+					"Sundance Film Festival",
+					"Park City",
+					"The Path Forward with AI",
+					"Panel discussion"
+				],
+				"city": "Park City",
+				"state": "Utah",
+				"country": "United States",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "Jay Dixit",
+				"rights": "",
+				"capture_date": "2026-01-28",
+				"event_date": "2026-01-28",
+				"date": "2026-01-28",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "1600",
+					"Focal length": "85 mm",
+					"Captured": "2026:01:28 17:18:13"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "fine",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Cloudinary delivery for the Sundance Film Festival portfolio album. This file comes from Jay Dixit’s shared Google Photos album."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "albums/sundance-film-festival",
+					"filename": "unidentified-person_event_2026_2a2351f5.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/albums/sundance-film-festival/unidentified-person_event_2026_2a2351f5.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - 2a2351f5.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-01-28\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": false,
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01416"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_2a2351f5.jpg",
+					"size": "landscape",
+					"caption": "The Path Forward with AI",
+					"public_id": "highlights/unidentified-person_event_2026_2a2351f5"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796855784,
+					"width": 3000,
+					"height": 2400,
+					"format": "jpg",
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01416",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796855784/photos/albums/sundance-film-festival/2026-path-forward-with-ai-01416.jpg",
+					"verified_at": "2026-12-09T22:36:25.498Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2400,
+				"long_edge": 3000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "44013a7f-f397-41cd-be76-fc745d30c413"
+		},
+		{
+			"source": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai/2026-01-28_path-forward-with-ai_sundance_01729.jpg",
+			"relative_path": "2026-01-28_path-forward-with-ai_sundance_01729.jpg",
+			"asset_id": "e6fefa351d88fb0ddeaa09a10b929ba4",
+			"sha256": "b3bd7ca42f7061e889a6000bfbe02fc13f3d2ee6c36bdd9ca8539e94317beef9",
+			"file_size": 2353798,
+			"metadata": {
+				"people": [],
+				"title": "The Path Forward with AI",
+				"caption": "A panelist in purple pants speaks at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+				"event": "The Path Forward with AI",
+				"keywords": [
+					"Sundance Film Festival",
+					"Park City",
+					"The Path Forward with AI",
+					"Panel discussion"
+				],
+				"city": "Park City",
+				"state": "Utah",
+				"country": "United States",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "Jay Dixit",
+				"rights": "",
+				"capture_date": "2026-01-28",
+				"event_date": "2026-01-28",
+				"date": "2026-01-28",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "1250",
+					"Focal length": "85 mm",
+					"Captured": "2026:01:28 18:03:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "fine",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Cloudinary delivery for the Sundance Film Festival portfolio album. This file comes from Jay Dixit’s shared Google Photos album."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "albums/sundance-film-festival",
+					"filename": "unidentified-person_event_2026_b3bd7ca4.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/albums/sundance-film-festival/unidentified-person_event_2026_b3bd7ca4.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - b3bd7ca4.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-01-28\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": false,
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01729"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_b3bd7ca4.jpg",
+					"size": "portrait",
+					"caption": "The Path Forward with AI",
+					"public_id": "highlights/unidentified-person_event_2026_b3bd7ca4"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796855785,
+					"width": 2400,
+					"height": 3000,
+					"format": "jpg",
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01729",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796855785/photos/albums/sundance-film-festival/2026-path-forward-with-ai-01729.jpg",
+					"verified_at": "2026-12-09T22:36:26.904Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2400,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e48faf51-0136-4183-88fb-7d408067af0f"
+		},
+		{
+			"source": "/Users/jay/Dropbox/photography/sundance-2026-path-forward-with-ai/2026-01-28_path-forward-with-ai_sundance_01786.jpg",
+			"relative_path": "2026-01-28_path-forward-with-ai_sundance_01786.jpg",
+			"asset_id": "82dc48f5c8c6512dad65aaa7b9726068",
+			"sha256": "92177e623519e53f73df5323e2da275170103c391f2ddf48c65a83624fb5f482",
+			"file_size": 1778511,
+			"metadata": {
+				"people": [],
+				"title": "The Path Forward with AI",
+				"caption": "A panelist in a tan shirt gestures at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+				"event": "The Path Forward with AI",
+				"keywords": [
+					"Sundance Film Festival",
+					"Park City",
+					"The Path Forward with AI",
+					"Panel discussion"
+				],
+				"city": "Park City",
+				"state": "Utah",
+				"country": "United States",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "Jay Dixit",
+				"rights": "",
+				"capture_date": "2026-01-28",
+				"event_date": "2026-01-28",
+				"date": "2026-01-28",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "800",
+					"Focal length": "85 mm",
+					"Captured": "2026:01:28 18:08:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "fine",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Cloudinary delivery for the Sundance Film Festival portfolio album. This file comes from Jay Dixit’s shared Google Photos album."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "albums/sundance-film-festival",
+					"filename": "unidentified-person_event_2026_92177e62.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/albums/sundance-film-festival/unidentified-person_event_2026_92177e62.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - 92177e62.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-01-28\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": false,
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01786"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_92177e62.jpg",
+					"size": "portrait",
+					"caption": "The Path Forward with AI",
+					"public_id": "highlights/unidentified-person_event_2026_92177e62"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1796855787,
+					"width": 2400,
+					"height": 3000,
+					"format": "jpg",
+					"public_id": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01786",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1796855787/photos/albums/sundance-film-festival/2026-path-forward-with-ai-01786.jpg",
+					"verified_at": "2026-12-09T22:36:27.906Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2400,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "39fc4230-2569-4b10-92ef-6d477896769e"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-09T22:36:21.215Z",
+				"completed_at": "2026-12-09T22:36:21.329Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:21.330Z"
+			},
+			"commons": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:21.330Z"
+			},
+			"cloudinary": {
+				"status": "complete",
+				"started_at": "2026-12-09T22:36:21.330Z",
+				"completed_at": "2026-12-09T22:36:27.909Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:27.911Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:27.912Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:27.913Z"
+			},
+			"inventory-commons": {
+				"status": "skipped",
+				"completed_at": "2026-12-09T22:36:27.914Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-09T22:36:27.915Z",
+				"completed_at": "2026-12-09T22:36:28.532Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-09T22:36:28.533Z"
+}

@@ -5,6 +5,12 @@
 
 The [[file:../src/content/albums/sundance-film-festival.json][Sundance album]] includes Jay’s 2025 Bubble & Squeak photographs from Wikimedia Commons and retains the two matching Cloudinary portraits as the first two photographs. The prior album also included an SXSW photograph of Conan O’Brien and a TIFF photograph of Kaia Gerber and Cory Michael Smith. Both were removed from this album. The [[file:../src/components/Gallery.astro][album renderer]] uses Commons thumbnails and originals alongside its existing Cloudinary delivery and carries the fixed header’s clearance into album pages.
 
+Jay excluded Sarah Goldberg’s Sundance frame 02 from the portfolio. The [[file:../src/data/wikipedia-photo-ratings.json][photo ratings]] record that decision for future selections.
+
+Jay curated the Sundance album to nine highlights from the 2025 Bubble & Squeak premiere and five from the 2026 Path Forward with AI panel, in separate event sections. He generally wants event albums to feature highlights. The [[file:../output/sundance-2026-path-forward-with-ai/publication-plan.json][publication manifest]] records the selected frames and Cloudinary upload receipts. Jay chose the gallery-scale Newsreader title and the smaller of the two Newsreader event-heading treatments.
+
+Album pages use the gallery’s responsive bottom padding so even the tallest photo column clears the footer. Every album now uses the Sundance title, 104px Newsreader on desktop, replacing the 30px Cormorant title on SXSW 2024 and TIFF 2024; Jay chose it from a side-by-side of both albums. The event headings remain only in albums with sections.
+
 * 2026-12-09 - Add the yearly view count to My Photos on Wikipedia
 
 The opening paragraph of [[file:../src/pages/wikipedia.astro][My Photos on Wikipedia]] ends with a sentence Jay approved: his photos on Wikipedia have been viewed more than 175 million times in the past year alone. The figure is 175,113,792 article pageviews from August 2025 through July 2026 and is written into the page by hand, so it needs a recount before it is updated.

@@ -2,13 +2,14 @@
 	"title": "Sundance Film Festival",
 	"date": "2025-01",
 	"coverPublicId": "highlights/steven-yeun_sundance_2025",
-	"tags": ["sundance", "park-city", "red-carpet"],
+	"tags": ["sundance", "park-city", "red-carpet", "panel-discussion"],
 	"photos": [
 		{
 			"publicId": "highlights/steven-yeun_sundance_2025",
 			"alt": "Steven Yeun at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
 			"width": 2048,
-			"height": 2560
+			"height": 2560,
+			"sectionHeading": "Bubble & Squeak premiere · 2025"
 		},
 		{
 			"publicId": "highlights/dave-franco_sundance_2025",
@@ -29,31 +30,7 @@
 			"height": 3946
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chelsea_Davenport_at_the_2025_Sundance_Film_Festival.jpg",
-			"alt": "Chelsea Davenport at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 6000,
-			"height": 4000
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Christina_Oh_at_the_2025_Sundance_Film_Festival.jpg",
-			"alt": "Christina Oh at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3200,
-			"height": 4000
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_02.jpg",
-			"alt": "Dave Franco at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 6000,
-			"height": 4000
-		},
-		{
 			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_03.jpg",
-			"alt": "Dave Franco at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 4000,
-			"height": 6000
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_04.jpg",
 			"alt": "Dave Franco at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
 			"width": 4000,
 			"height": 6000
@@ -71,28 +48,10 @@
 			"height": 6000
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_07.jpg",
-			"alt": "Dave Franco at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 4000,
-			"height": 6000
-		},
-		{
 			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Evan_Twohy_at_the_2025_Sundance_Film_Festival_01.jpg",
 			"alt": "Evan Twohy at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
 			"width": 3071,
 			"height": 3839
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Evan_Twohy_at_the_2025_Sundance_Film_Festival_02.jpg",
-			"alt": "Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3904,
-			"height": 3895
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Evan_Twohy_and_Elizabeth_Raiss_at_the_2025_Sundance_Film_Festival_03.jpg",
-			"alt": "Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3904,
-			"height": 3895
 		},
 		{
 			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Himesh_Patel_at_the_2025_Sundance_Film_Festival_01.jpg",
@@ -101,52 +60,35 @@
 			"height": 3828
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Himesh_Patel_at_the_2025_Sundance_Film_Festival_02.jpg",
-			"alt": "Himesh Patel at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3388,
-			"height": 3828
+			"publicId": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01395",
+			"alt": "A speaker addresses the audience at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+			"width": 3000,
+			"height": 2400,
+			"sectionHeading": "The Path Forward with AI panel · 2026"
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Himesh_Patel_at_the_2025_Sundance_Film_Festival_03.jpg",
-			"alt": "Himesh Patel at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 6000,
-			"height": 4000
+			"publicId": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01416",
+			"alt": "Two panelists in conversation at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+			"width": 3000,
+			"height": 2400
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Himesh_Patel_at_the_2025_Sundance_Film_Festival_04.jpg",
-			"alt": "Himesh Patel at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3748,
-			"height": 4685
+			"publicId": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01565",
+			"alt": "Two panelists address the audience at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+			"width": 3000,
+			"height": 2000
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Himesh_Patel%2C_Evan_Twohy%2C_and_Sarah_Goldberg_at_the_2025_Sundance_Film_Festival.jpg",
-			"alt": "Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 6000,
-			"height": 4000
+			"publicId": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01729",
+			"alt": "A panelist in purple pants speaks at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+			"width": 2400,
+			"height": 3000
 		},
 		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01.jpg",
-			"alt": "Sarah Goldberg at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3366,
-			"height": 5109
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_02.jpg",
-			"alt": "Sarah Goldberg at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3651,
-			"height": 5477
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Steven_Yeun_at_the_2025_Sundance_Film_Festival_02.jpg",
-			"alt": "Steven Yeun at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 3038,
-			"height": 3798
-		},
-		{
-			"commonsOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Steven_Yeun_at_the_2025_Sundance_Film_Festival_03.jpg",
-			"alt": "Steven Yeun at the 2025 Sundance Film Festival premiere of Bubble & Squeak",
-			"width": 4000,
-			"height": 6000
+			"publicId": "photos/albums/sundance-film-festival/2026-path-forward-with-ai-01786",
+			"alt": "A panelist in a tan shirt gestures at The Path Forward with AI in Park City during the 2026 Sundance Film Festival.",
+			"width": 2400,
+			"height": 3000
 		}
 	]
 }

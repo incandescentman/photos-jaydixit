@@ -43,7 +43,7 @@ const albums = defineCollection({
           width: z.number().positive(),
           height: z.number().positive(),
         }),
-      ]),
+      ]).and(z.object({ sectionHeading: z.string().optional() })),
     ),
   }),
 });

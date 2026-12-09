@@ -11,6 +11,9 @@ New publication plans default to Cloudinary-backed gallery photos through [[file
 ** Photograph framing — 2026-11-09
 Before adding or replacing a photograph or changing its layout, follow Photograph framing in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/CLAUDE.org][the project instructions]]. Check the actual previews at desktop and phone sizes, including hover/focus; full-size PhotoSwipe success does not establish that faces survive the preview crop.
 
+** Event albums are highlights (2026-12-09)
+An event album generally shows the highlights Jay selects, not every photo from the event. Jay: "generally, albums should be highlights, not comprehensive. at least for events"; "we want to showcase my best photos, not all my photos"; "one secret to making people think you're a great photographer is to only show the best 1% of your photos".
+
 ** Future Tasks
 
 - [ ] Prepare source photographs for Russell Crowe, Rami Malek, Matt Damon, and Don Cheadle, then run them through Exwalker and the portfolio publication workflow.
