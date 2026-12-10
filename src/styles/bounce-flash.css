@@ -1,6 +1,8 @@
 /* Shared by the Bounce Flash Cheat Sheet and Bounce Flash Homework pages
-   (src/pages/resources/bounce-flash-cheat-sheet.astro and bounce-flash-homework.astro).
-   Homework-only rules stay in the homework page. */
+   (src/pages/resources/bounce-flash-cheat-sheet.astro and bounce-flash-homework.astro), and by
+   the Lighting for Portrait Photography seminar page (portrait-lighting-seminar.astro).
+   Homework-only rules stay in the homework page; seminar-only rules are in
+   portrait-lighting-seminar.css. */
 
 /* Bounce Flash Cheat Sheet in the site's type and colors: Newsreader headings, Arno reading
    text at the site's 26px minimum, Instrument Sans labels and captions. Gold marks light in

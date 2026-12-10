@@ -1,0 +1,162 @@
+/* Portrait lighting seminar page only (src/pages/resources/portrait-lighting-seminar.astro); the
+   rest of its styling comes from the cheat sheet's styles in bounce-flash.css. These carry over
+   the seminar page's own layout (notebook pages beside their photos, handout page markers, rows
+   of photos cropped from the handout) in the site's type and colors. */
+.bfcs-seminar #h-handout {
+	margin-top: 5rem;
+}
+.bfcs-seminar .notes {
+	margin-top: 0;
+}
+.bfcs-seminar .notes h3 {
+	margin: 2.75rem 0 0.75rem;
+}
+.bfcs-seminar .setup-top h4 {
+	margin: 0;
+	font-family: var(--serif);
+	font-size: clamp(1.75rem, 2.4vw, 2.25rem);
+	font-weight: 400;
+	line-height: 1.05;
+}
+.bfcs-seminar .notes ul {
+	margin: -0.4rem 0 1rem;
+	padding-left: 1.3em;
+	list-style: disc;
+}
+.bfcs-seminar .notes li + li {
+	margin-top: 0.15rem;
+}
+.bfcs-seminar .notes hr {
+	width: 5rem;
+	margin: 1.5rem 0;
+	border: 0;
+	border-top: 1.5px solid var(--hairline);
+}
+/* Focal-length comparisons on notebook page 81. */
+.bfcs-seminar .pairs {
+	display: grid;
+	grid-template-columns: max-content minmax(0, 1fr);
+	gap: 0.3rem 1.4rem;
+	margin: -0.4rem 0 1rem;
+	padding-left: 1.3em;
+}
+.bfcs-seminar .pairs dt {
+	white-space: nowrap;
+	font-variant-numeric: lining-nums tabular-nums;
+}
+.bfcs-seminar .pairs dd {
+	margin: 0;
+}
+.bfcs-seminar .example {
+	color: var(--muted);
+}
+.bfcs-seminar .my-note-label {
+	font-weight: 600;
+	color: var(--portfolio-red);
+}
+.bfcs-seminar .header-note {
+	margin-top: 1rem;
+	max-width: 40rem;
+}
+.bfcs-seminar .handout-note {
+	margin-top: 0.3rem;
+	max-width: 40rem;
+}
+.bfcs-seminar .setup-photos {
+	display: flex;
+	justify-content: center;
+	margin-top: 1.4rem;
+}
+/* If a generated overview fails to load, the slot shows the diagram cropped from the handout. */
+.bfcs-seminar .fig-overview.is-handout img {
+	aspect-ratio: 3 / 2;
+	object-fit: contain;
+	background: #fff;
+}
+
+/* Notebook: each page's transcription beside its photo. */
+.bfcs-seminar .page-row {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 19rem;
+	gap: 1.25rem 2.25rem;
+	align-items: start;
+}
+.bfcs-seminar .page-row .notes {
+	max-width: none;
+}
+.bfcs-seminar .page-row .notes > :last-child {
+	margin-bottom: 0;
+}
+.bfcs-seminar .page-photo {
+	position: sticky;
+	top: calc(var(--portfolio-header-clearance) + 1rem);
+}
+/* Page 75: only the lower part, from the seminar heading down, belongs to this seminar. */
+.bfcs-seminar .page-photo.seminar-part img {
+	aspect-ratio: 1800 / 1040;
+	object-fit: cover;
+	object-position: 50% 100%;
+}
+
+/* Handout: a small page photo marks where each handout page's text begins. */
+.bfcs-seminar .page-marker {
+	display: flex;
+	align-items: center;
+	gap: 0.9rem;
+	margin: 2.5rem 0 1.25rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--hairline);
+}
+.bfcs-seminar .page-marker a {
+	flex: none;
+	width: 4.5rem;
+}
+.bfcs-seminar .photo.page-marker figcaption {
+	margin: 0;
+}
+
+/* Photos cropped from the handout: one row, equal heights; the source page sets the columns
+   from each photo's aspect ratio. Jay's notes on them are reading text in a caption's size. */
+.bfcs-seminar .crop-row {
+	display: grid;
+	gap: 1rem;
+	align-items: start;
+	margin: 1rem 0 1.5rem;
+}
+.bfcs-seminar .crop-row .photo figcaption {
+	font-size: 1rem;
+	line-height: 1.4;
+	color: var(--ink);
+}
+.bfcs-seminar .crop-row .photo figcaption ul {
+	margin: 0;
+	padding-left: 1.1rem;
+	list-style: disc;
+}
+.bfcs-seminar .crop-row .photo figcaption li + li {
+	margin-top: 0.25rem;
+}
+.bfcs-seminar .pattern-photo {
+	flex: 0 1 auto;
+	max-width: 100%;
+}
+.bfcs-seminar .pattern-photo figcaption {
+	text-align: center;
+}
+
+@media (max-width: 760px) {
+	.bfcs-seminar .page-row {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.bfcs-seminar .page-photo {
+		position: static;
+		max-width: 24rem;
+	}
+}
+@media (max-width: 600px) {
+	/* The source page sets each row's columns inline; phones get two columns. */
+	.bfcs-seminar .crop-row {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+		max-width: none !important;
+	}
+}

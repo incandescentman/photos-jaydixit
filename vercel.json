@@ -17,6 +17,10 @@
 			"headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
 		},
 		{
+			"source": "/resources/portrait-lighting-seminar/:path*",
+			"headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+		},
+		{
 			"source": "/photos/(.*)",
 			"headers": [
 				{

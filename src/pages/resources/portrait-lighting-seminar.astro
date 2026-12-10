@@ -1,0 +1,181 @@
+---
+// The content is generated from the portrait lighting seminar page in portable-flash-guide by
+// /Users/jay/Dropbox/github/portable-flash-guide/scripts/build-photos-site-copy.py.
+// Edit the source page there and rerun the script; do not edit the body file here.
+// Unlisted (Jay, 2026-12-10: "for kevin and jenny only"): resource.unlisted keeps it off the
+// Resources index, src/lib/indexing.ts keeps it out of the sitemap and marks it noindex,nofollow,
+// and vercel.json sends X-Robots-Tag for the page and its images.
+import MainLayout from '../../layouts/MainLayout.astro';
+import PhotoSwipeLightbox from '../../components/PortfolioLightbox.astro';
+import body from '../../data/portrait-lighting-seminar-body.html?raw';
+import '../../styles/bounce-flash.css';
+import '../../styles/portrait-lighting-seminar.css';
+
+export const resource = {
+	title: 'Lighting for Portrait Photography',
+	cover: '/resources/portrait-lighting-seminar/img/rembrandt-lighting-overview.png',
+	unlisted: true,
+};
+
+// The title and intro sit above the contents list; the list is built from the body's section
+// headings, the handout's anchored subheadings, and its lighting-pattern panels, so it follows the
+// page whenever the script regenerates it.
+const headerEnd = body.indexOf('</header>');
+if (headerEnd < 0) throw new Error('Seminar body has no <header>');
+const intro = body.slice(0, headerEnd + '</header>'.length);
+const rest = body.slice(headerEnd + '</header>'.length);
+
+type TocItem = { id: string; label: string; children: { id: string; label: string }[] };
+const plain = (html: string) =>
+	html
+		.replace(/<[^>]+>/g, '')
+		.replace(/\s+/g, ' ')
+		.trim();
+const toc: TocItem[] = [];
+for (const m of rest.matchAll(
+	/<h2[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>|<h3[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h3>|<article class="setup"[^>]*\bid="([^"]+)"[^>]*>[\s\S]*?<h4[^>]*>([\s\S]*?)<\/h4>/g,
+)) {
+	if (m[1]) {
+		toc.push({ id: m[1], label: plain(m[2]), children: [] });
+		continue;
+	}
+	const parent = toc.at(-1);
+	const id = m[3] ?? m[5];
+	if (!parent) throw new Error(`${id} comes before any section`);
+	parent.children.push({ id, label: plain(m[4] ?? m[6]) });
+}
+if (toc.length < 2) throw new Error('Seminar contents list found too few sections');
+---
+
+<MainLayout title={resource.title} socialCover={resource.cover} noindex useArnoPro photoFooter>
+	<div class="bfcs bfcs-seminar">
+		<div class="bfcs-layout">
+			<div class="bfcs-wrap bfcs-intro" set:html={intro} />
+			<details class="bfcs-toc-compact" data-toc-compact>
+				<summary>On this page</summary>
+				<nav aria-label="On this page">
+					<ol>
+						{
+							toc.map((item) => (
+								<li>
+									<a href={`#${item.id}`} data-toc-link={item.id}>
+										{item.label}
+									</a>
+									{item.children.length > 0 && (
+										<ol>
+											{item.children.map((child) => (
+												<li>
+													<a
+														href={`#${child.id}`}
+														data-toc-link={child.id}
+														data-toc-parent={item.id}
+													>
+														{child.label}
+													</a>
+												</li>
+											))}
+										</ol>
+									)}
+								</li>
+							))
+						}
+					</ol>
+				</nav>
+			</details>
+			<nav class="bfcs-toc" aria-label="On this page">
+				<p class="bfcs-toc-heading">On this page</p>
+				<span class="bfcs-toc-marker" aria-hidden="true"></span>
+				<ol>
+					{
+						toc.map((item) => (
+							<li>
+								<a href={`#${item.id}`} data-toc-link={item.id}>
+									{item.label}
+								</a>
+								{item.children.length > 0 && (
+									<ol>
+										{item.children.map((child) => (
+											<li>
+												<a href={`#${child.id}`} data-toc-link={child.id} data-toc-parent={item.id}>
+													{child.label}
+												</a>
+											</li>
+										))}
+									</ol>
+								)}
+							</li>
+						))
+					}
+				</ol>
+			</nav>
+			<div class="bfcs-wrap bfcs-body" set:html={rest} />
+		</div>
+	</div>
+	<PhotoSwipeLightbox
+		gallerySelector=".bfcs"
+		childrenSelector=".photo a"
+		options={{ escKey: true }}
+	/>
+</MainLayout>
+
+<script>
+	// Marks the section in view in both contents lists. A section is current once its top passes
+	// 30% of the way down the screen; at the very bottom, the last section is current.
+	const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+	const ids = [...new Set(links.map((link) => link.dataset.tocLink ?? ''))];
+	const targets = ids
+		.map((id) => document.getElementById(id))
+		.filter((el): el is HTMLElement => el !== null);
+	let frame = 0;
+
+	function update() {
+		frame = 0;
+		const line = window.innerHeight * 0.3;
+		let current: string | undefined;
+		for (const target of targets) {
+			if (target.getBoundingClientRect().top > line) break;
+			current = target.id;
+		}
+		const atBottom =
+			window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+		if (atBottom) current = targets.at(-1)?.id;
+		const currentParent = links.find((link) => link.dataset.tocLink === current)?.dataset.tocParent;
+		for (const link of links) {
+			if (link.dataset.tocLink === current) link.setAttribute('aria-current', 'location');
+			else link.removeAttribute('aria-current');
+			link.classList.toggle('is-within', link.dataset.tocLink === currentParent);
+		}
+
+		// The marker glides to the current link in the side list.
+		const nav = document.querySelector<HTMLElement>('.bfcs-toc');
+		const marker = nav?.querySelector<HTMLElement>('.bfcs-toc-marker');
+		const active = nav?.querySelector<HTMLElement>('a[aria-current]');
+		if (!nav || !marker) return;
+		if (!active || !nav.offsetParent) {
+			marker.classList.remove('is-visible');
+			return;
+		}
+		const offset =
+			active.getBoundingClientRect().top - nav.getBoundingClientRect().top + nav.scrollTop;
+		marker.style.transform = `translateY(${offset}px)`;
+		marker.style.height = `${active.offsetHeight}px`;
+		// Where the label's text starts, so the bead sits the same distance from a section name and
+		// from an indented setup name.
+		const textStart =
+			active.getBoundingClientRect().left -
+			nav.getBoundingClientRect().left +
+			parseFloat(getComputedStyle(active).paddingLeft);
+		marker.style.setProperty('--marker-x', `${textStart}px`);
+		marker.classList.add('is-visible');
+	}
+
+	addEventListener('scroll', () => (frame ||= requestAnimationFrame(update)), { passive: true });
+	addEventListener('resize', update);
+	update();
+	document.fonts?.ready.then(update);
+
+	const compact = document.querySelector<HTMLDetailsElement>('[data-toc-compact]');
+	compact?.addEventListener('click', (event) => {
+		if ((event.target as Element).closest('a')) compact.open = false;
+	});
+</script>

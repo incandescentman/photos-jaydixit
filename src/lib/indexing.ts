@@ -11,6 +11,8 @@ export function isPublicSearchPage(pathname: string) {
 		'/salient-photography-demo',
 		'/upload-to-commons',
 		'/blog/hello-world',
+		// Unlisted, shared by link only (Jay, 2026-12-10: "for kevin and jenny only").
+		'/resources/portrait-lighting-seminar',
 	]);
 	return (
 		!excluded.has(path) &&

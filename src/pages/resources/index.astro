@@ -1,11 +1,11 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 
-// Each resource page exports the same metadata it passes to MainLayout.
-const pages = import.meta.glob<{ resource?: { title: string; cover?: string } }>(
-	['./**/*.astro', '!./index.astro'],
-	{ eager: true },
-);
+// Each resource page exports the same metadata it passes to MainLayout. A page marked unlisted
+// (shared by link only, such as the portrait lighting seminar notes) is left off this list.
+const pages = import.meta.glob<{
+	resource?: { title: string; cover?: string; unlisted?: boolean };
+}>(['./**/*.astro', '!./index.astro'], { eager: true });
 const resources = Object.entries(pages)
 	.filter(([path]) => !path.includes('['))
 	.map(([path, page]) => {
@@ -13,6 +13,7 @@ const resources = Object.entries(pages)
 		const slug = path.slice(2).replace(/(?:\/index)?\.astro$/, '');
 		return { ...page.resource, href: `/resources/${slug}/` };
 	})
+	.filter((resource) => !resource.unlisted)
 	.sort((a, b) => a.title.localeCompare(b.title, 'en'));
 ---
 
