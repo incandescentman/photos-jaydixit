@@ -101,7 +101,7 @@ const galleryNames: Record<string, string> = {
 	'events/nobel-prizes-2024': '2024 Nobel Prizes',
 	'events/olive-gymnopedie-2025': 'Olive at Gymnopedie',
 	'red-carpet/doc-nyc-2026-harvey-kurtzman': 'The Mad World of Harvey Kurtzman at DOC NYC',
-	'red-carpet/sundance': 'Sundance Film Festival',
+	'red-carpet/sundance': 'Conan O’Brien at SXSW 2024',
 	'red-carpet/tiff': 'Toronto International Film Festival',
 };
 

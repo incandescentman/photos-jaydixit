@@ -698,7 +698,7 @@ Need help? The validation tool will tell you exactly what's missing!
 - [x] CLI and scripts present: ~scripts/photo-cli.js~, ~upload-to-cloudinary.js~, ~upload-with-metadata.js~, ~upload-with-tags-json.js~
 - [x] npm scripts wired: ~photo~, ~photo:init~, ~photo:validate~, ~photo:upload~
 - [x] Config file exists: ~.photoconfig.json~ (with ~folder_prefix: "photos"~)
-- [x] Astro Content Collection for albums: ~src/content/config.ts~
+- [x] Astro loads albums through the [[file:src/content.config.ts][content collection schema]].
 
 * 🔎 Verify Now (Quick Commands)
 
@@ -726,10 +726,10 @@ npm run dev
 
 * 📐 Content Collection Schema Notes
 
-- Albums live under ~src/content/albums/~ as JSON. Filename is ~<album.slug>.json~.
-- The current schema (in ~src/content/config.ts~) expects keys:
-  - top-level: ~title~, ~date?~, ~coverPublicId?~, ~tags?~, ~photos: [{ publicId, alt, width?, height? }]~
-  - Extra fields written by the CLI (e.g., ~photoCount~, ~uploadedAt~, ~lastModified~, per-photo ~caption~/~tags~/~city~) may be ignored by schema consumers; the Gallery uses ~publicId~, ~alt~, ~width~, ~height~.
+- Each JSON file in the [[file:src/content/albums/][album collection]] defines an album. Its filename without the extension is the slug in ~/albums/<slug>/~. The [[file:src/content.config.ts][collection schema]] requires ~title~ and ~photos~. Optional fields are ~date~, ~coverPublicId~, ~tags~, and ~draft~. Setting ~draft~ to ~true~ excludes the album from the index and its detail route.
+- For a Cloudinary photo, set ~publicId~. Supply ~alt~, ~width~, and ~height~ when available. For a Wikimedia Commons photo, set ~commonsOriginalUrl~ to the original file on ~upload.wikimedia.org~ and supply ~alt~ plus positive pixel dimensions in ~width~ and ~height~. Both kinds can appear in the same album.
+- List photos in viewing order. To group them by event, set ~sectionHeading~ on the first photo of each group. Later photos belong to that group until the next heading. Omit the field throughout for an album without sections. The lightbox follows the full album sequence across sections. The [[file:src/content/albums/sundance-film-festival.json][Sundance album]] shows both sources and two event sections.
+- The upload CLI can also write metadata such as ~photoCount~, ~uploadedAt~, and per-photo tags. The album renderer reads the fields described above.
 - If an album page 404s, ensure a JSON file exists for that slug and it validates against the schema.
 
 * 🔐 Environment & Behavior Notes
@@ -748,6 +748,16 @@ npm run dev
 - Added filename and slug guidance; added tags.json slug notes
 
 * Instruction Work Log
+** 2026-12-09 — Album photo sources and sections
+
+- [x] Astro Content Collection for albums: ~src/content/config.ts~
+
+- Albums live under ~src/content/albums/~ as JSON. Filename is ~<album.slug>.json~.
+- The current schema (in ~src/content/config.ts~) expects keys:
+  - top-level: ~title~, ~date?~, ~coverPublicId?~, ~tags?~, ~photos: [{ publicId, alt, width?, height? }]~
+  - Extra fields written by the CLI (e.g., ~photoCount~, ~uploadedAt~, ~lastModified~, per-photo ~caption~/~tags~/~city~) may be ignored by schema consumers; the Gallery uses ~publicId~, ~alt~, ~width~, ~height~.
+
+
 ** 2026-11-16 — Quality value ~reject~ renamed ~bad~
 Jay found ~reject~ confusing and renamed it ~bad~. Prior wording:
 

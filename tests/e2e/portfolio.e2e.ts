@@ -55,8 +55,8 @@ const routes: SmokeRoute[] = [
 	{
 		name: 'Conan photo detail',
 		path: '/gallery/photo/red-carpet/sundance/conan-obrien_sundance_2024/',
-		title: /Conan Obrien at Sundance in 2024 — Jay Dixit/,
-		heading: 'Conan Obrien at Sundance in 2024',
+		title: /Conan O’Brien at SXSW 2024 — Jay Dixit/,
+		heading: 'Conan O’Brien at SXSW 2024',
 		minImages: 1,
 	},
 	{
@@ -653,7 +653,7 @@ for (const width of [390, 1440]) {
 			)
 			.toBe(true);
 		await captureReview(page, `exhibition-conan-${width}`);
-		await thumbs.getByRole('button', { name: 'View Conan O’Brien at Sundance 2024' }).click();
+		await thumbs.getByRole('button', { name: 'View Conan O’Brien at SXSW 2024' }).click();
 		await expect.poll(() => page.evaluate(() => window.pswp?.currIndex)).toBe(2);
 		await expect
 			.poll(() => page.evaluate(() => window.pswp?.currSlide?.data.src))

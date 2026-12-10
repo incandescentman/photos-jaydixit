@@ -20,7 +20,7 @@ An event album generally shows the highlights Jay selects, not every photo from 
 - [ ] Review Giscus configuration if the repo or Discussions category changes; current values live in src/components/PhotoComments.astro
 - [ ] More portrait coverage: Download local highlight files for people who only have Cloudinary assets (Willem Dafoe, Gabriel LaBelle, Rose Byrne, Sydney Sweeney solo, Ana de Armas solo, Jason Collett, Kaia Gerber solo). These are referenced in src/data/homepage-images.js but have no files in src/gallery/highlights/, so they don't appear on portrait pages.
 - [X] Before-and-after page expansion (2026-09-18): [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/before-and-after.astro][Before & After]] now showcases 13 comparisons, including Zach Cherry, Anna Kendrick, Issa Rae, Seth Rogen, and Rick Hansen. Each pair uses separate images with full-size viewing; decorative numbering and the comparison count were removed.
-- [ ] Albums: The content collection at src/content/albums/ is scaffolded but empty. Could be used for curated sets (e.g., "SXSW 2024", "Nobel Laureates").
+- [X] The [[file:src/content/albums/][curated album collection]] contains Sundance, SXSW 2024, and TIFF 2024.
 
 
 ​** Overview
@@ -285,7 +285,7 @@ manifest.
 
 - src/pages/popular.astro → most-liked photos (requires Supabase)
 
-- src/pages/albums/index.astro and src/pages/albums/[slug].astro → curated albums (scaffolded, not yet populated)
+- The [[file:src/pages/albums/index.astro][album index]] lists published albums. Each album opens at ~/albums/<slug>/~. See the [[file:instructions.org::*📐 Content Collection Schema Notes][album schema notes]] for photo sources and event sections.
 
 - src/pages/collections/[...collection].astro → YAML-driven collections
 
@@ -471,6 +471,12 @@ manifest.
 - 2026-11-26 — At widths up to 767px, standard blog posts use 23px Arno body text. At 390px, adjacent prose paragraphs already have a 23px gap. Feature articles have their own typography.
 
 * Instruction Work Log
+** 2026-12-09 — Curated album collection populated
+
+- [ ] Albums: The content collection at src/content/albums/ is scaffolded but empty. Could be used for curated sets (e.g., "SXSW 2024", "Nobel Laureates").
+
+- src/pages/albums/index.astro and src/pages/albums/[slug].astro → curated albums (scaffolded, not yet populated)
+
 ** 2026-11-26 — Standard blog phone typography
 
 Superseded default from 2026-09-23
