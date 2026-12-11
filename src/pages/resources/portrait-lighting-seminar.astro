@@ -47,7 +47,14 @@ for (const m of rest.matchAll(
 if (toc.length < 2) throw new Error('Seminar contents list found too few sections');
 ---
 
-<MainLayout title={resource.title} socialCover={resource.cover} noindex useArnoPro photoFooter>
+<MainLayout
+	title={resource.title}
+	socialCover={resource.cover}
+	description="Notes from PhotoUno's Lighting for Portrait Photography seminar with Patricia Burmicky."
+	noindex
+	useArnoPro
+	photoFooter
+>
 	<div class="bfcs bfcs-seminar">
 		<div class="bfcs-layout">
 			<div class="bfcs-wrap bfcs-intro" set:html={intro} />
