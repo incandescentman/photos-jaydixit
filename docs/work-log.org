@@ -1,6 +1,92 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-12 — Portfolio instructions and reference
+
+Moved the implementation guide to [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/portfolio-developer-reference.org][the portfolio developer reference]] so unrelated work in this checkout does not load it. The [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org][project instructions]] retain immediate safeguards and direct portfolio work to the guide. Corrected gallery sources, the scope of Packery and the documentation links.
+
+** Completed work from the former task list
+- [X] Before-and-after page expansion (2026-09-18): [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/before-and-after.astro][Before & After]] now showcases 13 comparisons, including Zach Cherry, Anna Kendrick, Issa Rae, Seth Rogen, and Rick Hansen. Each pair uses separate images with full-size viewing; decorative numbering and the comparison count were removed.
+- [X] The [[file:../src/content/albums/][curated album collection]] contains Sundance, SXSW 2024, and TIFF 2024.
+
+** Superseded root wording on 2026-12-12
+
+- Jay Dixit Photography Portfolio - Developer Handoff
+
+*Note*: This is legacy documentation. For comprehensive documentation, see [[file:CLAUDE.org][docs/CLAUDE.org]].
+
+- Gallery pages still use local Astro image imports, not Cloudinary
+
+- No CMS: folder structure is the source of truth
+
+- Two gallery modes exist: YAML (src/gallery/gallery.yaml) and filesystem (src/gallery/photos/**). Avoid route conflicts; prefer one source per route.
+
+- Packery is the homepage/folder-page masonry engine by deliberate choice (Jay, 2026-07-05). Do NOT propose replacing it with justified-layout or any other engine; the packery/imagesloaded/draggabilly dependencies stay.
+
+** Superseded documentation map wording on 2026-12-12
+
+The root **CLAUDE.md** file contains legacy documentation. This file (docs/CLAUDE.org) is the canonical documentation entry point. Both should be maintained during transition.
+
+- 2026-11-26 — At widths up to 767px, the About introduction and essay and standard blog body text use 23px Arno. Paragraphs have 20px between them on About and 23px in standard blog prose. The bounce flash cheat sheet and homework use 22px through 760px. See [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org::*Reading typography][Reading typography]] for the current rules.
+
+1. Read last entry in [[file:work-log.org::*Session Handoff][work-log.org::*Session Handoff]]
+
+- Homepage and folder-page masonry use deliberate Packery progressive enhancement on desktop/tablet, with a flex-column mobile fallback
+
+Problem: LLM suggests replacing the existing Packery homepage or folder-page masonry engine.
+
+Fix: Keep Packery. For homepage edge-balance work, use the current contract in [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]] instead of proposing a new layout engine.
+
+Prevention: Check [[file:design-architecture.org::*Masonry Layout][design-architecture.org::*Masonry Layout]] and [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]]
+
+*** To add a new gallery:
+
+1. Check [[file:design-architecture.org::*Masonry Layout][design-architecture.org::*Masonry Layout]] first
+
+3. Check content layer sync logs
+
+** Cloudinary Sync
+
+- `pnpm run sync` - Sync Cloudinary assets to content layer
+
+- Check logs in `/logs` directory
+
+* Instruction Work Log
+** 2026-12-09 — Curated album collection populated
+
+- [ ] Albums: The content collection at src/content/albums/ is scaffolded but empty. Could be used for curated sets (e.g., "SXSW 2024", "Nobel Laureates").
+
+- src/pages/albums/index.astro and src/pages/albums/[slug].astro → curated albums (scaffolded, not yet populated)
+
+** 2026-11-26 — Standard blog phone typography
+
+Superseded default from 2026-09-23
+
+Jay approved 26px as the default and minimum for main Arno reading text, including phones.
+
+** 2026-11-26 — About phone typography
+
+Superseded sentence from 2026-09-23
+
+Its essay body uses ~clamp(30px, 1.85vw, 34px)~ above 900px and 26px on phones; the local override lives in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/about.astro][about.astro]].
+
+Superseded sentence from the 2026-11-26 bounce flash exception
+
+The rule is in the 760px block of [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/bounce-flash.css][bounce-flash.css]]; the 26px floor still governs every other page.
+
+** 2026-11-09 — Galleries directory address
+The directory moved to ~/galleries/~. The prior Astro Pages entry is preserved verbatim below:
+
+- src/pages/gallery/index.astro → lists all gallery folders with thumbnails
+
+** 2026-10-10 — Shared gallery captions
+Jay approved displaying an identical caption once for the group rather than repeating it under every photograph. The prior caption-display instruction is preserved verbatim below:
+
+- Displayed under each photo
+
+** 2026-11-07 — Superseded destination rule
+- Filesystem galleries use local files under src/gallery/photos/ and do not require Cloudinary; only Jay-selected homepage/Packery highlights must be uploaded under Cloudinary highlights/
+
 * 2026-12-09 - Expand the Sundance Film Festival album
 
 Published the [[https://photos.jaydixit.com/albums/sundance-film-festival/][14-photo album]] on December 9. The [[file:../instructions.org::*📐 Content Collection Schema Notes][album schema notes]] cover mixed photo sources and event sections.

@@ -1,0 +1,393 @@
+#+title: Portfolio developer reference
+
+* Portfolio development
+See [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org][project instructions]] for the publication, PhotoSwipe, caption and homepage requirements.
+
+** Future Tasks
+
+- [ ] Prepare source photographs for Russell Crowe, Rami Malek, Matt Damon, and Don Cheadle, then run them through Exwalker and the portfolio publication workflow.
+- [ ] Review Giscus configuration if the repo or Discussions category changes; current values live in src/components/PhotoComments.astro
+- [ ] More portrait coverage: Download local highlight files for people who only have Cloudinary assets (Willem Dafoe, Gabriel LaBelle, Rose Byrne, Sydney Sweeney solo, Ana de Armas solo, Jason Collett, Kaia Gerber solo). These are referenced in src/data/homepage-images.js but have no files in src/gallery/highlights/, so they don't appear on portrait pages.
+
+** Overview
+
+This is a static photography portfolio site built with Astro, hosted on
+Vercel at photos.jaydixit.com. It supports automatic gallery generation
+from folders, responsive masonry layout, full-screen lightbox viewing,
+keyword search, tag-based filtering, per-photo liking, per-person
+portrait pages, and optional commenting via Giscus. All metadata is
+derived from filenames, per-folder tags.json files, or the people.json
+manifest.
+
+** Core Features
+
+*** 📁 Folder-Based Gallery Pages
+
+- Gallery source photos live in src/gallery/photos/** folder
+- Portrait and homepage highlight assets also live in src/gallery/highlights/
+
+- Each subfolder becomes a separate gallery
+
+- Example: src/gallery/photos/locarno-film-festival →
+  /gallery/locarno-film-festival
+
+*** 🧱 Masonry Layout
+
+- Pure CSS layout with column-count and break-inside: avoid
+
+- Responsive grid that lazy-loads images
+
+- Main galleries and comparison pages use PhotoSwipe for full-screen viewing
+
+- Older docs and backups may still mention GLightbox, but live gallery surfaces should stay on PhotoSwipe
+
+- Full-size viewer with zoom and nav arrows
+
+*** 📑 Captions from Filenames
+
+- Filenames like maria-bakalova_locarno_2024.jpg become:
+
+  "Maria Bakalova at Locarno in 2024"
+
+- Year is optional
+
+- Displayed under each photo when captions differ.
+
+*** 🔍 Search and Tag Filtering
+
+- Single search input filters by:
+
+  - Subject name
+
+  - Event name
+
+  - Tags (from filename or tags.json)
+
+- Tags also appear as clickable pills (AND logic)
+
+- Search and tags can be used together for progressive narrowing
+
+*** 🏷 Tags System
+
+- Tags extracted from:
+
+  - Filenames (e.g. _rain-night)
+
+  - Folder names (e.g. /locarno → "locarno")
+
+  - Optional tags.json file per folder
+
+- tags.json format:
+
+  {
+
+  "filename.jpg": ["tag1", "tag2"]
+
+  }
+
+- If tags.json exists, it overrides filename tags
+
+*** 👤 Red Carpet Photos (Per-Person Pages)
+
+- Each person in src/data/people.json gets a page at /red-carpet/[slug]
+
+- Index page at /red-carpet/ lists all people alphabetically with sample photos
+- 2026-09-18: The Red Carpet directory uses the available viewport width with three desktop columns, two tablet columns, and one phone column. The former 76rem cap was removed; responsive image candidates reach 1920px. Zach Cherry now has a directory entry and person page. Three desktop columns remain the current implementation; two columns were discussed but not implemented.
+
+- Legacy /portraits/ routes exist only as redirects to /red-carpet/
+
+- people.json fields: slug, name, match (filename patterns), photoSlugs (optional explicit mappings), bio (optional), wikipedia (optional)
+
+- Match logic: subject slug (part before first _ in filename) checked against match patterns
+
+- Numbered variants supported: match pattern "jeremy" also matches "jeremy-3", "jeremy-11"
+
+- For group photos and non-standard filenames, use photoSlugs for explicit file-to-person mapping (e.g., group-portrait_ana-de-armas-sydney-sweeney-ron-howard_2024)
+
+- Photos scanned from both src/gallery/photos/ and src/gallery/highlights/; gallery sources preferred for dedup
+
+- Highlight-only photos render without gallery detail links
+
+- Index page exclusions: the portraits index only shows people who have at least one solo portrait. Group shots and multi-person photos are automatically excluded — if a photo's filename contains another person's slug from people.json, it is skipped. Photos matched only via photoSlugs (not match patterns) are also excluded from the index. People with no qualifying solo photos do not appear on the index but still have individual person pages accessible via direct URL.
+
+- Bio guidelines: omit bio for household names. Use achievement-first descriptors for less recognizable people (e.g., "Nobel Prize-winning physicist", "Dickinson, Anna and the Apocalypse"). Avoid generic labels like "Actor".
+
+- To add a person: add entry to people.json, ensure matching photos exist in any gallery or highlights folder
+
+*** ❤️ Likes
+
+- Each photo displays a like button and live count
+
+- Stored in Supabase photo_user_likes table:
+
+  - photo_id: string (filename)
+
+  - visitor_id: string
+
+  - created_at: timestamp
+
+- Uses Supabase anonymous access and row-level security
+
+- /popular aggregates counts from photo_user_likes by photo_id
+
+- Future: most-liked photos or tag analytics
+
+*** 💬 Giscus Comments
+
+- Optional comment thread per gallery or per photo
+
+- Uses GitHub Discussions via Giscus
+
+- Comments render inside a more polished editorial shell in PhotoComments.astro
+
+- Enabled with Discussions on GitHub repo:
+
+  incandescentman/photos-jaydixit (verified 2026-09-09)
+
+*** ☁️ Cloudinary Integration
+
+- Homepage images served from Cloudinary CDN (cloud name: dszpm7yps)
+
+- URL pattern: https://res.cloudinary.com/dszpm7yps/image/upload/f_auto,q_auto,w_{width}/highlights/{publicId}
+
+- Automatic format negotiation (AVIF/WebP/JPEG)
+
+- Cloudinary helpers in src/lib/cloudinary.ts (cldUrl, cldSrcset, cldSizes)
+
+- Upload script: scripts/upload-to-cloudinary.js
+
+- Existing local gallery photographs use Astro imports. Gallery pages also include Cloudinary photographs from the remote registry.
+
+*** 📦 Developer Tools
+
+**** scripts/photo-cli.js
+
+- Main CLI for photo management (init, upload, validate)
+
+- Upload merges EXIF/IPTC/XMP, tags.json, and per-file overrides
+
+- Writes merged title/caption back into source image before upload (--no-embed-metadata to skip)
+
+- Validate checks merged metadata, not just raw EXIF
+
+- Validation proves required fields are present, not that inferred identities or captions are factually true
+
+- Existing filesystem-gallery photographs remain local. New portfolio plans default to Cloudinary delivery and registry-backed gallery/person/detail pages; homepage/Packery selection remains separate. Follow [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/instructions.org][the publication protocol]]. (2026-11-07.)
+
+**** scripts/generate-tags-json.js
+
+- CLI tool to scan a folder of photos
+
+- Parses tags from filename
+
+- Writes a tags.json
+
+- Run with: node scripts/generate-tags-json.js ./src/gallery/photos/locarno
+
+**** Astro Pages
+
+- src/pages/index.astro → canonical Kinetic Editorial homepage
+- src/pages/photo-wall.astro → former Packery homepage, preserved as a noindexed and intentionally unlinked reference route
+
+- src/pages/galleries/index.astro → lists all gallery folders with thumbnails at ~/galleries/~; src/pages/gallery/index.astro is a 301 from the old ~/gallery/~ address. Individual galleries stay at ~/gallery/{name}/~ (2026-11-09).
+- src/pages/gallery/portraits/studio.astro and src/pages/gallery/photo/portraits/studio/[photo].astro → 301s from the old Studio gallery, renamed Actors and Filmmakers on 2026-11-09 because its photos are red-carpet and festival portraits, not studio shots. When Jay adds a real studio gallery at src/gallery/photos/portraits/studio/, delete studio.astro first: a page file there takes priority over the gallery route and would hide the new gallery. Keep the photo redirects.
+
+- src/pages/gallery/[...folder].astro → renders a gallery page for each folder
+
+- src/pages/gallery/photo/[...photo].astro → individual photo detail with EXIF, likes, comments
+
+- src/pages/red-carpet/index.astro → alphabetical directory of all people
+
+- src/pages/red-carpet/[person].astro → per-person page aggregating their photos
+
+- src/pages/portraits/index.astro and src/pages/portraits/[person].astro → legacy redirects to /red-carpet
+
+- src/pages/about.astro → bio and photography philosophy
+
+- src/pages/before-and-after.astro → Wikipedia portrait upgrade comparisons
+
+- src/pages/wikipedia.astro → My Photos on Wikipedia at ~/wikipedia/~, outside the menu (2026-11-16): every person whose Wikipedia article, in any language, uses one of Jay's photographs, including crops other Commons users made of them. Data is src/data/wikipedia-portraits.json, generated by ~node scripts/wikipedia-portraits.js~ (add ~--refresh~ to refetch; stages cache in output/wikipedia-usage/cache/). Commons reports only current use, so people whose articles used Jay's photo before go in src/data/wikipedia-portraits-manual.json. A photo counts for a person only when its Commons title, description, or categories name them: an article can carry Jay's photo of someone else. Order is fame (the lead list), then alphabetical; photos Jay rates bad are left off, and a photo he rates fine goes below every photo he rates great; his ratings, by Commons file, are in src/data/wikipedia-photo-ratings.json. Images are Commons thumbnails, not Cloudinary.
+
+- src/pages/nobel-2024.astro → 2024 Nobel coverage in Stockholm and Oslo
+
+- src/pages/resources/bounce-flash-cheat-sheet.astro → Jay's bounce flash class notes at ~/resources/bounce-flash-cheat-sheet/~, outside the menu. Its content is generated from portable-flash-guide by that repo's scripts/build-photos-site-copy.py; edit the source there, not the body file here (2026-11-09). Its "On this page" contents list is built at build time from the body's ~h2~ headings and the ~h3~ of each ~.setup~ panel, so new sections and setups appear in it without editing the page; a setup named with its section's first word drops that word ("Butterfly forward" under Butterfly lighting reads Forward). The page also copies each "At a glance" column name from the table's header row into a ~data-label~ on the body cells, which bounce-flash.css shows when the table stacks on phones (2026-11-26).
+
+- src/pages/resources/bounce-flash-homework.astro → Jay's bounce flash homework photos at ~/resources/bounce-flash-homework/~, outside the menu and linked from the cheat sheet's subtitle (2026-11-11). Its content is generated by the same script from portable-flash-guide's homework page. The photos are not in this repo: they are served from Cloudinary under ~resources/bounce-flash-homework/~, uploaded from portable-flash-guide's ~bounce-flash-homework/img/~ with scripts/upload-to-cloudinary.js, and the page maps each ~img/NAME.jpg~ in the body to its Cloudinary URL. Both pages share src/styles/bounce-flash.css; homework-only rules stay in the homework page.
+
+- src/pages/resources/portrait-lighting-seminar.astro → Jay's notes and the handout from Patricia Burmicky's Lighting for Portrait Photography seminar at ~/resources/portrait-lighting-seminar/~, unlisted (Jay, 2026-12-10: "for kevin and jenny only"). It is outside the menu and every listing: ~resource.unlisted~ keeps it off the Resources index, its path is in the excluded set of src/lib/indexing.ts so it is out of the sitemap and carries ~noindex,nofollow~, and vercel.json sends ~X-Robots-Tag: noindex, nofollow~ for the page and its images. A new resource page that should not be listed needs the same three. Its content and images are generated by the same portable-flash-guide script into src/data/portrait-lighting-seminar-body.html and public/resources/portrait-lighting-seminar/img/. It uses the cheat sheet's bounce-flash.css, its contents list and lightbox wiring, plus src/styles/portrait-lighting-seminar.css for its notebook rows, handout page markers, and rows of handout photos.
+
+- src/pages/red-carpets.astro → canonical Red Carpets Around the World editorial journey
+
+- src/pages/blog/index.astro and src/pages/blog/[slug].astro → blog with MDX
+
+- src/pages/contact.astro → contact form (Formspree-backed)
+
+- src/pages/press.astro → press kit / media resources
+
+- src/pages/upload-to-commons.astro → Wikimedia Commons upload helper for local gallery photos
+
+- src/pages/popular.astro → most-liked photos (requires Supabase)
+
+- The [[file:src/pages/albums/index.astro][album index]] lists published albums. Each album opens at ~/albums/<slug>/~. See the [[file:instructions.org::*📐 Content Collection Schema Notes][album schema notes]] for photo sources and event sections.
+
+- src/pages/collections/[...collection].astro → YAML-driven collections
+
+**** Components
+
+- NavBar.astro → compatibility wrapper for PortfolioHeader.astro; the shared header uses the red-carpet seal, one navigation list, and a native compact menu with Escape/outside dismissal (updated 2026-09-09).
+
+- Footer.astro → compact footer for Contact and utility pages
+- PortfolioClosing.astro → shared closing section: wordmark and four 3:2 navigation prints (Red Carpet, Galleries, Before & After, Contact), with Contact in red; used on the homepage and main browsing pages. MainLayout opts browsing pages in with ~photoFooter~, preserving their page-specific conclusions and adding Website/Instagram beside copyright. HomepageClosing.astro is the homepage placement wrapper; approved 2026-09-10.
+
+- Gallery.astro → CSS columns gallery with PhotoSwipe lightbox
+
+- MasonryGallery.astro → Packery-based masonry layout
+
+- PhotoGrid.astro → responsive photo grid
+
+- FeaturedGallery.astro → featured works section
+
+- FeaturedWorkScroll.astro → horizontal scroll featured works
+
+- PhotoLikeButton.astro → Supabase like button
+
+- PhotoComments.astro → Giscus comments integration with polished editorial shell
+
+- SocialShare.astro → single copy-link share button
+
+- RecognitionSection.astro → publications, institutions, and festival credibility block
+
+- RelatedPosts.astro → related essays on blog posts
+
+- StructuredData.astro → centralized JSON-LD rendering
+
+- SocialIcon.astro → social media icons
+
+*** 🧭 Header and Branding
+
+- 2026-09-16: Chinagraph Red ~#C0261F~ is the shared functional red, defined by ~--portfolio-red~ in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/global.css][global.css]]. The shared header, homepage accents and translucent orbit lines, footer navigation and focus outlines, Before & After red controls, and photo-viewer red controls use it. The footer wordmark uses upright Newsreader Medium (~500~) for Photos at ~0.84em~ relative to the name, following Jay’s color approval and spoken Medium selection on September 16, 2026. Gold accents retain their separate treatment. Follow-up approval on September 16, 2026: the header’s red-carpet emblem also uses Chinagraph Red ~#C0261F~, matching the wordmark; its geometry and gold border are unchanged.
+
+- Shared PortfolioHeader with the red-carpet seal and Jay Dixit Photos wordmark (updated 2026-09-09)
+
+- Fixed inner-page header and absolute homepage header; compact navigation through 1500px
+- The homepage header above 1500px follows window height, not width (2026-09-10): ~--portfolio-header-row-height: clamp(48px, calc(12svh - 82px), 120px)~ in PortfolioHeader.astro, so the seal, wordmark, and nav shrink in a 1117px-tall laptop window (row height about 52px) and keep the full 120px masthead in a 1692px-tall 6K window. The reason: the top-row clothespins rise into the nav line at laptop heights. The home header has no bottom border, and its inline nav links carry a paper-colored text-shadow halo so letters stay legible over a pin.
+
+- Closed inner-page headers render at 121px on desktop and 81px through 820px, including the border; ~row-gap: 0~ prevents the hidden menu row from adding height above 1500px. The verified crop and header-clearance mechanisms are documented in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/codebase-wisdom.org][codebase wisdom]] (2026-09-09).
+
+- Clean typography and minimalist layout
+
+** Hosting
+
+- Hosted on Vercel
+
+- Site URL: https://photos.jaydixit.com
+
+- Vercel project configured for Astro static output
+
+** Supabase Setup (Likes)
+
+- Historical setup name: jaydixit-photos. The existing project reference is ~jeywjbrwdfudngewmeak~; its dashboard status and live policies are not yet verified. The schema notes below describe the intended application contract, not a direction to recreate the project or apply broad policies to it.
+
+- Enable table: photo_user_likes
+
+- Schema:
+
+  - photo_id (text)
+
+  - visitor_id (text)
+
+  - created_at (timestamp)
+
+- Recommended constraint: unique(photo_id, visitor_id)
+
+- RLS Policies:
+
+  - Public read: USING (true)
+
+  - Public write: USING (true)
+
+** Optional Future Enhancements
+
+- Tag popularity ranking
+
+- Image upload UI with drag-and-drop
+
+** Developer Notes
+
+- Astro project uses import.meta.glob to dynamically load images
+
+- All routes are filesystem-based
+
+- Folders define local galleries. The remote photo registry supplies additional published photographs.
+
+- All content is static + light client-side JS (no SSR needed)
+
+- Keep YAML collections and folder-gallery routes distinct. Folder galleries can combine local files and remote entries. Avoid route conflicts and prefer one source per route.
+
+- *Homepage mobile is a separate layout regime, not a squeezed desktop.* Below ~820px~ the hero neutralizes the desktop absolute positioning (~position: relative~, ~inset/top/left/width: auto~) and rebuilds the collage as six full-width lead prints followed by a four-up contact-sheet strip. Desktop's ~--print-x~ / ~--print-y~ / ~--print-width~ composition is never read at that width.
+
+- *Hero prints must not overlap on mobile.* Negative margins on ~.hero-print~ (previously ~nth-of-type(4)~ and ~(6)~) land on the caption band and bury the subject's name. Overlap is a desktop-only device.
+
+- *The mobile photo wall must not repeat hero photographs.* Of the 26 desktop wall cards, ten are hidden below ~820px~ and excluded from the mobile PhotoSwipe sequence: eight overlap the mobile hero, and two are additional preserved exclusions in ~mobilePreservedHiddenWallIds~. The 16 visible mobile cards are numbered ~1~–~16~.
+
+- *The mobile photo wall must stay in strict document order* — ~grid-auto-flow: row~ below ~820px~, never ~dense~. Every visible card occupies one full-width row; portrait media uses ~4 / 5~ and landscape media uses ~3 / 2~. Seth Rogen, Stephen Root, Ella Hunt, Demis Hassabis, Anna Kendrick, Jack Johnson, and the two separate Oslo torchlight-procession photographs follow Lisa Gilroy as positions ~9~–~16~. Jack is DOM child ~24~ and mobile position ~14~; the torchlight photographs are DOM children ~25~–~26~ and mobile positions ~15~–~16~. Changing either ~heroPrintLayout~ or ~wallEntries~ can change the exclusion set and invalidates those indices.
+
+- *Hero clothespins are data, not decoration.* Each entry in ~heroPrintLayout~ in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/index.astro][📄 index.astro]] carries a ~pins~ array (~pos~ left/right/centre, ~tilt~, optional ~inset~); the markup renders one ~.clothespin~ per pin, and each counter-rotates its print through ~--pin-rot~ so it hangs near vertical. Two traps: a print that bleeds past the hero's right edge (Bateman–Law, Sweeney) needs a viewport-proportional inset or its pin drifts off canvas on wide screens, and a pin can never paint above a higher-stacked neighbouring print, so a pin on a lapped corner sits at the visible end of the top edge. Moving any print's ~x~ or stacking order means re-checking both.
+
+- *The shared portfolio header hides its inline nav through 1500px* (updated 2026-09-09), which includes laptops. The compact toggle plus ~[data-portfolio-menu-panel]~ provides navigation at those widths and must not be removed. Both menus render from the single ~navLinks~ array in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/components/PortfolioHeader.astro][PortfolioHeader.astro]]; ~.portfolio-nav-primary~ scopes the inline navigation.
+
+- *Homepage weight measurements must come from a production build.* ~npm run dev~ reports roughly ~886KB~ of homepage JavaScript; the 2026-09-09 build requested ~56,936 bytes~ gzipped on mobile and ~240,179 bytes~ on desktop, including the existing desktop Three.js atmosphere. Three.js remains excluded on mobile. See [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/codebase-wisdom.org][📄 codebase-wisdom.org]].
+
+- *The Google Fonts request asks for Newsreader italic at weight 300 only.* Requesting a single italic weight makes Google serve a static instance (~63KB~) rather than a variable font (~147KB~). Every italic in the built site computes to weight 300, so restoring italic 400 costs ~84KB~ on every page for no rendering gain. Verify with a computed-style check before changing it.
+
+- *Responsive image ~sizes~ must be reasoned about at DPR 3.* The profile portrait renders at ~350~ CSS px on a phone, which asks for ~1050~ device px and therefore selects the ~1280w~ derivative, not the ~720w~ one. A derivative that wins at DPR 1–2 can be bypassed entirely on real phones.
+
+- Photo Wall Packery must quantize both axes from the responsive `.grid-sizer`: `columnWidth` and `rowHeight` both reference it, and the hidden sizer keeps `aspect-ratio: 2 / 3`. This prevents mixed 1x1, 2x1, and 2x2 tiles from developing settled holes at wide viewports. Validate both sides of every breakpoint, ultrawide widths through 7680px, and a temporary future 9- or 10-column rule; see `docs/debug/packery-responsive-row-grid-drift.org`.
+
+- Highlights are part of the real photo system: homepage and red-carpet pages also read from src/gallery/highlights/
+
+- Shared metadata helpers now live in src/lib/seo.ts, and JSON-LD rendering is centralized in src/components/StructuredData.astro
+
+- Page-level scripts that import npm packages must use hoisted Astro scripts so Vite bundles them. If built HTML leaves bare imports instead of a bundled /_astro/*.js asset, browser-side features like PhotoSwipe will break.
+
+- Source .webp files in src/gallery/photos/** are derivative siblings of canonical source images. Exclude or dedupe them when building gallery-style source lists, or routes like src/pages/gallery/[...folder].astro can render duplicate photos.
+
+- Coding conventions: Components are PascalCase.astro (e.g., PhotoGrid.astro), modules are camelCase.ts (e.g., galleryData.ts). Tailwind v4 utility-first CSS.
+
+- Site-wide settings live in site.config.mts
+
+- Tests: Vitest framework, tests live in src/data/__tests__/*.test.ts. Run with npm run test. Run npm run lint and npm run prettier before submitting.
+
+- User preference: org-mode is preferred for docs. In org files, use ~...~ instead of backticks for inline code.
+
+** Deployment
+
+- Astro static output
+
+- Deployed via Vercel Git integration
+
+- Custom domain: photos.jaydixit.com
+
+** Commands
+
+- Start dev server: npm run dev
+
+- Build production site: npm run build. In agent shells that stops at the Node version check, so build with ~/Users/jay/.nvm/versions/node/v24.22.1/bin/node node_modules/astro/bin/astro.mjs build~ instead (see the 2026-11-16 entry in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/codebase-wisdom.org][codebase wisdom]]).
+
+- Preview built output: npm run preview
+
+- Run tests: npm run test
+
+- Run lint: npm run lint
+
+- Format repo: npm run prettier
+
+- Regenerate gallery YAML from src/gallery/**: npm run generate
+
+- Generate tags for folder photos: npm run generate-tags
+
+* Reading typography
+- 2026-09-23 — Main Arno reading text defaults to a 26px minimum, with the phone exceptions listed below. Captions, navigation, and metadata may remain smaller. This is a floor, not a cap. Preserve larger display treatments, including the About essay opening and quotation; About introductory text grows to 28px on larger desktops. Its essay body uses ~clamp(30px, 1.85vw, 34px)~ above 900px and 23px on phones (2026-11-26); the local override lives in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/about.astro][about.astro]]. The shared rules live in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/global.css][global.css]].
+- 2026-11-26 — Exception, chosen by Jay from a phone side-by-side of 26, 22, and 20px: below 760px, the two bounce flash pages (cheat sheet and homework) set body text at 22px. At 26px a phone line held about five words and the 32px section headings barely stood above the body. The rule is in the 760px block of [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/styles/bounce-flash.css][bounce-flash.css]].
+- 2026-11-26 — About also has a phone exception. At widths up to 767px, its Arno introduction and essay body use 23px type with 20px between paragraphs, as chosen on iPhone.
+- 2026-11-26 — At widths up to 767px, standard blog posts use 23px Arno body text. At 390px, adjacent prose paragraphs already have a 23px gap. Feature articles have their own typography.

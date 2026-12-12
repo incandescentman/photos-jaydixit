@@ -13,11 +13,11 @@ Last Synced for AI Context: 2025-10-04
 
 * Important Note
 
-The root **CLAUDE.md** file contains legacy documentation. This file (docs/CLAUDE.org) is the canonical documentation entry point. Both should be maintained during transition.
+This file is the documentation map. Start with the [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org][project instructions]] and use the [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/portfolio-developer-reference.org][portfolio developer reference]] for implementation and verification. (2026-12-12.)
 
 * Recent Updates
 - 2026-12-09 — The [[https://photos.jaydixit.com/albums/sundance-film-festival/][published Sundance album]] groups the 2025 premiere and 2026 panel into separate sections. The [[file:../instructions.org::*📐 Content Collection Schema Notes][album schema notes]] explain how to maintain the photo order, sections, and image sources.
-- 2026-11-26 — At widths up to 767px, the About introduction and essay and standard blog body text use 23px Arno. Paragraphs have 20px between them on About and 23px in standard blog prose. The bounce flash cheat sheet and homework use 22px through 760px. See [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org::*Reading typography][Reading typography]] for the current rules.
+- 2026-11-26 — At widths up to 767px, the About introduction and essay and standard blog body text use 23px Arno. Paragraphs have 20px between them on About and 23px in standard blog prose. The bounce flash cheat sheet and homework use 22px through 760px. See [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/portfolio-developer-reference.org::*Reading typography][Reading typography]] for the current rules.
 - 2026-11-09: The shared menu replaces Concerts and Dance with Galleries, placed after Contact and before jaydixit.com; the Photo Galleries page links both collections. The galleries directory moved to ~/galleries/~ with a 301 from ~/gallery/~; individual gallery and photo URLs are unchanged. Added Jay's [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/resources/bounce-flash-cheat-sheet.astro][Bounce Flash Cheat Sheet]] at ~/resources/bounce-flash-cheat-sheet/~, outside the menu, in the site's header, footer, fonts, and colors. Details and verification are in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/work-log.org][the work log]].
 - 2026-11-01: [[file+emacs:/Users/jay/Library/CloudStorage/Dropbox/github/photos-jaydixit/docs/google-photos-photographer-credit-plan.org][Google Photos photographer-credit image intention and plan]] records the selected light designs, exact wording, permanent assets, and first-image placement in shared albums. Assets are local; album uploads remain pending.
 - 2026-10-11: Added the selected Concerts and Dance collections, their event galleries, and shared navigation links. [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/concerts.astro][Concerts]] includes Jack Johnson, Alanis Morissette with St. Vincent, NFG Collective, and Olive; [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/dance.astro][Dance]] presents the five MOCA gala photographs. The Nobel portrait expansion and upright Frances Haugen, Demis Hassabis, and Geoffrey Hinton subtitles are included in this release. Release authorization, checks, and publication state are recorded in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/docs/work-log.org][the work log]].
@@ -145,7 +145,7 @@ Dated Credit Check scan completed September 6, 2026 in New York (2026-09-07T02:2
 * Pre-Session Ritual (DO NOT SKIP)
 
 Every coding session MUST start with:
-1. Read last entry in [[file:work-log.org::*Session Handoff][work-log.org::*Session Handoff]]
+1. Read the latest entry in [[file:work-log.org][the project work log]].
 2. Review "For AI Assistants" section below for navigation guidance
 3. Check [[file:codebase-wisdom.org][codebase-wisdom.org]] for relevant gotchas
 4. Check root [[file:../design-architecture.org][design-architecture.org]] for system architecture
@@ -314,7 +314,7 @@ Preserve source proportions in generated derivatives. Navigation covers may use 
 
 *** Performance
 - Lazy loading for images
-- Homepage and folder-page masonry use deliberate Packery progressive enhancement on desktop/tablet, with a flex-column mobile fallback
+- Photo Wall and folder-page masonry use deliberate Packery progressive enhancement on desktop/tablet, with a flex-column mobile fallback
 - Minimal client-side JavaScript
 - Cloudinary for automatic optimization
 
@@ -327,9 +327,9 @@ Prevention: Load [[file:CLAUDE.org::*Core Philosophy][CLAUDE.org::*Core Philosop
 Frequency: High - Violates fundamental principle
 
 *** Pattern: Replacing The Deliberate Packery Layout        :performance:HIGH_SEVERITY:2025-10:
-Problem: LLM suggests replacing the existing Packery homepage or folder-page masonry engine.
-Fix: Keep Packery. For homepage edge-balance work, use the current contract in [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]] instead of proposing a new layout engine.
-Prevention: Check [[file:design-architecture.org::*Masonry Layout][design-architecture.org::*Masonry Layout]] and [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]]
+Problem: LLM suggests replacing the existing Packery Photo Wall or folder-page masonry engine.
+Fix: Keep Packery. For Photo Wall edge-balance work, use the current contract in [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]] instead of proposing a new layout engine.
+Prevention: Check [[file:design-architecture.org::*2. Responsive Layout Strategy][design-architecture.org::*2. Responsive Layout Strategy]] and [[file:packery-edge-to-edge-configuration.org][packery-edge-to-edge-configuration.org]]
 Frequency: Medium - Packery is a deliberate product choice
 
 *** Pattern: Breaking Cloudinary URL Patterns                :cloudinary:HIGH_SEVERITY:2025-10:
@@ -358,7 +358,8 @@ Frequency: Very High
 
 ** Quick Reference
 
-*** To add a new gallery:
+*** How to add a gallery
+Read and follow [[file:../instructions.org][the publication protocol]]. Use the remote registry for new Cloudinary-backed gallery photos. For a local filesystem gallery only, follow these steps.
 1. Create folder in `src/gallery/photos/[gallery-name]/`
 2. Add photos to folder
 3. Create `tags.json` for gallery metadata (optional)
@@ -390,7 +391,7 @@ Frequency: Very High
 8. Bio guidelines: omit bio for household names. Use achievement-first descriptors for less recognizable people (e.g., "Nobel Prize-winning physicist"). Avoid generic labels like "Actor".
 
 *** To modify gallery layout:
-1. Check [[file:design-architecture.org::*Masonry Layout][design-architecture.org::*Masonry Layout]] first
+1. Check [[file:design-architecture.org::*2. Responsive Layout Strategy][design-architecture.org::*2. Responsive Layout Strategy]] first
 2. Modify CSS in layout component
 3. Test responsive behavior
 4. Verify lazy loading still works
@@ -399,7 +400,7 @@ Frequency: Very High
 *** To debug Cloudinary issues:
 1. Check [[file:codebase-wisdom.org][codebase-wisdom.org]] for similar issues
 2. Verify API credentials in `.env`
-3. Check content layer sync logs
+3. Check the affected registry entry or local photo source and the URL the page actually renders.
 4. Test URL transformations manually
 5. Clear API cache if needed
 
@@ -425,9 +426,9 @@ Frequency: Very High
 - `pnpm run build` - Build for production
 - `pnpm run preview` - Preview production build
 
-** Cloudinary Sync
-- `pnpm run sync` - Sync Cloudinary assets to content layer
-- Check logs in `/logs` directory
+** Cloudinary gallery delivery
+- Follow [[file:../instructions.org][the publication protocol]] to publish and verify remote gallery entries.
+- Check the [[file:../src/data/remote-photos.json][remote registry]] and delivery URL for each affected photo.
 
 ** Deployment
 - Push to ~origin/main~ → Vercel Git integration auto-deploys [[https://photos.jaydixit.com][photos.jaydixit.com]] when connected
