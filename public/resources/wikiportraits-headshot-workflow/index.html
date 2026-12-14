@@ -69,11 +69,10 @@ Afterward, save the old and new names in a CSV in the working folder. Verify eac
 <li><strong>Export JPEGs for Headshot Tools.</strong> Use quality 80 (or the equivalent in your app), sRGB and 2,048 pixels on the long edge.</li></ul>
 </section>
 <section id="lightroom"><h2>If you want to use Lightroom Classic</h2>
-<p>If Lightroom Classic replaces the person’s name with a date or a sequence number when you import or export, Headshot Tools won’t know whose gallery the photo belongs in. We made two filename templates that prevent this. A filename template is a naming rule you pick in Lightroom’s import or export window. You can download ours below.</p>
-<ul><li><strong>WikiPortraits Import</strong> keeps the filename from Capture One, even if your usual import preset would rename the photo.</li>
-<li><strong>WikiPortraits Export</strong> adds <code>_WikiPortraits</code> to the original filename when you export a JPEG.</li></ul>
-<p>For example, <code>Rivera_Alex_317-0042.ARW</code> becomes <code>Rivera_Alex_317-0042_WikiPortraits.jpg</code>.</p>
-<p><a href="templates/WikiPortraits-Lightroom-Templates.zip" download><strong>Download the Lightroom Classic filename templates (ZIP)</strong></a></p>
+<p>Here are two Lightroom Classic templates you can download. They’re small files that tell Lightroom how to name your photos when you import and export them. They keep each person’s name and participant ID at the start of the filename, so Headshot Tools can put every photo in the right gallery.</p>
+<ul><li><strong>WikiPortraits Import</strong> keeps the filename from Capture One when you import, even if your usual import preset would rename the photos.</li>
+<li><strong>WikiPortraits Export</strong> names each exported JPEG after its original file, with <code>_WikiPortraits</code> added. For example, <code>Rivera_Alex_317-0042.ARW</code> becomes <code>Rivera_Alex_317-0042_WikiPortraits.jpg</code>.</li></ul>
+<p><a href="templates/WikiPortraits-Lightroom-Templates.zip" download><strong>Download the two templates (ZIP)</strong></a></p>
 <ol><li><strong>Install once.</strong> Unzip the download. In Lightroom Classic, open Preferences → Presets → Show All Other Lightroom Presets. Open the Lightroom folder, then <strong>Filename Templates</strong>. Put both <code>.lrtemplate</code> files there and restart Lightroom Classic.</li>
 <li><strong>On import,</strong> fix any wrong names first (see <a href="#names">Check for wrong filenames</a>). If you choose <strong>Add</strong>, Lightroom leaves the filenames alone. If you’re copying or moving files, choose your usual import preset first. Then under <strong>File Renaming</strong>, check <strong>Rename Files</strong> and choose <strong>WikiPortraits Import</strong>.</li>
 <li><strong>On export,</strong> in File Naming, check <strong>Rename To</strong> and choose <strong>WikiPortraits Export</strong>.</li>
