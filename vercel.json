@@ -21,6 +21,10 @@
 			"headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
 		},
 		{
+			"source": "/resources/wikiportraits-headshot-workflow/:path*",
+			"headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+		},
+		{
 			"source": "/photos/(.*)",
 			"headers": [
 				{
