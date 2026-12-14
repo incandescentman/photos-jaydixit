@@ -6,12 +6,12 @@
 @media print{main{padding:0}body,header p{font-size:11pt}.layout{display:block}nav{display:none}h1{font-size:32pt}h2{font-size:21pt}h3{font-size:14pt}h2,h3{break-after:avoid}aside,li{break-inside:avoid}section{margin-bottom:14pt;padding-bottom:10pt}a{color:inherit}}
 .copy-tools button{background:#234bb0;color:white;border:0;border-radius:5px;padding:10px 16px;font:600 16px/1.5 system-ui;cursor:pointer}.copy-tools button:hover{background:#18377e}.copy-tools button:focus-visible{outline:3px solid #192c40;outline-offset:3px}.copy-tools span{font-size:16px;margin-left:12px}@media print{.copy-tools{display:none}}</style></head>
 <body><main><header><small>WikiPortraits Studio</small><h1>Headshot workflow</h1>
-<p>Before you take anyone’s picture, double-click their name in the queue. Take one shot and look at the filename. If it’s their name, keep going. If it’s wrong, double-click again and check the next shot.</p></header>
+<p>Before you take anyone’s picture, double-click their name in the Headshot Tools queue. Take one shot and look at the filename. If it’s their name, keep going. If it’s wrong, double-click again and check the next shot.</p></header>
 <div class="layout"><nav aria-label="Jump to a step">
 <a href="#setup">Before the line opens</a><a href="#queue">Each person</a><a href="#why">Why names go wrong</a><a href="#faq">FAQ</a><a href="#backup">Backing up</a><a href="#names">Checking filenames</a><a href="#editing">Editing</a><a href="#lightroom">Lightroom Classic</a><a href="#delivery">Sending &amp; handoff</a>
 </nav><article>
 <section id="setup"><h2>Set up before the line opens</h2>
-<ol><li>Open the event in Headshot Tools and the session for this event in Capture One.</li>
+<ol><li>In Headshot Tools, open the job for this event. In Capture One, open the event’s session.</li>
 <li>In Capture One, open Next Capture Naming and put <strong>Clipboard Contents</strong> first, followed by <strong>4 Digit Counter</strong>. That puts the person’s name and participant ID at the beginning of the filename and the frame number at the end.</li>
 <li>Do a practice run on a teammate. Double-click their name and take a shot. Check that the filename has their name, and that the file landed on the drive you expect and the drive has plenty of room.</li>
 <li>Decide who’s running the queue, who’s backing up the photos, and who’s sending the photos.</li></ol>
@@ -25,7 +25,7 @@
 <p>If an attendee isn’t in the queue, have them sign up first, so their photos have a gallery to go to. For a teammate or a test shot, type a name for them, copy it, and shoot. Jot down who it was. Then double-click the next person in the queue before you shoot again.</p>
 <aside><strong>If you see a wrong name,</strong> double-click the right person so the next photos are correct. Write down the full filenames of the first and last photo with the wrong name, since frame numbers alone can repeat across cameras and sessions. You’ll rename those photos after the backup.</aside></section>
 <section id="why"><h2>Why names go wrong</h2>
-<p>The camera is plugged into a laptop, and each photo shows up in Capture One a few seconds after you take it. The laptop names every photo after the last person you double-clicked in Headshot Tools, so a photo of Alex Rivera comes out as something like <code>Rivera_Alex_317-0042.ARW</code>. When you upload the finished photos, Headshot Tools uses the beginning of each filename to match the photo to the right gallery. In this example, the part to keep is <code>Rivera_Alex_317-</code>.</p>
+<p>The camera is plugged into a laptop, and each photo shows up in Capture One a few seconds after you take it. The laptop names every photo after the last person you double-clicked in Headshot Tools, so a photo of Alex Rivera comes out as something like <code>Rivera_Alex_317-0042.ARW</code>. When you upload the finished photos, Headshot Tools uses the beginning of each filename to match the photo to the right gallery. In this example, the part to keep is the prefix <code>Rivera_Alex_317-</code>.</p>
 <p>If Alex leaves, Sam steps up, and you forget to double-click Sam, all of Sam’s photos get Alex’s name. Nothing on the screen warns you.</p>
 <p>Don’t copy anything else on that laptop while you’re shooting. The name travels on the clipboard, so copying a link or a message wipes it out, and the next photos come out with the wrong text or just a number.</p>
 <aside><strong>This happened to us.</strong> At Abundance 2026 we shot about 2,500 photos of about 90 people in a day, and a few dozen came out with the wrong name or no name. We fixed some of them only because we could read the person’s badge in the photo.</aside>
@@ -38,36 +38,38 @@
 <li><strong>Count them.</strong> For each folder, write down the number of photos and their total size.</li>
 <li><strong>Copy everything to a different drive.</strong> Quit Capture One first. Copy each whole session folder, along with any photos saved elsewhere. A second folder on the same drive doesn’t count, because if that drive dies you lose both. You can also use Google Drive to make a temporary backup. Make sure the folder isn’t publicly accessible, and check that all the files have finished uploading.</li>
 <li><strong>Check the copy.</strong> Compare the number of photos and their total size in each folder with the originals. Open a few photos from each backup folder.</li>
-<li><strong>Leave the backup alone</strong> and do your editing on the other copy. Don’t erase the original drive or cards until someone has confirmed there are two good copies.</li></ol>
+<li><strong>Leave the backup alone</strong> and do your editing on the other copy. Before erasing a card or drive, make sure you’ll still have two verified copies after you erase it.</li></ol>
 <aside><strong>Why count first?</strong> At Abundance 2026 the two session folders had 670 and 84 photos. Another 1,740 were in a folder on a second drive. If we’d backed up just the session folders, we’d have missed most of the shoot.</aside></section>
 <section id="names"><h2>Check for wrong filenames</h2>
 <p>Do this after the backup and before you import the photos into Lightroom or start editing them in any app.</p>
 <ol><li>Sort the photos by capture time. Each time the person in the photos changes, check that the name in the filename changes with them.</li>
-<li>Check any filenames you wrote down during the shoot, too. If you find a mismatch, use the queue, a badge, or your notes to identify the person. If you’re not sure, ask the person.</li>
-<li>Rename the misnamed files with the right person’s name and participant ID. Keep the frame number at the end exactly as it was, and keep a list of the old and new names.</li></ol>
-<p>Claude Code can do these three steps with you. Quit Capture One, then paste this prompt as it is. If it asks you for someone’s prefix, double-click them in Headshot Tools and paste it.</p>
+<li>Check any filenames you wrote down during the shoot, too. If you find a mismatch, use the queue, a badge, or your notes to identify the person. If you can’t confirm the person or find their participant ID, set those photos aside and ask the event team before uploading them.</li>
+<li>To get the exact prefix, double-click the right name in Headshot Tools. Replace the wrong prefix with the one you just copied. Keep the frame number at the end exactly as it was, and keep a list of the old and new names.</li></ol>
+<p>If you use Claude Code, you can have it check the photos with you and propose the renames. Quit Capture One, copy the prompt below and paste it into Claude Code. It’ll ask which folder to check and show you the photos it flags.</p>
 <div class="copy-tools" hidden><button type="button" id="copy-prompt">Copy prompt</button><span role="status"></span></div>
-<pre id="rename-prompt">Some of my WikiPortraits headshot files may be named for the wrong person. Help me find and fix them.
+<pre id="rename-prompt">Help me find and fix misnamed photos from a WikiPortraits shoot. Ask me for the working folder and any notes I made during the shoot. Leave the backup alone.
 
-Ask me which folder the photos are in, and whether I wrote down any filenames during the shoot. Work only in that folder, never in the backup.
+A filename like Rivera_Alex_317-0042.ARW starts with the participant’s name and ID from Headshot Tools. Capture One kept using that prefix until someone selected the next person. A whole group can have the wrong name, or no name at all.
 
-Each filename starts with the person's prefix from Headshot Tools, such as Rivera_Alex_317-, followed by a frame number. The prefix comes from whoever the photographer selected last, so the usual mistake is that the first photos of a new person still carry the previous person's prefix. A photo can also have no prefix, or other text that was on the clipboard.
+Sort the photos by capture time. Make numbered contact sheets from the embedded previews, with filenames under the photos. Check the full sequence, including photos taken seconds apart. Flag missing or unusual prefixes, changes of person without a change of name, and changes of name without a change of person. Tell me if you can’t read any previews.
 
-Sort the photos by capture time. Within each prefix, look for gaps in capture time where a new person may have stepped up, and compare the embedded previews on both sides of each gap. Also check any filenames I wrote down and every photo without a proper prefix. Wherever the person changes but the prefix doesn't, or the prefix changes but the person doesn't, open those previews for me and ask who's in them. Take the right prefix from that person's correctly named photos, or ask me for it.
+Show me each questionable group with the photos on either side. Ask me which photos belong together and who’s in them. Get the exact prefix from a photo I confirm is correct, or ask me to double-click the person in Headshot Tools and paste the result. Skip test shots and leave uncertain cases for me to review. Never invent an ID.
 
-When renaming, replace only the prefix. Keep the frame number, its leading zeros and the extension exactly as they are. Rename matching sidecar files too, such as .xmp files and the .cos files in Capture One's CaptureOne/Settings folders. Before renaming anything, check that none of the new names already exists, show me every old and new name, and wait for my OK. Afterward, save the list of old and new names as a CSV file in the folder, and confirm that the number of photos hasn't changed.</pre>
+Show me every proposed rename, including matching XMP and Capture One .cos sidecars. Keep frame numbers, leading zeros and extensions. Skip conflicts. Never overwrite files. Wait for my OK before renaming anything.
+
+Afterward, save the old and new names in a CSV in the working folder. Verify each rename and the photo count. List anything still unresolved.</pre>
 <p>Don’t send or upload a photo until you’re sure who’s in it.</p>
 <aside><strong>Renaming a lot of files?</strong> Try one first and check that Capture One still shows its edits. If you rename a photo outside Capture One, its edits can get left behind under the old name.</aside></section>
 <section id="editing"><h2>Pick and edit the photos</h2>
-<p>Use whatever app you like. Capture One is fine, and so is anything else.</p>
+<p>Use your preferred editing app.</p>
 <ul><li><strong>Start with each person’s last few photos and work backward.</strong> We often adjust and improve the lighting, framing, and posing as we photograph someone, so some of the best shots are toward the end.</li>
 <li><strong>Aim to deliver 3–5 good portraits per person.</strong></li>
 <li><strong>Keep the original filename prefix intact.</strong> Some apps rename files on import or export. Check that the filename still starts with the right person’s name and participant ID, including the dash after the number, as in <code>Rivera_Alex_317-</code>.</li>
-<li>Stars and edits you make in one app usually don’t show up in another, so pick one app and stay in it if you can.</li>
+<li>If you switch apps, check that your picks and edits carry over before you process the whole batch.</li>
 <li><strong>Export JPEGs for Headshot Tools.</strong> Use quality 80 (or the equivalent in your app), sRGB and 2,048 pixels on the long edge.</li></ul>
 </section>
 <section id="lightroom"><h2>If you want to use Lightroom Classic</h2>
-<p>You can download two filename templates for Lightroom Classic. They help keep each person’s name and participant ID at the start of the filename so Headshot Tools can match the finished photos to their gallery.</p>
+<p>We made two Lightroom Classic filename templates for this workflow, and you can download them below. They help keep each person’s name and participant ID at the start of the filename so Headshot Tools can match the finished photos to their gallery.</p>
 <ul><li><strong>WikiPortraits Import</strong> keeps the filename from Capture One, even if your usual import preset would rename the photo.</li>
 <li><strong>WikiPortraits Export</strong> adds <code>_WikiPortraits</code> to the original filename when you export a JPEG.</li></ul>
 <p>For example, <code>Rivera_Alex_317-0042.ARW</code> becomes <code>Rivera_Alex_317-0042_WikiPortraits.jpg</code>.</p>
@@ -79,7 +81,7 @@ When renaming, replace only the prefix. Keep the frame number, its leading zeros
 <aside><strong>Did you fix a name after import?</strong> The export template would bring back the old name. For those photos, uncheck <strong>Rename To</strong> to keep the corrected filename.</aside></section>
 <section id="delivery"><h2>Upload the photos and hand off</h2>
 <ol><li><strong>Test one JPEG.</strong> Put it in an otherwise empty folder. In Headshot Tools, open the job’s <strong>Upload Utility</strong> and choose <strong>Select Images Folder…</strong>. Select that folder. The utility automatically uploads photos in it and keeps watching for new ones.</li>
-<li>Click the person’s name on the job page. Once you see the right photo in their gallery, add the remaining finished JPEGs to the folder.</li>
+<li>Click the person’s name on the job page. If the photo is missing or in the wrong gallery, check the job and compare the JPEG’s prefix with the one in Headshot Tools. Resolve any mismatch before adding the remaining JPEGs to the watched folder. Once the test photo is in the right gallery, add the rest.</li>
 <li>When the uploads finish, click each participant’s name. Check that their photos are there and nobody else’s photos appear in their gallery.</li>
 <li>On the job page, open the three-dot menu above the participant list and choose <strong>Export CSV</strong>. The file contains registration information and gallery links. Send it privately to Jenny (Jennifer 8. Lee).</li></ol>
 <p><strong>WikiPortraits emails the gallery links.</strong> Don’t send them yourself through Headshot Tools.</p>
