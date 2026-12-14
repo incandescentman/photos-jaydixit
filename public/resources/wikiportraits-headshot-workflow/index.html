@@ -4,7 +4,7 @@
 *{box-sizing:border-box}html{color-scheme:light;scroll-padding-top:1.5rem}body{margin:0;color:#192c40;background:white;font:19px/1.55 system-ui,-apple-system,sans-serif}main{max-width:1200px;padding:42px 5% 90px;margin:auto}header{border-top:5px solid #234bb0;border-bottom:2px solid;padding:25px 0 30px}small{font:bold 16px/1.4 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#234bb0}h1,h2{font:normal clamp(44px,6vw,84px)/1.05 "Iowan Old Style",Georgia,serif;letter-spacing:-.04em;margin:10px 0 18px;text-wrap:balance}header p{max-width:41em;font-size:22px;margin:0}h2{font-size:clamp(34px,3vw,45px);margin:0 0 22px}h3{font-size:22px;margin:1.4em 0 .4em}a{color:#2047ab;text-underline-offset:4px}a:hover,a:focus-visible{background:#eaf1ff;color:#112a72}a:focus-visible{outline:3px solid #2452cd;outline-offset:3px}.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:6%;margin-top:36px}nav{align-self:start;position:sticky;top:30px;display:grid;gap:5px;font-size:18px}nav a{text-decoration:none;padding:5px 0}article{max-width:40em}section{border-bottom:1px solid #cbd4e2;padding-bottom:28px;margin-bottom:36px}li{padding-left:.25em;margin:.65em 0}li::marker{color:#234bb0;font-weight:650}ol,ul{padding-left:1.5em}aside{border-left:4px solid #234bb0;background:#eff5ff;padding:16px 20px;margin:22px 0 8px}code{font: .96em/1.5 Menlo,monospace;overflow-wrap:anywhere;color:#18377e}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Menlo,monospace;color:#18377e;background:#f6f8fc;border:1px solid #cbd4e2;padding:16px 18px;margin:16px 0}p{margin:.65em 0}
 @media(max-width:900px){main{padding:24px 5% 48px}.layout{display:block;margin-top:18px}nav{display:flex;position:static;flex-wrap:wrap;gap:4px 20px;padding-bottom:20px;border-bottom:1px solid #cbd4e2;margin-bottom:26px}nav a{text-decoration:underline}body{font-size:18px}header p{font-size:20px}}
 @media print{main{padding:0}body,header p{font-size:11pt}.layout{display:block}nav{display:none}h1{font-size:32pt}h2{font-size:21pt}h3{font-size:14pt}h2,h3{break-after:avoid}aside,li{break-inside:avoid}section{margin-bottom:14pt;padding-bottom:10pt}a{color:inherit}}
-</style></head>
+.copy-tools button{background:#234bb0;color:white;border:0;border-radius:5px;padding:10px 16px;font:600 16px/1.5 system-ui;cursor:pointer}.copy-tools button:hover{background:#18377e}.copy-tools button:focus-visible{outline:3px solid #192c40;outline-offset:3px}.copy-tools span{font-size:16px;margin-left:12px}@media print{.copy-tools{display:none}}</style></head>
 <body><main><header><small>WikiPortraits Studio</small><h1>Headshot workflow</h1>
 <p>Before you take anyone’s picture, double-click their name in the queue. Take one shot and look at the filename. If it’s their name, keep going. If it’s wrong, double-click again and check the next shot.</p></header>
 <div class="layout"><nav aria-label="Jump to a step">
@@ -46,7 +46,8 @@
 <li>Check any filenames you wrote down during the shoot, too. If you find a mismatch, use the queue, a badge, or your notes to identify the person. If you’re not sure, ask the person.</li>
 <li>Rename the misnamed files with the right person’s name and participant ID. Keep the frame number at the end exactly as it was, and keep a list of the old and new names.</li></ol>
 <p>Claude Code can do these three steps with you. Quit Capture One, then paste this prompt as it is. If it asks you for someone’s prefix, double-click them in Headshot Tools and paste it.</p>
-<pre>Some of my WikiPortraits headshot files may be named for the wrong person. Help me find and fix them.
+<div class="copy-tools" hidden><button type="button" id="copy-prompt">Copy prompt</button><span role="status"></span></div>
+<pre id="rename-prompt">Some of my WikiPortraits headshot files may be named for the wrong person. Help me find and fix them.
 
 Ask me which folder the photos are in, and whether I wrote down any filenames during the shoot. Work only in that folder, never in the backup.
 
@@ -66,10 +67,13 @@ When renaming, replace only the prefix. Keep the frame number, its leading zeros
 <li><strong>Export JPEGs for Headshot Tools.</strong> Use quality 80 (or the equivalent in your app), sRGB and 2,048 pixels on the long edge.</li></ul>
 </section>
 <section id="lightroom"><h2>If you want to use Lightroom Classic</h2>
-<p><a href="templates/WikiPortraits-Lightroom-Templates.zip" download><strong>Download both Lightroom filename templates (ZIP)</strong></a></p>
-<p>The import template keeps the filename from Capture One. The export template adds <code>_WikiPortraits</code> to that name. For example, <code>Rivera_Alex_317-0042.ARW</code> becomes <code>Rivera_Alex_317-0042_WikiPortraits.jpg</code>.</p>
+<p>You can download two filename templates for Lightroom Classic. They help keep each person’s name and participant ID at the start of the filename so Headshot Tools can match the finished photos to their gallery.</p>
+<ul><li><strong>WikiPortraits Import</strong> keeps the filename from Capture One, even if your usual import preset would rename the photo.</li>
+<li><strong>WikiPortraits Export</strong> adds <code>_WikiPortraits</code> to the original filename when you export a JPEG.</li></ul>
+<p>For example, <code>Rivera_Alex_317-0042.ARW</code> becomes <code>Rivera_Alex_317-0042_WikiPortraits.jpg</code>.</p>
+<p><a href="templates/WikiPortraits-Lightroom-Templates.zip" download><strong>Download the Lightroom Classic filename templates (ZIP)</strong></a></p>
 <ol><li><strong>Install once.</strong> Unzip the download. In Lightroom Classic, open Preferences → Presets → Show All Other Lightroom Presets. Open the Lightroom folder, then <strong>Filename Templates</strong>. Put both <code>.lrtemplate</code> files there and restart Lightroom Classic.</li>
-<li><strong>On import,</strong> fix any wrong names first (see <a href="#names">Check for wrong filenames</a>). Then choose any import preset you normally use. In File Renaming, check <strong>Rename Files</strong> and choose <strong>WikiPortraits Import</strong>.</li>
+<li><strong>On import,</strong> fix any wrong names first (see <a href="#names">Check for wrong filenames</a>). If you choose <strong>Add</strong>, Lightroom leaves the filenames alone. If you’re copying or moving files, choose your usual import preset first. Then under <strong>File Renaming</strong>, check <strong>Rename Files</strong> and choose <strong>WikiPortraits Import</strong>.</li>
 <li><strong>On export,</strong> in File Naming, check <strong>Rename To</strong> and choose <strong>WikiPortraits Export</strong>.</li>
 <li><strong>Test one photo.</strong> Check the person’s name, participant ID and frame number on the exported JPEG before exporting the batch.</li></ol>
 <aside><strong>Did you fix a name after import?</strong> The export template would bring back the old name. For those photos, uncheck <strong>Rename To</strong> to keep the corrected filename.</aside></section>
@@ -81,4 +85,19 @@ When renaming, replace only the prefix. Keep the frame number, its leading zeros
 <p><strong>WikiPortraits emails the gallery links.</strong> Don’t send them yourself through Headshot Tools.</p>
 <p>Before anything goes on Wikimedia Commons, check with the event team that the person said yes to publishing. Double-check their name, the event, the year, the photographer, and the license. Leave participant IDs and contact details out of anything public, including Commons filenames.</p>
 <aside><strong>Handing off to someone else?</strong> Tell them who you finished last, where the photos and backups are, whether the backups have been checked, which photos still have name problems, which ones still need editing, and what’s been uploaded.</aside></section>
-</article></div></main></body></html>
+</article></div></main><script>
+const button = document.getElementById('copy-prompt');
+const promptText = document.getElementById('rename-prompt');
+button.parentElement.hidden = false;
+button.onclick = async () => {
+  const status = button.nextElementSibling;
+  try {
+    await navigator.clipboard.writeText(promptText.textContent);
+    status.textContent = 'Copied';
+  } catch {
+    const selection = window.getSelection();
+    selection.selectAllChildren(promptText);
+    status.textContent = 'Prompt selected. Choose Copy.';
+  }
+};
+</script></body></html>
