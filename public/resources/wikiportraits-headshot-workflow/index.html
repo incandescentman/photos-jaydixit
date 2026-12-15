@@ -64,17 +64,23 @@
 <p class="partnote">This part is for after the event, when you’re back home with the photos. Before you start, make sure you backed them up and checked the backup (see <a href="#backup">Back up the photos</a>).</p>
 <section id="names"><h2>Check for wrong filenames</h2>
 <p>Do this after the backup and before you import the photos into Lightroom or start editing them in any app. You can do it by hand with the steps below, or have Claude Code do it with you using the prompt after them.</p>
-<ol><li>Sort the photos by capture time. Each time the person in the photos changes, check that the name in the filename changes with them.</li>
+<ol><li>Sort the photos by capture time. Each time the person changes, check that the name changes too. Each time the name changes, check that you’re looking at a different person.</li>
+<li>Go down the Headshot Tools queue and check that every name has photos. Check all your working folders for names that aren’t in the queue. Look through the photos under each name to make sure they all show the same person. If you missed a name change, two people’s portraits could go to the same gallery, leaving one person without photos and sending their portraits to someone else.</li>
+<li>Put one portrait from each sitting side by side, even if the sittings were hours apart. Look for the same face under two different names. This can happen when someone comes back for another portrait.</li>
 <li>Check any filenames you wrote down during the shoot, too. If you find a mismatch, use the queue, a badge, or your notes to identify the person. If you can’t confirm the person or find their participant ID, set those photos aside and ask the event team before uploading them.</li>
 <li>To get the exact prefix, double-click the right name in Headshot Tools. Replace the wrong prefix with the one you just copied. Keep the frame number at the end exactly as it was, and keep a list of the old and new names.</li></ol>
 <aside><strong>Renaming a lot of files?</strong> Try one first and check that Capture One still shows its edits. If you rename a photo outside Capture One, its edits can get left behind under the old name.</aside>
-<p>If you use Claude Code, you can have it check the photos with you and propose the renames. Quit Capture One, copy the prompt below and paste it into Claude Code. It’ll ask which folder to check and show you the photos it flags.</p>
+<p>If you use Claude Code, you can have it check the photos with you and propose the renames. Quit Capture One, copy the prompt below and paste it into Claude Code. It’ll ask for your working folders, the Headshot Tools queue or participant list, and any notes you took. It’ll report what it found before suggesting any renames.</p>
 <div class="copy-tools" hidden><button type="button" id="copy-prompt">Copy prompt</button><span role="status"></span></div>
-<pre id="rename-prompt">Help me find and fix misnamed photos from a WikiPortraits shoot. Ask me for the working folder and any notes I made during the shoot. Leave the backup alone.
+<pre id="rename-prompt">Help me find and fix misnamed photos from a WikiPortraits shoot. Ask me for all the working folders, the Headshot Tools queue or participant list, and any notes I made during the shoot. Leave the backup alone.
 
 A filename like Rivera_Alex_317-0042.ARW starts with the participant’s name and ID from Headshot Tools. Capture One kept using that prefix until someone selected the next person. A whole group can have the wrong name, or no name at all.
 
 Sort the photos by capture time. Make numbered contact sheets from the embedded previews, with filenames under the photos. Check the full sequence, including photos taken seconds apart. Flag missing or unusual prefixes, changes of person without a change of name, and changes of name without a change of person. Tell me if you can’t read any previews.
+
+Compare a portrait from every sitting across all folders, even if the sittings were hours apart. Look for the same person under different names and different people under the same name. Compare the photos with the queue. Flag anyone on the list with no matching portrait and anyone pictured without a matching entry. A name in a filename alone doesn’t confirm who’s pictured. If the list is unavailable, finish the visual checks and say you couldn’t verify coverage against the queue.
+
+Before proposing any renames, give me a short audit report. Say how many photos you checked. List each issue with the names, affected frame numbers, and what you saw. Separate confirmed mismatches from likely matches and unknown identities. Say whether you spotted any other mix-ups.
 
 Show me each questionable group with the photos on either side. Ask me which photos belong together and who’s in them. Get the exact prefix from a photo I confirm is correct, or ask me to double-click the person in Headshot Tools and paste the result. Skip test shots and leave uncertain cases for me to review. Never invent an ID.
 

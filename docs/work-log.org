@@ -1,6 +1,10 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-14 — WikiPortraits filename checks
+
+The [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][volunteer guide]] and its [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][site copy]] now cover checking the queue and comparing separate sittings across folders. The prompt requests a report before proposed renames so photographers can catch portraits headed to the wrong gallery.
+
 * 2026-12-12 — Portfolio instructions and reference
 
 Moved the implementation guide to [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/portfolio-developer-reference.org][the portfolio developer reference]] so unrelated work in this checkout does not load it. The [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org][project instructions]] retain immediate safeguards and direct portfolio work to the guide. Corrected gallery sources, the scope of Packery and the documentation links.
