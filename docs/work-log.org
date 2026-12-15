@@ -1,6 +1,10 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-15 — WikiPortraits participant checks
+
+The [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][volunteer guide]] and its [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][site copy]] now explain how to compare the people photographed with exported JPEGs before upload and with live galleries afterward. Both checks start from the shoot because an entire sitting can disappear from the final selection even when every selected photo uploads successfully. The filename, export and gallery checks each have a separate prompt for Claude Code or Codex.
+
 * 2026-12-14 — WikiPortraits filename checks
 
 The [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][volunteer guide]] and its [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][site copy]] now cover checking the queue and comparing separate sittings across folders. The prompt requests a report before proposed renames so photographers can catch portraits headed to the wrong gallery.
