@@ -1,0 +1,43 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import FlashGuideNav from '../../components/FlashGuideNav.astro';
+import body from '../../data/off-camera-softbox-cheat-sheet-body.html?raw';
+import '../../styles/bounce-flash.css';
+export const resource = { title: 'Off-Camera Softbox Cheat Sheet' };
+---
+
+<MainLayout
+	title={resource.title}
+	description="PhotoUno Portable Flash with Patricia Burmicky."
+	useArnoPro
+	photoFooter
+>
+	<div class="bfcs">
+		<FlashGuideNav />
+		<div class="bfcs-wrap" set:html={body} />
+	</div>
+</MainLayout>
+<style>
+	.bfcs :global(.place-fig) {
+		max-width: 30rem;
+		margin: 1rem auto;
+	}
+	.bfcs :global(.settings) {
+		padding: 1.2rem;
+		background: white;
+		margin-block: 1rem;
+	}
+	.bfcs :global(.notes) {
+		margin-block: 1rem;
+	}
+	.bfcs :global(.source-note) {
+		font: 500 1rem/1.5 var(--sans);
+	}
+	.bfcs :global(.setup-figs figure) {
+		flex: 0 1 45%;
+		min-width: min(100%, 17rem);
+	}
+	.bfcs :global(.notes p + p) {
+		margin-top: 0.75rem;
+	}
+</style>

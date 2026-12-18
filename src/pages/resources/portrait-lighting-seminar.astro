@@ -5,6 +5,7 @@
 // Unlisted (Jay, 2026-12-10: "for kevin and jenny only"): resource.unlisted keeps it off the
 // Resources index, src/lib/indexing.ts keeps it out of the sitemap and marks it noindex,nofollow,
 // and vercel.json sends X-Robots-Tag for the page and its images.
+import FlashGuideNav from '../../components/FlashGuideNav.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import PhotoSwipeLightbox from '../../components/PortfolioLightbox.astro';
 import body from '../../data/portrait-lighting-seminar-body.html?raw';
@@ -56,6 +57,7 @@ if (toc.length < 2) throw new Error('Seminar contents list found too few section
 	photoFooter
 >
 	<div class="bfcs bfcs-seminar">
+		<FlashGuideNav />
 		<div class="bfcs-layout">
 			<div class="bfcs-wrap bfcs-intro" set:html={intro} />
 			<details class="bfcs-toc-compact" data-toc-compact>

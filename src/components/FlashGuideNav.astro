@@ -1,0 +1,52 @@
+---
+const pages = [
+	['bounce-flash-cheat-sheet', 'Bounce flash'],
+	['bounce-flash-homework', 'Homework'],
+	['flash-and-ambient-light', 'Flash and ambient light'],
+	['off-camera-softbox-cheat-sheet', 'Off-camera softbox'],
+	['portrait-lighting-seminar', 'Portrait lighting'],
+];
+---
+
+<nav aria-label="Flash photography">
+	{
+		pages.map(([slug, label]) => {
+			const href = '/resources/' + slug + '/';
+			return (
+				<a
+					href={href}
+					aria-current={
+						Astro.url.pathname.replace(/\/$/, '') === href.slice(0, -1) ? 'page' : undefined
+					}
+				>
+					{label}
+				</a>
+			);
+		})
+	}
+</nav>
+<style>
+	nav {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.25rem;
+		max-width: 64rem;
+		margin: 0 auto 1.5rem;
+		padding: 0 1.25rem 1rem;
+		border-bottom: 1px solid currentColor;
+		font: 500 1rem/1.4 var(--sans);
+	}
+	a {
+		color: inherit;
+		text-underline-offset: 4px;
+	}
+	a:hover,
+	a:focus-visible,
+	a[aria-current] {
+		color: var(--portfolio-red);
+	}
+	a[aria-current] {
+		font-weight: 700;
+		text-decoration: none;
+	}
+</style>

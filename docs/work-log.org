@@ -1,6 +1,10 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-18 — Flash and ambient light and off-camera softbox
+
+The five flash resources share [[file:../src/components/FlashGuideNav.astro][navigation]]. Class 4 pairs the two daylight exposures. Class 5 shows how to place a softbox. The [[file:/Users/jay/Dropbox/github/portable-flash-guide/scripts/build-photos-site-copy.py][guide exporter]] supplies both bodies and the new illustrations.
+
 * 2026-12-15 — WikiPortraits participant checks
 
 The [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][volunteer guide]] and its [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][site copy]] now explain how to compare the people photographed with exported JPEGs before upload and with live galleries afterward. Both checks start from the shoot because an entire sitting can disappear from the final selection even when every selected photo uploads successfully. The filename, export and gallery checks each have a separate prompt for Claude Code or Codex.

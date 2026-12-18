@@ -1,0 +1,58 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import FlashGuideNav from '../../components/FlashGuideNav.astro';
+import body from '../../data/flash-and-ambient-light-body.html?raw';
+import '../../styles/bounce-flash.css';
+export const resource = { title: 'Flash and Ambient Light' };
+---
+
+<MainLayout
+	title={resource.title}
+	description="PhotoUno Portable Flash with Patricia Burmicky."
+	useArnoPro
+	photoFooter
+>
+	<div class="bfcs">
+		<FlashGuideNav />
+		<div class="bfcs-wrap" set:html={body} />
+	</div>
+</MainLayout>
+<style>
+	.bfcs :global(.pair) {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+		gap: 1rem;
+		margin-block: 1rem;
+	}
+	.bfcs :global(.setting) {
+		background: white;
+		padding: 1rem 1.25rem;
+		border: 1px solid #ccc;
+	}
+	.bfcs :global(.setting:last-child) {
+		border-top: 3px solid var(--portfolio-red);
+	}
+	.bfcs :global(.values),
+	.bfcs :global(.eyebrow) {
+		font: 600 1.1rem/1.5 var(--sans);
+	}
+	.bfcs :global(.ask) {
+		border-left: 3px solid var(--bf-gold);
+		padding-left: 1rem;
+	}
+	.bfcs :global(li) {
+		margin-bottom: 0.65rem;
+	}
+	.bfcs :global(.steps) {
+		list-style: decimal;
+		padding-left: 1.3em;
+	}
+	.bfcs :global(.ask),
+	.bfcs :global(.setting p),
+	.bfcs :global(.pair + p) {
+		margin-top: 0.75rem;
+	}
+	.bfcs :global(.setting .values) {
+		font-size: 1.35rem;
+	}
+</style>

@@ -2,6 +2,7 @@
 // The content is generated from the cheat sheet in portable-flash-guide by
 // /Users/jay/Dropbox/github/portable-flash-guide/scripts/build-photos-site-copy.py.
 // Edit the source page there and rerun the script; do not edit the body file here.
+import FlashGuideNav from '../../components/FlashGuideNav.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import PhotoSwipeLightbox from '../../components/PortfolioLightbox.astro';
 import body from '../../data/bounce-flash-cheat-sheet-body.html?raw';
@@ -69,6 +70,7 @@ const labelled = rest.replace(/<table>([\s\S]*?)<\/table>/g, (table, inner: stri
 	photoFooter
 >
 	<div class="bfcs">
+		<FlashGuideNav />
 		<div class="bfcs-layout">
 			<div class="bfcs-wrap bfcs-intro" set:html={intro} />
 			<details class="bfcs-toc-compact" data-toc-compact>

@@ -4,6 +4,7 @@
 // Edit the source page there and rerun the script; do not edit the body file here.
 // The photos are served from Cloudinary (resources/bounce-flash-homework/), uploaded from that
 // page's img folder; each img/NAME.jpg in the body becomes its Cloudinary URL below.
+import FlashGuideNav from '../../components/FlashGuideNav.astro';
 import MainLayout from '../../layouts/MainLayout.astro';
 import PhotoSwipeLightbox from '../../components/PortfolioLightbox.astro';
 import { cldSrcset, cldUrl } from '../../lib/cloudinary';
@@ -42,6 +43,7 @@ if (mapped === 0 || body.includes('"img/'))
 	photoFooter
 >
 	<div class="bfcs bfcs-homework">
+		<FlashGuideNav />
 		<div class="bfcs-wrap" set:html={body} />
 	</div>
 	<PhotoSwipeLightbox
