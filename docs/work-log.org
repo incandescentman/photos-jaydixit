@@ -5,6 +5,8 @@
 
 The five flash resources share [[file:../src/components/FlashGuideNav.astro][navigation]]. Class 4 pairs the two daylight exposures. Class 5 shows how to place a softbox. The [[file:/Users/jay/Dropbox/github/portable-flash-guide/scripts/build-photos-site-copy.py][guide exporter]] supplies both bodies and the new illustrations.
 
+The [[file:../src/data/flash-and-ambient-light-body.html][Class 4 guide]] separates the handout’s metering advice from the explanation of what the meter reads. The [[file:../src/data/off-camera-softbox-cheat-sheet-body.html][Class 5 guide]] gives the handout’s butterfly wording and explains the diagram separately. The exporter leaves out personal annotations and local course navigation.
+
 * 2026-12-15 — WikiPortraits participant checks
 
 The [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][volunteer guide]] and its [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][site copy]] now explain how to compare the people photographed with exported JPEGs before upload and with live galleries afterward. Both checks start from the shoot because an entire sitting can disappear from the final selection even when every selected photo uploads successfully. The filename, export and gallery checks each have a separate prompt for Claude Code or Codex.
