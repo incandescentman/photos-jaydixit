@@ -1,6 +1,14 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-31 — Lightroom script runner and color correction tutorial
+- [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/lightroom-run.sh][scripts/lightroom-run.sh]] runs a short Lua script inside the open Lightroom catalog without bringing Lightroom to the front. It won’t replace another script or an existing export, and it reports a failed render as a failure. Run it once with ~--install~, then quit and reopen Lightroom.
+- The [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-tutorial/index.html][color correction tutorial]] teaches the method with five of the approved photos.
+- The [[file+emacs:/Users/jay/Dropbox/roam/photography/lightroom-skin-tone-correction-guide.org][Lightroom guide]] now covers nearby frames and background cleanup for Commons, and links to the script.
+
+* 2026-12-31 — Commons replacement review
+Updated the [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/instructions.org][publication protocol]] to compare the live file with the export and check the retouching method. Woodall 00682 received a same-file revision for small lettering fragments. Bateman 09492’s full backdrop cleanup remains portfolio-only.
+
 * 2026-12-31 — Jason Bateman portrait without the background logos
 Jay removed the sponsor logos behind Jason Bateman (frame 09492) with Lightroom’s Remove tool and chose that version for the portfolio only: “Leave the Wikipedia alone.” Wikipedia and Commons keep the version with the logos.
 - The new version replaces ~jason-bateman_tiff_2025.jpg~ in both ~src/gallery/photos/red-carpet/tiff/~ and ~src/gallery/highlights/~.

@@ -47,6 +47,8 @@ Wikipedia infobox handoff (Jay, 2026-09-18): After every photograph upload to Wi
 
 Before preparing a Wikipedia placement, read the live article. If it has no infobox, give a thumbnail line to paste after the hatnotes instead of infobox fields. Match the article's existing caption format, such as Spiegelman in 2026 where it read Spiegelman in 2012. For a living person, a current portrait is itself the reason to replace an older infobox photo: it shows readers how the person looks now. Never require the new photo to beat the existing one; that standard keeps the oldest photo in place forever. With each placement, propose the matching Wikidata image (P18) change for Jay's approval.
 
+<<replacing-a-published-photo>>Before replacing a published photo, compare the proposed export side by side with the current full-resolution Commons file. Identify what changed and check how it was done in Lightroom or the export metadata. For background cleanup, distinguish small stray fragments from removing a whole branded backdrop. Check [[https://commons.wikimedia.org/wiki/Commons:Overwriting_existing_files][Commons overwrite guidance]] and, for AI edits to identifiable people, [[https://commons.wikimedia.org/wiki/Commons:AI_images_of_identifiable_people#Altered_images][the disclosure requirements and minor-edit exception]]. Decide separately whether to use a new filename and what to disclose. Describe the actual change in the upload summary. (2026-12-31.)
+
 For a minor correction to the same photograph already on Commons, plan an explicit new-version replacement. Use the existing Commons filename exactly; this preserves the file page, categories, history, and every Wikimedia use of that filename.
 
 #+begin_src sh
