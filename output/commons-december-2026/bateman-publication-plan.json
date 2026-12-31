@@ -1,0 +1,178 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T05:18:52.659Z",
+  "approved_at": "2026-12-31T00:18:52-05:00",
+  "approval_note": "",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-30_commons-full-size",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 1,
+    "ready_count": 1
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-30_commons-full-size/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09492.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09492.jpg",
+      "asset_id": "36efe66a3ada733ae870c3cbe8ce20ef",
+      "sha256": "f8fd133f8e2deafac762c85b67d4cce99bb12663f2a86d9e4113b64ac6aa236a",
+      "file_size": 8700882,
+      "metadata": {
+        "people": [
+          "Jason Bateman"
+        ],
+        "title": "Jason Bateman at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jason Bateman",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/1.8",
+          "ISO": "500",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 14:54:32"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09492."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_f8fd133f.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_f8fd133f.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Jason Bateman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09492.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jason Bateman",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jason Bateman]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_f8fd133f"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_f8fd133f.jpg",
+          "size": "portrait",
+          "caption": "Jason Bateman at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_f8fd133f"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Jason Bateman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09492.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09492.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jason_Bateman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "494abb37151e7127b6fa54fb480f36698b6e7cf0",
+          "timestamp": "2026-12-31T05:19:21Z",
+          "width": 3718,
+          "height": 4647,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T05:19:22.647Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3718,
+        "height": 4647,
+        "long_edge": 4647,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "12651333-9b53-4f98-9bfc-6ea4a74c67ab"
+    }
+  ],
+  "execution": {
+    "phases": {
+      "preflight": {
+        "status": "complete",
+        "started_at": "2026-12-31T05:18:57.532Z",
+        "completed_at": "2026-12-31T05:18:58.558Z"
+      },
+      "portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T05:18:58.559Z"
+      },
+      "commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T05:18:58.559Z",
+        "completed_at": "2026-12-31T05:19:22.651Z"
+      },
+      "cloudinary": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T05:19:22.651Z"
+      },
+      "remote-portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T05:19:22.652Z"
+      },
+      "homepage": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T05:19:22.652Z"
+      },
+      "commons-gallery": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T05:19:22.652Z"
+      },
+      "inventory-commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T05:19:22.653Z",
+        "completed_at": "2026-12-31T05:22:01.196Z"
+      },
+      "inventory-site": {
+        "status": "complete",
+        "started_at": "2026-12-31T05:22:01.206Z",
+        "completed_at": "2026-12-31T05:22:02.318Z"
+      }
+    },
+    "current_phase": null
+  },
+  "completed_at": "2026-12-31T05:22:02.326Z"
+}

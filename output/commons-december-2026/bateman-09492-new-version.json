@@ -1,0 +1,148 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T05:37:05.956Z",
+  "approved_at": "2026-12-31T00:37:28.305047-05:00",
+  "approval_note": "Approved color correction, frame 09492 at 4236 K. Uploaded with scripts/commons-upload.py in new-version mode.",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-09492",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 1,
+    "ready_count": 1
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-09492/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09492.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09492.jpg",
+      "asset_id": "76b0aa937407b54c17329e521fe6ed6c",
+      "sha256": "b3cfe0158c5f2938715b31d5198aae23311b00b128c7be98675c695f40cbaf91",
+      "file_size": 9381294,
+      "metadata": {
+        "people": [
+          "Jason Bateman"
+        ],
+        "title": "Jason Bateman at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jason Bateman",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/1.8",
+          "ISO": "500",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 14:54:32"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09492, 4236 K Lightroom correction."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_b3cfe015.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_b3cfe015.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Jason Bateman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09492.jpg",
+          "replacement_comment": "Refined white balance, highlights and color from the original RAW file.",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jason Bateman",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jason Bateman]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_b3cfe015"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_b3cfe015.jpg",
+          "size": "portrait",
+          "caption": "",
+          "public_id": "highlights/unidentified-person_event_2025_b3cfe015"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "title": "File:Jason Bateman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09492.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_at_the_Toronto_International_Film_Festival,_2025_-_photographed_by_Jay_Dixit_-_09492.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jason_Bateman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "previous": {
+            "timestamp": "2026-12-31T05:19:21Z",
+            "user": "Jaydixit",
+            "size": 8700882,
+            "width": 3718,
+            "height": 4647,
+            "comment": "Uploaded by Jay Dixit through his reviewed local photo publication workflow",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/archive/a/aa/20261231053814%21Jason_Bateman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_at_the_Toronto_International_Film_Festival,_2025_-_photographed_by_Jay_Dixit_-_09492.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/205791521",
+            "sha1": "494abb37151e7127b6fa54fb480f36698b6e7cf0"
+          },
+          "verified_at": "2026-12-31T05:38:36.526314+00:00",
+          "timestamp": "2026-12-31T05:38:27Z",
+          "user": "Jaydixit",
+          "size": 9381294,
+          "width": 3718,
+          "height": 4647,
+          "comment": "Refined white balance, highlights and color from the original RAW file.",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jason_Bateman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_at_the_Toronto_International_Film_Festival,_2025_-_photographed_by_Jay_Dixit_-_09492.jpg",
+          "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/205791521",
+          "sha1": "480ed599012e42500671890bda0f885884f25a93"
+        }
+      },
+      "commons_size_review": {
+        "width": 3718,
+        "height": 4647,
+        "long_edge": 4647,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      }
+    }
+  ]
+}

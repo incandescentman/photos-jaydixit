@@ -1,6 +1,101 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-31 — Jason Bateman portrait without the background logos
+Jay removed the sponsor logos behind Jason Bateman (frame 09492) with Lightroom’s Remove tool and chose that version for the portfolio only: “Leave the Wikipedia alone.” Wikipedia and Commons keep the version with the logos.
+- The new version replaces ~jason-bateman_tiff_2025.jpg~ in both ~src/gallery/photos/red-carpet/tiff/~ and ~src/gallery/highlights/~.
+- Before & After shows the portrait that leads his Wikipedia article, so it now uses its own copy with the logos: [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/assets/images/wikiportraits/jason-bateman_tiff_2025.jpg][wikiportraits/jason-bateman_tiff_2025.jpg]].
+- Still to do when Jay says to push: replace ~highlights/jason-bateman_tiff_2025~ on Cloudinary, which the homepage and Red Carpets pages use. That change goes live immediately, so make it at the same time as the push.
+- All six removals used generative AI (Adobe Firefly). Commons requires the ~{{AI modified}}~ label and a link to the original for photos of people altered with AI ([[https://commons.wikimedia.org/wiki/Commons:AI_images_of_identifiable_people][guideline]]), so don’t upload this version there without them.
+
+* 2026-12-31 — The 14 photos Jay flagged for editing before upload
+Jay picked a version of all 14. Thirteen are on Commons, and each live file matches its export. Brian Cox with Nicole Ansari-Cox (04370) is edited and waiting for Jay’s OK to name her in the caption and filename.
+- Picks are in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/tmp/color-approve-14/index.choices.json][tmp/color-approve-14/index.choices.json]]. The Lightroom settings behind each one are in the [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-record.org][📄 Color Correction Record]].
+- Full-size exports are in [[file:/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/][flagged-14]]. The upload plan and receipts are in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/output/commons-december-2026/flagged-14-publication-plan.json][flagged-14-publication-plan.json]].
+- Text for using them on Wikipedia is in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/output/commons-december-2026/wikipedia-flagged-14.org][wikipedia-flagged-14.org]].
+- Jay picked crops of 04125 (Alexandra Shipp) and 04840 (Esther Perel) as Wikipedia lead photos. Both are on Commons as separate files and lead the two articles ([[https://en.wikipedia.org/w/index.php?diff=1394252249][Shipp edit]], [[https://en.wikipedia.org/w/index.php?diff=1394252250][Perel edit]]). The upload plan is [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/output/commons-december-2026/lead-photo-crops-publication-plan.json][lead-photo-crops-publication-plan.json]].
+- Leo Woodall frames 00685 and 00682 are on Commons, and 00682 leads his article ([[https://en.wikipedia.org/w/index.php?diff=1394258011][Woodall edit]]).
+- The uploader ([[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/photo-publish.js][photo-publish.js]]) now accepts approved photos Jay hasn’t rated. The inventory lists them as ~unreviewed~, and an unrated plan never overwrites a rating already saved there. Agents don’t need to enter a rating to get past the check.
+- Pywikibot has no English Wikipedia login on this Mac. Wikipedia edits go through the edit form in Jay’s signed-in Chrome.
+
+* 2026-12-31 — Published portrait comparisons
+
+Linked the [[file+emacs:/Users/jay/Dropbox/roam/photography/lightroom-skin-tone-correction-guide.org::#published-color-corrections][Lightroom comparison workflow]] from the project instructions. Separate crops and treatments of the same frame get independent review choices.
+
+* 2026-12-31 — Commons typo corrections
+
+Clarified the existing instruction to fix known errors in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/CLAUDE.org::*Publication and Wikipedia handoff][Publication and Wikipedia handoff]]. The same missing words appeared in both fields on 23 Conan O’Brien files. Correcting the event name across the set required no editorial decision.
+
+* 2026-12-31 — Jason Bateman at TIFF and Commons revision tracking
+
+The cooler Lightroom edit of 09492 replaced the earlier [[https://commons.wikimedia.org/wiki/Special:Redirect/page/205791521][Commons portrait]] under the same filename. The portfolio uses 2400 × 3000 copies with the existing title, caption, keywords and people tags. The Cloudinary highlight and the two local copies were updated together.
+
+The [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/publication-inventory.js][publication inventory reader]] now rechecks a file individually when the batch reports an older revision than the upload log and preserves the current revision across history pages.
+
+* 2026-12-31 — Color corrections for Bateman, Law and Conan O'Brien
+
+Eight photos have color-corrected versions on the site and Commons: frames 09583, 09836, 09661 and 09339 from TIFF 2025, the solo Jude Law portrait (01130, TIFF 2024), and Conan O'Brien frames 06719, 07141 and 07162 (SXSW 2024). The Cloudinary copies of the six used as highlights were replaced too. Each correction is a light change to the whole photo, with no masks. The solo Jude Law portrait is stored locally as ~jude-law_tiff.jpg~ and on Cloudinary as ~highlights/jay-dixit_red-carpet_01130~, so both need replacing when it changes.
+
+~conan-obrien_sundance_2024.jpg~ is a SXSW photo, taken March 9, 2024. The filename and gallery path are kept because pages refer to them.
+
+The 2024 H1 Lightroom catalog looks for its originals directly under ~lightroom-photos/~, but they now sit in ~lightroom-photos/2024-H1-photos/~. The SXSW Conan folder was relinked with Photo > Show in Finder > Locate Folder. Four more were reconnected later that night (see the next entry). The other shoots in that catalog still need it.
+
+* 2026-12-31 — Color corrections for 34 more published photos (published)
+Jay picked 33 published photos to color-correct, then added the photo of Kaia Gerber with Cory Michael Smith. Jay approved 31 of them, seven after another round, and kept the published version of the other three. The approved versions are on the site, Cloudinary and Wikimedia Commons. Full-size exports are in [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/][📁 2026-12-31_color-corrections]]. Eight new crops are on Commons, and the Wikipedia articles still show the older crops.
+- What changed in each photo, and why, is in [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-record.org][📄 Color Correction Record]].
+- Where Wikipedia uses a cropped file, crop the corrected photo and replace the one in the article (Jay, 2026-12-31).
+- Nine approved and rejected versions are side by side on the [[file+emacs:/Users/jay/Dropbox/roam/photography/approved-color-pairs/index.html][approved color pairs page]]. How to judge the next correction is in [[file+emacs:/Users/jay/Dropbox/roam/photography/lightroom-skin-tone-correction-guide.org::#judging-color][the Lightroom guide]].
+- Kaia Gerber on the site is the solo crop from frame 02428, ~highlights/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_03_(cropped)~. The photo with Cory Michael Smith (~highlights/kaia-gerber_cory-michael-smith_saturday-night-sundance-premiere~) is the same frame, published brighter and cooler, so it has its own correction, ~gerberduo.jpg~. Lightroom holds the solo photo’s settings; the other settings are in the record.
+- Himesh Patel (05739) and Paul Schrader (03406) were published with settings that are no longer in Lightroom, so Exposure was raised to match the published brightness.
+- Lightroom scripts: ~applyDevelopSettings~ changes only the settings it’s given. A slider moved in one test stays moved in the next unless the script sets it back. The exported file’s embedded ~crs~ metadata shows what was really applied.
+- Reconnected five moved shoots in the first-half 2024 catalog: the Conan O’Brien and Nick Kroll day, improv4humans, Kurzweil and Thompson, ASSSSCAT, and day 3 of WikiConference North America in Toronto.
+
+* 2026-12-30 — How to shortlist Commons portraits
+
+Apply earlier decisions before ranking candidates. Bill Burr reached the picker even though Jay had already ruled out that shoot. Check identities before ranking Wikipedia opportunities and show the actual portraits for review.
+
+Jay needs to reject a photo on sight. A separate names page gave him no way to do that. Keep names and upload decisions independent in the same picker.
+
+** Superseded wording from December 30, 2026
+
+Open one ~html-choice-picker~ with the actual photographs. Show the frame number, known names and two mutually exclusive choices beside each photo, Upload and Needs editing and approval. Start new choices unchecked and restore saved selections and edit notes. Jay judges quality. He can skip any photo without naming anyone or giving a reason.
+
+Both choices count as picks. For Needs editing and approval, save what needs fixing and keep the photo out of the upload queue until Jay approves the edited version. Selecting a photograph does not authorize uploading it.
+
+Open one ~html-choice-picker~ with the actual photographs. Show the frame number, known names and an Upload checkbox beside each photo. Start new choices unchecked and restore saved selections. Jay judges quality. Only photos he checks go on the upload list. He can skip any photo without naming anyone or giving a reason.
+
+Include Done. Until Jay finishes a set, choices are provisional. On Done, record every unchecked photo shown in that set as rejected in the durable Commons review records, keyed by shoot and frame. Exclude those photos from future pickers. Keep other photos of the same person eligible. If Jay revises the set, apply his latest completed choices. Selecting a photograph does not authorize uploading it.
+
+Open one ~html-choice-picker~ with the actual photographs. Show the frame number, known names and an Upload checkbox beside each photo. Start new choices unchecked and restore saved selections. Jay judges quality. Only photos he checks go on the upload list. He can skip any photo without naming anyone or giving a reason. An unchecked photo does not rule out the person. Selecting a photograph does not authorize uploading it.
+
+Open one ~html-choice-picker~ with the actual photographs. Beside each photo, show the frame number, known names and a saved upload choice. Jay judges quality. He can reject a frame immediately without identifying anyone. A rejected frame does not rule out the person. Selecting a photograph does not authorize uploading it.
+
+List each person once. If Jay has uploaded any photo showing them, including a group photo, they’re covered. A shoot name or event program suggests who might be there. Identify the subject in each frame and check the capture date before putting it in the upload picker.
+
+When asking Jay is easiest, show one clear photo per unknown person and ask who it is. For multiple identifications, open a separate browser picker with a saved name field beside each person and a Don’t know option. A contact sheet in Preview or a list of frame numbers makes Jay match answers across windows. Use Jay’s identifications. When useful, check captions, recordings or press photos from the event, or corroborate local face matches against named references.
+
+Label each upload choice with the subject’s name and frame number. In group shots, make clear which person is meant. Before claiming someone has a Wikipedia article, open it, verify the identity and link the article in the picker. Only then use [[file+emacs:/Users/jay/Dropbox/github/credit-check/docs/gap-check.org][📄 Gap Check]] to rank them.
+
+When asking Jay to choose, open the ~html-choice-picker~ with the actual photographs and, where relevant, the current Wikipedia portrait. Jay decides quality. Selecting a photograph does not authorize uploading it.
+
+List each person once. If Jay has uploaded any photo showing them, including a group photo, they’re covered. Treat shoot labels and missing name matches as leads. Use captions and existing identifications to confirm who’s pictured. If a shoot label is ambiguous, check the event notes or journal. If identity is still unclear, show the photo in the picker and ask. Confirm the Wikipedia article is about the same person before using [[file+emacs:/Users/jay/Dropbox/github/credit-check/docs/gap-check.org][📄 Gap Check]] to rank them.
+
+When Jay asks where a Lightroom catalog is, which catalog holds a shoot, or which of his photos aren't on Wikimedia Commons yet, start with [[file+emacs:/Users/jay/Dropbox/roam/notes/20231203204731-lightroom_photo_libraries.org][📄 Lightroom Catalogs and Exports]]. Update that note when a catalog is added, moved or renamed.
+
+For photos missing from Commons, read [[file+emacs:/Users/jay/Dropbox/roam/photography/photos-missing-from-commons.org][📄 Photos Missing From Wikimedia Commons]]. It has one entry per person Jay has photographed who has nothing on Commons. The question is who is missing, never how many frames. If he has uploaded any photo of someone, including a group photo, they aren't missing. Jay decides whether a photo is good enough to upload. Jay, 2026-12-30: "it's about hey you have a photo of Navalny you never uploaded" and "also it has to be a good photo. if it's a terrible photo i'm not going to upload it. i will decide if it's good or not".
+
+Before showing Jay photos of someone on that list, check the [[file+emacs:/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org][📄 Celebrity Photograph Inventory]] for what he has already decided about them.
+
+When a new shoot includes a public figure, add them to that list. After an upload, sync the [[file+emacs:/Users/jay/Dropbox/roam/photography/20260902015339-photo_publication_inventory.org][📄 Photo Publication Inventory]], then run ~npm run photo:missing~ to update it.
+
+* 2026-12-30 — Photos missing from Wikimedia Commons
+
+Jay made this repository responsible for [[file+emacs:/Users/jay/Dropbox/roam/notes/20231203204731-lightroom_photo_libraries.org][📄 Lightroom Catalogs and Exports]] and for finding people he has photographed who have nothing on Commons. The answer is [[file+emacs:/Users/jay/Dropbox/roam/photography/photos-missing-from-commons.org][📄 Photos Missing From Wikimedia Commons]], one entry per person.
+
+- The first version matched every flagged or exported frame to Commons by capture time and reported about 12,100 missing photos by shoot. That answered the wrong question, so it was replaced the same day.
+- The names came from the site's People fields, the shoot names in the catalog note, and export filenames. The four Pantheon catalogs have no face tags and almost no captions, so shoots whose names don't say who's in them are listed at the end for Jay to look at.
+- ~npm run photo:missing~ checks each name against the filenames, descriptions and categories in the [[file+emacs:/Users/jay/Dropbox/roam/photography/20260902015339-photo_publication_inventory.org][📄 Photo Publication Inventory]]. It needs no drives or network.
+
 * 2026-12-19 — Flash guide documentation
 
 The [[file:../portfolio-developer-reference.org][portfolio reference]] now covers Classes 4 and 5 and distinguishes the seminar’s visibility through the guide menu from the private makeup lesson and practice page in Roam.
@@ -3312,3 +3407,9 @@ Jay authorized publishing his portrait lighting seminar notes from portable-flas
 
 * 2026-12-13 — WikiPortraits headshot workflow guide at /resources/wikiportraits-headshot-workflow/
 Jay asked to publish the WikiPortraits Studio headshot workflow guide for future volunteer photographers. It went up unlisted, following the seminar notes precedent, as a static copy of [[file+emacs:/Users/jay/Dropbox/roam/wikiportraits/wikiportraits-studio-headshot-workflow.html][the guide in the roam vault]] at [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/public/resources/wikiportraits-headshot-workflow/index.html][public/resources/wikiportraits-headshot-workflow/index.html]], with a robots ~noindex, nofollow~ meta tag added. Being a public file rather than an Astro page, it is outside the Resources index and the sitemap without code changes; vercel.json sends ~X-Robots-Tag: noindex, nofollow~ for the slashless URL. Checked live: the page returns 200 with its meta tag; the ~:path*~ header rule does not match the trailing-slash URL, here or on the seminar page, so the meta tag is what keeps both pages out of search.
+
+* 2026-12-30 — Emma Stone added to Before & After, and jump links fixed
+Jay’s New York Film Festival portrait replaced the previous infobox photo on Emma Stone’s Wikipedia article, so the pair is now last on [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/pages/before-and-after.astro][Before & After]].
+- Jay chose the caption “Previous Wikipedia portrait”, matching the other pairs, so the page doesn’t single out the earlier photographer. Credit is by link: ~beforeCommonsUrl~, ~beforeLicense~ and ~beforeLicenseUrl~ in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/src/data/beforeAfter.ts][beforeAfter.ts]] put the Commons page and license under Info in the full-size viewer.
+- Clicking a name in the list used to scroll until the fixed header covered that person’s name. The cards’ ~scroll-margin-top~ is now 14rem, which clears the header plus the 56px each card is offset before it animates in.
+- Still open: a direct link to one pair, such as ~/before-and-after/#john-hopfield~, sometimes doesn’t scroll all the way to it. Cause unknown. It happened before this change too.

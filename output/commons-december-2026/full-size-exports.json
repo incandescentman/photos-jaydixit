@@ -1,0 +1,206 @@
+{
+	"approved_by_jay": "2026-12-30: yes to the 16 full-size exports, Emma Stone first",
+	"save_to": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-30_commons-full-size/",
+	"photos": [
+		{
+			"frame": "05923",
+			"subject": "Emma Stone at the New York Film Festival, 2024",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2024-H2-photos/2024-10-05_NYFF_emma-stone_kieran-culkin/jay-dixit_2024-10-05_NYFF_emma-stone_kieran-culkin_05923.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2024-H2-sunjay-catalog/2024-H2-sunjay-catalog.lrcat",
+			"selected_version": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/highlights/emma-stone_nyff.jpg",
+			"selected_size": "1707x2560",
+			"crop_in_selected_version": null,
+			"original_size": "6048x4024",
+			"camera_clock": "2024:10:05 17:04:39"
+		},
+		{
+			"frame": "05835",
+			"subject": "Kieran Culkin and Jazz Charton at the New York Film Festival, 2024",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2024-H2-photos/2024-10-05_NYFF_emma-stone_kieran-culkin/jay-dixit_2024-10-05_NYFF_emma-stone_kieran-culkin_05835.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2024-H2-sunjay-catalog/2024-H2-sunjay-catalog.lrcat",
+			"selected_version": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/highlights/kieran-culkin_new-york-film-festival.jpg",
+			"selected_size": "1707x2560",
+			"crop_in_selected_version": null,
+			"original_size": "6048x4024",
+			"camera_clock": "2024:10:05 16:47:56",
+			"jay_chose": "The version he picked (selected_version). It needs a full-size export that matches it.",
+			"how_to_match": {
+				"start_from": "the edit saved in Lightroom, October 28, 2024",
+				"crop": {
+					"CropLeft": 0.2447,
+					"CropRight": 0.6641,
+					"CropTop": 0.0565,
+					"CropBottom": 1,
+					"CropAngle": 0
+				},
+				"expected_size": "2516x3773",
+				"tone": "About a third of a stop brighter than the saved edit (Exposure +1.40), evenly across red, green and blue, so white balance and profile look unchanged. This is a measured estimate. Adjust until it matches selected_version side by side."
+			}
+		},
+		{
+			"frame": "08856",
+			"subject": "Olive at Gymnopedie in Brooklyn, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-07-07_Gaby-Olive-Gymnopedie/jay-dixit_2025-07-07_Gaby-Olive-Gymnopedie_08856.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-07-07_Gaby-Olive-Gymnopedie/2025-07-07_Gaby-Olive-Gymnopedie-24.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "6048x4024",
+			"camera_clock": "2025:07:07 18:06:28"
+		},
+		{
+			"frame": "09502",
+			"subject": "Olive at Gymnopedie in Brooklyn, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-07-07_Gaby-Olive-Gymnopedie/jay-dixit_2025-07-07_Gaby-Olive-Gymnopedie_09502.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-07-07_Gaby-Olive-Gymnopedie/2025-07-07_Gaby-Olive-Gymnopedie-70.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "6048x4024",
+			"camera_clock": "2025:07:07 20:16:24"
+		},
+		{
+			"frame": "00157",
+			"subject": "Britney Theriot and Russell Crowe at the Toronto International Film Festival premiere of Nuremberg, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_00157.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00157.jpg",
+			"selected_size": "2000x3000",
+			"crop_in_selected_version": null,
+			"original_size": "4688x7040",
+			"camera_clock": "2025:09:07 17:03:09"
+		},
+		{
+			"frame": "00523",
+			"subject": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_00523.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00523.jpg",
+			"selected_size": "2000x3000",
+			"crop_in_selected_version": null,
+			"original_size": "4688x7040",
+			"camera_clock": "2025:09:07 17:09:40"
+		},
+		{
+			"frame": "00528",
+			"subject": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_00528.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00528.jpg",
+			"selected_size": "2000x3000",
+			"crop_in_selected_version": null,
+			"original_size": "4688x7040",
+			"camera_clock": "2025:09:07 17:09:41"
+		},
+		{
+			"frame": "03308",
+			"subject": "Colin Farrell, Fala Chen and Edward Berger at the Toronto International Film Festival premiere of Ballad of a Small Player, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/jay-dixit_2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_03308.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03308.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2025:09:09 15:10:48"
+		},
+		{
+			"frame": "03436",
+			"subject": "Matt Dillon at the Toronto International Film Festival, 2025",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2025/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/jay-dixit_2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_03436.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2025-H1-catalog/2025-H1-catalog/2025-H1-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03436.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2025:09:10 16:26:35"
+		},
+		{
+			"frame": "05340",
+			"subject": "Alanis Morissette and St. Vincent at Stubb's during South by Southwest, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-14_SXSW-2026-Alanis-Morissette-/jay-dixit_2026-03-14_SXSW-2026-Alanis-Morissette-_05340.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-03-14_SXSW-2026-Alanis-Morissette/2026-03-14_SXSW-2026-Alanis-Morissette_jay-dixit-photos_05340.jpg",
+			"selected_size": "2916x3000",
+			"crop_in_selected_version": [
+				0.251,
+				0.899,
+				0,
+				1
+			],
+			"original_size": "7040x4688",
+			"camera_clock": "2026:03:15 01:11:55",
+			"jay_chose": "The version saved in Lightroom, as exported"
+		},
+		{
+			"frame": "00141",
+			"subject": "Anoushka Sinha and Rachel Brosnahan at Global Citizen NOW in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/jay-dixit_2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00141.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00141.jpg",
+			"selected_size": "3000x2400",
+			"crop_in_selected_version": [
+				0,
+				0.772,
+				0.073,
+				1
+			],
+			"original_size": "7040x4688",
+			"camera_clock": "2026:05:14 14:15:10"
+		},
+		{
+			"frame": "00205",
+			"subject": "NFG Collective at Pianos in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-07-09_concrete-kingdom/jay-dixit_2026-07-09_concrete-kingdom_00205.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00205.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2026:07:09 19:34:13"
+		},
+		{
+			"frame": "00254",
+			"subject": "NFG Collective at Pianos in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-07-09_concrete-kingdom/jay-dixit_2026-07-09_concrete-kingdom_00254.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00254.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2026:07:09 19:40:25"
+		},
+		{
+			"frame": "00259",
+			"subject": "NFG Collective at Pianos in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-07-09_concrete-kingdom/jay-dixit_2026-07-09_concrete-kingdom_00259.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00259.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2026:07:09 19:40:28"
+		},
+		{
+			"frame": "00441",
+			"subject": "NFG Collective at Pianos in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-07-09_concrete-kingdom/jay-dixit_2026-07-09_concrete-kingdom_00441.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00441.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2026:07:09 19:45:55"
+		},
+		{
+			"frame": "00959",
+			"subject": "NFG Collective at Pianos in New York City, 2026",
+			"original": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-07-09_concrete-kingdom/jay-dixit_2026-07-09_concrete-kingdom_00959.ARW",
+			"catalog": "/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/2026-catalog.lrcat",
+			"selected_version": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00959.jpg",
+			"selected_size": "3000x2000",
+			"crop_in_selected_version": null,
+			"original_size": "7040x4688",
+			"camera_clock": "2026:07:09 19:56:27"
+		}
+	]
+}

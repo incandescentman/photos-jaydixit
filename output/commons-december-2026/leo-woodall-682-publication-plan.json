@@ -1,0 +1,179 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-31T18:43:57.018Z",
+	"approved_at": "2026-12-31T13:43:57-05:00",
+	"approval_note": "Jay picked B (00682) for Wikipedia on the comparison page, December 31, 2026.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/woodall-682",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 1,
+		"ready_count": 1
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/woodall-682/jay-dixit_2025-09-07_TIFF_nuremberg-premiere_leo-woodall_00682.jpg",
+			"relative_path": "jay-dixit_2025-09-07_TIFF_nuremberg-premiere_leo-woodall_00682.jpg",
+			"asset_id": "5ba4dc509315578eba01a549e93839b7",
+			"sha256": "675a20303f157bef7dc1af4c8300662094d70a700b5a90c218554285f834d45f",
+			"file_size": 12340953,
+			"metadata": {
+				"people": [
+					"Leo Woodall"
+				],
+				"title": "Leo Woodall at the Toronto International Film Festival premiere of Nuremberg, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Leo_Woodall Leo Woodall] at the Toronto International Film Festival premiere of Nuremberg in 2025.",
+				"event": "Toronto International Film Festival premiere of Nuremberg",
+				"keywords": [
+					"Leo Woodall",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-07",
+				"event_date": "2025-09-07",
+				"date": "2025-09-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/320 s",
+					"Aperture": "f/2.8",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2025:09:07 17:19:11"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00682. Crop, color and exposure chosen by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_675a2030.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_675a2030.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Leo Woodall at the Toronto International Film Festival premiere of Nuremberg, 2025 - photographed by Jay Dixit - 00682.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Leo Woodall",
+						"2025 Toronto International Film Festival",
+						"Nuremberg (2025 film)"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Leo_Woodall Leo Woodall] at the Toronto International Film Festival premiere of Nuremberg in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Leo Woodall]]\n[[Category:2025 Toronto International Film Festival]]\n[[Category:Nuremberg (2025 film)]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_675a2030"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_675a2030.jpg",
+					"size": "portrait",
+					"caption": "Leo Woodall at the Toronto International Film Festival premiere of Nuremberg, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_675a2030"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Leo Woodall at the Toronto International Film Festival premiere of Nuremberg, 2025 - photographed by Jay Dixit - 00682.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Leo_Woodall_at_the_Toronto_International_Film_Festival_premiere_of_Nuremberg%2C_2025_-_photographed_by_Jay_Dixit_-_00682.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Leo_Woodall_at_the_Toronto_International_Film_Festival_premiere_of_Nuremberg%2C_2025_-_photographed_by_Jay_Dixit_-_00682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "960c4f79c1b3e816669014af70095c5ea57795e5",
+					"timestamp": "2026-12-31T18:44:31Z",
+					"width": 4219,
+					"height": 6328,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T18:44:31.748Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4219,
+				"height": 6328,
+				"long_edge": 6328,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a113aa6c-16ca-449a-b766-c0a21ff1f189"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-31T18:43:57.245Z",
+				"completed_at": "2026-12-31T18:43:58.431Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T18:43:58.432Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T18:43:58.433Z",
+				"completed_at": "2026-12-31T18:44:31.753Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T18:44:31.754Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T18:44:31.754Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T18:44:31.755Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T18:44:31.755Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T18:44:31.756Z",
+				"completed_at": "2026-12-31T18:47:02.321Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-31T18:47:02.322Z",
+				"completed_at": "2026-12-31T18:47:03.082Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-31T18:47:03.083Z"
+}

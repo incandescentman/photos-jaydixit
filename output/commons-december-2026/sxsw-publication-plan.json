@@ -1,0 +1,837 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-31T02:52:17.674Z",
+	"approved_at": "2026-12-30T22:22:54-05:00",
+	"approval_note": "",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 7,
+		"ready_count": 7
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05655.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05655.JPG",
+			"asset_id": "329343254fae8f77ade20394045a2e0a",
+			"sha256": "e4f40c9105cee7353b91c81d7c3935c51b3035158d7982335ac42d2599461af0",
+			"file_size": 7642057,
+			"metadata": {
+				"people": [
+					"Karen Hao"
+				],
+				"title": "Karen Hao at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Karen_Hao Karen Hao] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Karen Hao",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-15",
+				"event_date": "2026-03-15",
+				"date": "2026-03-15",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/400 s",
+					"Aperture": "f/2.8",
+					"ISO": "1250",
+					"Focal length": "191 mm",
+					"Captured": "2026:03:15 17:05:20"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05655."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_e4f40c91.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_e4f40c91.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Karen Hao at South by Southwest, 2026 - photographed by Jay Dixit - 05655.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Karen Hao",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Karen_Hao Karen Hao] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-15\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Karen Hao]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_e4f40c91"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_e4f40c91.jpg",
+					"size": "landscape",
+					"caption": "Karen Hao at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_e4f40c91"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Karen Hao at South by Southwest, 2026 - photographed by Jay Dixit - 05655.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Karen_Hao_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05655.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Karen_Hao_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05655.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f95b985addd58465036342f44e726aa99e319e2c",
+					"timestamp": "2026-12-31T03:23:32Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:23:33.433Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "7f250002-27aa-440a-928d-ddb48331c621"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05900.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05900.JPG",
+			"asset_id": "4b62d5c0d153a17ed929137645e41dd2",
+			"sha256": "3aa6c19c7ad3286d25413d8b4177c79ada7020348f6f99293d71c2457a484e68",
+			"file_size": 7703470,
+			"metadata": {
+				"people": [
+					"Karen Hao"
+				],
+				"title": "Karen Hao at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Karen_Hao Karen Hao] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Karen Hao",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-15",
+				"event_date": "2026-03-15",
+				"date": "2026-03-15",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/500 s",
+					"Aperture": "f/2.8",
+					"ISO": "1600",
+					"Focal length": "200 mm",
+					"Captured": "2026:03:15 17:17:35"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05900."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_3aa6c19c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_3aa6c19c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Karen Hao at South by Southwest, 2026 - photographed by Jay Dixit - 05900.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Karen Hao",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Karen_Hao Karen Hao] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-15\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Karen Hao]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_3aa6c19c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_3aa6c19c.jpg",
+					"size": "landscape",
+					"caption": "Karen Hao at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_3aa6c19c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Karen Hao at South by Southwest, 2026 - photographed by Jay Dixit - 05900.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Karen_Hao_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05900.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Karen_Hao_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "ec862ce3bdc05486b200fb544bbc68c2035ad5c0",
+					"timestamp": "2026-12-31T03:23:52Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:23:52.705Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "9e9ad97d-84b8-4646-878e-1765831e3862"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05730.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05730.JPG",
+			"asset_id": "ac16c676adb3240d8c062d2fd589de1e",
+			"sha256": "240087b562a05cce7f131d4180bec112285cd09c7f6e6b7047e800254f538b7f",
+			"file_size": 8719685,
+			"metadata": {
+				"people": [
+					"Timnit Gebru"
+				],
+				"title": "Timnit Gebru at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Timnit_Gebru Timnit Gebru] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Timnit Gebru",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-15",
+				"event_date": "2026-03-15",
+				"date": "2026-03-15",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/400 s",
+					"Aperture": "f/2.8",
+					"ISO": "2000",
+					"Focal length": "175 mm",
+					"Captured": "2026:03:15 17:07:06"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05730."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_240087b5.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_240087b5.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Timnit Gebru at South by Southwest, 2026 - photographed by Jay Dixit - 05730.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Timnit Gebru",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Timnit_Gebru Timnit Gebru] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-15\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Timnit Gebru]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_240087b5"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_240087b5.jpg",
+					"size": "landscape",
+					"caption": "Timnit Gebru at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_240087b5"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Timnit Gebru at South by Southwest, 2026 - photographed by Jay Dixit - 05730.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Timnit_Gebru_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05730.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Timnit_Gebru_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05730.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "cada564501972c8fa251746cb1a0f2e92df43bf9",
+					"timestamp": "2026-12-31T03:24:09Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:24:10.642Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "393d1459-b649-4d8d-902c-36b1bc89f1cc"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05838.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_05838.JPG",
+			"asset_id": "cd43982e719309a9b804dea170bfd618",
+			"sha256": "25e3e378fdff29623b04040d8175080b0cbdab0bfbfe97838090f946cc9a883e",
+			"file_size": 9348154,
+			"metadata": {
+				"people": [
+					"Timnit Gebru"
+				],
+				"title": "Timnit Gebru at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Timnit_Gebru Timnit Gebru] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Timnit Gebru",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-15",
+				"event_date": "2026-03-15",
+				"date": "2026-03-15",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/500 s",
+					"Aperture": "f/2.8",
+					"ISO": "3200",
+					"Focal length": "171 mm",
+					"Captured": "2026:03:15 17:14:45"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05838."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_25e3e378.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_25e3e378.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Timnit Gebru at South by Southwest, 2026 - photographed by Jay Dixit - 05838.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Timnit Gebru",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Timnit_Gebru Timnit Gebru] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-15\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Timnit Gebru]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_25e3e378"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_25e3e378.jpg",
+					"size": "landscape",
+					"caption": "Timnit Gebru at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_25e3e378"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Timnit Gebru at South by Southwest, 2026 - photographed by Jay Dixit - 05838.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Timnit_Gebru_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05838.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Timnit_Gebru_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_05838.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "60dabb4fd210c3ad48b546aafc2e84fcc72d996e",
+					"timestamp": "2026-12-31T03:24:22Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:24:23.282Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e0e24678-c44c-409c-8415-13ba4416246d"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06255.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06255.JPG",
+			"asset_id": "8dc64233083d37534596cd9c7ddb1fd4",
+			"sha256": "2259709d8d3d6befb2ac3f88ad2d6430bb6156cd2a808cd573deadd6baa7ebf5",
+			"file_size": 7800991,
+			"metadata": {
+				"people": [
+					"Greg Rosenbaum"
+				],
+				"title": "Greg Rosenbaum at South by Southwest, 2026",
+				"caption": "Greg Rosenbaum at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Greg Rosenbaum",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-16",
+				"event_date": "2026-03-16",
+				"date": "2026-03-16",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/320 s",
+					"Aperture": "f/4",
+					"ISO": "4000",
+					"Focal length": "165 mm",
+					"Captured": "2026:03:16 14:01:20"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06255."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_2259709d.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_2259709d.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Greg Rosenbaum at South by Southwest, 2026 - photographed by Jay Dixit - 06255.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Greg Rosenbaum at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-16\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_2259709d"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_2259709d.jpg",
+					"size": "landscape",
+					"caption": "Greg Rosenbaum at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_2259709d"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Greg Rosenbaum at South by Southwest, 2026 - photographed by Jay Dixit - 06255.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Greg_Rosenbaum_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06255.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Greg_Rosenbaum_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6f1639f81a97d794b15b4a1d6a3a012a55f45813",
+					"timestamp": "2026-12-31T03:24:43Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:24:44.446Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "2e72e7cc-65f6-44c3-b93f-07c4a2b11bcc"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06711.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06711.JPG",
+			"asset_id": "6a6a313ab7236605bf580c44b1091408",
+			"sha256": "fe880da79883187dc613872d084daff63c41591c05ccab02ccf8a4bdc25c321c",
+			"file_size": 8021427,
+			"metadata": {
+				"people": [
+					"Aza Raskin"
+				],
+				"title": "Aza Raskin at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Aza_Raskin Aza Raskin] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Aza Raskin",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-16",
+				"event_date": "2026-03-16",
+				"date": "2026-03-16",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/500 s",
+					"Aperture": "f/3.5",
+					"ISO": "2000",
+					"Focal length": "180 mm",
+					"Captured": "2026:03:16 14:21:34"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06711."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_fe880da7.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_fe880da7.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Aza Raskin at South by Southwest, 2026 - photographed by Jay Dixit - 06711.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Aza Raskin",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Aza_Raskin Aza Raskin] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-16\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Aza Raskin]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_fe880da7"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_fe880da7.jpg",
+					"size": "landscape",
+					"caption": "Aza Raskin at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_fe880da7"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Aza Raskin at South by Southwest, 2026 - photographed by Jay Dixit - 06711.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Aza_Raskin_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06711.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Aza_Raskin_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "e23ca327ffd9ac4d60b6466c888b89824fd0553c",
+					"timestamp": "2026-12-31T03:24:55Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:24:56.614Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6f90311f-bfe5-4257-886c-2e7d42cc834a"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-photos/2026/2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians/jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06881.JPG",
+			"relative_path": "jay-dixit_2026-03-16_karen-hao_jenny-birthday_aza-raskin_comedians_06881.JPG",
+			"asset_id": "3bd792278536218c5d5c0d21bcf014bd",
+			"sha256": "5c1d5711ba1e1fdb84b0ec638db905314d8fb118a841d313239b3ea745530bba",
+			"file_size": 7978643,
+			"metadata": {
+				"people": [
+					"Steven VanRoekel"
+				],
+				"title": "Steven VanRoekel at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Steven_VanRoekel Steven VanRoekel] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Steven VanRoekel",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-16",
+				"event_date": "2026-03-16",
+				"date": "2026-03-16",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/400 s",
+					"Aperture": "f/3.2",
+					"ISO": "2000",
+					"Focal length": "200 mm",
+					"Captured": "2026:03:16 14:50:28"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06881."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_5c1d5711.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_5c1d5711.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Steven VanRoekel at South by Southwest, 2026 - photographed by Jay Dixit - 06881.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Steven VanRoekel",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Steven_VanRoekel Steven VanRoekel] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-16\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Steven VanRoekel]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_5c1d5711"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_5c1d5711.jpg",
+					"size": "landscape",
+					"caption": "Steven VanRoekel at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_5c1d5711"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Steven VanRoekel at South by Southwest, 2026 - photographed by Jay Dixit - 06881.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Steven_VanRoekel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06881.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Steven_VanRoekel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06881.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "63d12e78fa4b1cf858582e60dd72b878992d0f98",
+					"timestamp": "2026-12-31T03:25:10Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T03:25:11.218Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "9db255d4-1513-4d81-bc79-06088b0e8370"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-31T03:23:08.546Z",
+				"completed_at": "2026-12-31T03:23:13.012Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T03:23:13.031Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T03:23:13.031Z",
+				"completed_at": "2026-12-31T03:25:11.220Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T03:25:11.221Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T03:25:11.221Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T03:25:11.221Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T03:25:11.222Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T03:25:11.222Z",
+				"completed_at": "2026-12-31T03:28:01.503Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-31T03:28:01.506Z",
+				"completed_at": "2026-12-31T03:28:02.181Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-31T03:28:02.182Z"
+}

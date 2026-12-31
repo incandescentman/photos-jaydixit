@@ -1,0 +1,186 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T07:42:05.517Z",
+  "approved_at": "2026-12-31T02:55:18-05:00",
+  "approval_note": "Jay picked version F on the December 31, 2026 Nicholas Thompson page.",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 1,
+    "ready_count": 1
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/thompsonF.jpg",
+      "relative_path": "thompsonF.jpg",
+      "asset_id": "950f73de569583ad69b9e70b991de4fe",
+      "sha256": "8aae5bcb4165d709c8fb62eba391e568d4bb05800abf52b190feb2da0563f45b",
+      "file_size": 19567377,
+      "metadata": {
+        "people": [
+          "Nicholas Thompson"
+        ],
+        "title": "Nicholas Thompson at South by Southwest, 2024",
+        "caption": "Nicholas Thompson at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Nicholas Thompson",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-10",
+        "event_date": "2024-03-10",
+        "date": "2024-03-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "500",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:10 14:45:54"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_8aae5bcb.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8aae5bcb.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Ray-Kurzweil-at-SXSW 2024 6.jpg",
+          "replacement_comment": "Color correction: brighter, with more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Nicholas Thompson at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_8aae5bcb"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_8aae5bcb.jpg",
+          "size": "landscape",
+          "caption": "Nicholas Thompson at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_8aae5bcb"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Ray-Kurzweil-at-SXSW 2024 6.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Ray-Kurzweil-at-SXSW_2024_6.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ray-Kurzweil-at-SXSW_2024_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "dea5bc257cbf744846c04a9691e5a568bb17558f",
+            "timestamp": "2024-03-15T05:17:27Z",
+            "width": 6000,
+            "height": 4000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Ray-Kurzweil-at-SXSW 2024 6.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ray-Kurzweil-at-SXSW_2024_6.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ray-Kurzweil-at-SXSW_2024_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "ef4bf257a139e1d5fec6745140590174e02efb5e",
+          "timestamp": "2026-12-31T07:55:41Z",
+          "width": 6000,
+          "height": 4000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:55:43.765Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 6000,
+        "height": 4000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "518751d9-0ea3-4722-a72f-4a8eb518babc"
+    }
+  ],
+  "execution": {
+    "phases": {
+      "preflight": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:55:33.863Z",
+        "completed_at": "2026-12-31T07:55:34.618Z"
+      },
+      "portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:55:34.619Z"
+      },
+      "commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:55:34.619Z",
+        "completed_at": "2026-12-31T07:55:43.769Z"
+      },
+      "cloudinary": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:55:43.769Z"
+      },
+      "remote-portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:55:43.769Z"
+      },
+      "homepage": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:55:43.770Z"
+      },
+      "commons-gallery": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:55:43.770Z"
+      },
+      "inventory-commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:55:43.771Z",
+        "completed_at": "2026-12-31T07:57:06.014Z"
+      },
+      "inventory-site": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:57:06.016Z",
+        "completed_at": "2026-12-31T07:57:06.557Z"
+      }
+    },
+    "current_phase": null
+  },
+  "completed_at": "2026-12-31T07:57:06.557Z"
+}

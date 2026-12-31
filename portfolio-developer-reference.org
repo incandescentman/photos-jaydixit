@@ -388,6 +388,10 @@ manifest.
 
 - Format repo: npm run prettier
 
+- Update [[file+emacs:/Users/jay/Dropbox/roam/photography/photos-missing-from-commons.org][📄 Photos Missing From Wikimedia Commons]]: npm run photo:missing. Sync the [[file+emacs:/Users/jay/Dropbox/roam/photography/20260902015339-photo_publication_inventory.org][📄 Photo Publication Inventory]] first after new uploads. Add ~-- --dry-run~ to print the names without writing. The script is [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/photos-missing-from-commons.js][photos-missing-from-commons.js]], with its name matching in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/lib/commons-gap.js][commons-gap.js]].
+
+- If ~pnpm~ tries to reinstall packages and stops before running a script, use ~npm run~ for the same script name. Seen 2026-12-30 with pnpm 11.5.0 on Node 26.
+
 - Regenerate gallery YAML from src/gallery/**: npm run generate
 
 - Generate tags for folder photos: npm run generate-tags

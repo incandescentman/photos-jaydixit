@@ -541,6 +541,10 @@ Configure ~usernames['commons']['commons']~ with the main account name, point ~p
 ** Actionable insight
 Before a publication batch, verify noninteractive login with ~pwb login -site:commons:commons~. Keep ~.passwd~, ~pywikibot-*.lwp~, and ~user-config.py~ ignored; never duplicate the BotPassword in ~.env~ or a tracked configuration file.
 
+* 2026-12-31 — How to check Commons replacement uploads
+
+After the Bateman replacement, the upload log showed two uploads while a 25-file ~imageinfo~ query still returned the earlier checksum. The single-page query returned the current revision first and the previous revision on continuation. Check the timestamp and SHA-1 against the export. When combining category pages, keep the first image record so history continuation cannot overwrite it.
+
 * 2026-09-02 - Fetch Commons Categories Through The Categories Property
 
 ** Trigger

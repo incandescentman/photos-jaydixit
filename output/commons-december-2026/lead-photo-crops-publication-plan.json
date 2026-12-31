@@ -1,0 +1,288 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T17:42:03.255Z",
+  "approved_at": "2026-12-31T12:42:03-05:00",
+  "approval_note": "Jay picked both crops on the December 31, 2026 lead photo page.",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14-crops",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 2,
+    "ready_count": 2
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14-crops/alexandra-shipp_04125.jpg",
+      "relative_path": "alexandra-shipp_04125.jpg",
+      "asset_id": "e4e759b17b40cd8fb92fdb7ea6ec688f",
+      "sha256": "6e3e27d7f095391827abd2a8540a4ddcc868635d3b6515368240c2720ccf2b11",
+      "file_size": 1272880,
+      "metadata": {
+        "people": [
+          "Alexandra Shipp"
+        ],
+        "title": "Alexandra Shipp at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Alexandra Shipp",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-11",
+        "event_date": "2025-09-11",
+        "date": "2025-09-11",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "FE 50mm F1.2 GM",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "200",
+          "Focal length": "50 mm",
+          "Captured": "2025:09:11 16:59:07"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 04125. Crop approved by Jay on December 31, 2026 as a Wikipedia lead photo."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_6e3e27d7.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_6e3e27d7.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Alexandra Shipp at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Alexandra Shipp",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Alexandra Shipp]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_6e3e27d7"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_6e3e27d7.jpg",
+          "size": "portrait",
+          "caption": "Alexandra Shipp at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_6e3e27d7"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Alexandra Shipp at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Shipp_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Alexandra_Shipp_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "4bbffd24a7f2234c02618e9ba197958beecd2d66",
+          "timestamp": "2026-12-31T17:42:19Z",
+          "width": 1500,
+          "height": 2080,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T17:42:20.633Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 1500,
+        "height": 2080,
+        "long_edge": 2080,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "44cb0996-1773-48df-9782-0cf08b09857d"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14-crops/esther-perel_04840.jpg",
+      "relative_path": "esther-perel_04840.jpg",
+      "asset_id": "38f9db1fda856b70dcf28afb7d7b114b",
+      "sha256": "263f7ffe1bf541c181acc4b17db0bffcfb4a277e4a8c113a35a73198e7b24ef7",
+      "file_size": 2835728,
+      "metadata": {
+        "people": [
+          "Esther Perel"
+        ],
+        "title": "Esther Perel portrait at South by Southwest, 2026",
+        "caption": "[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Esther Perel",
+          "2026"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2026-03-14",
+        "event_date": "2026-03-14",
+        "date": "2026-03-14",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "FE 70-200mm F2.8 GM OSS II",
+          "Exposure": "1/500 s",
+          "Aperture": "f/2.8",
+          "ISO": "1600",
+          "Focal length": "185 mm",
+          "Captured": "2026:03:14 16:34:59"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 04840. Crop approved by Jay on December 31, 2026 as a Wikipedia lead photo."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2026_263f7ffe.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_263f7ffe.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Esther Perel portrait at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Esther Perel",
+            "South by Southwest 2026"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Esther Perel]]\n[[Category:South by Southwest 2026]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2026_263f7ffe"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2026_263f7ffe.jpg",
+          "size": "portrait",
+          "caption": "Esther Perel portrait at South by Southwest, 2026",
+          "public_id": "highlights/unidentified-person_event_2026_263f7ffe"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Esther Perel portrait at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Esther_Perel_portrait_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04840.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Esther_Perel_portrait_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "e770a2936e182cab8bfa9fe3c7af89892a2510ad",
+          "timestamp": "2026-12-31T17:42:34Z",
+          "width": 1900,
+          "height": 2375,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T17:42:35.000Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 1900,
+        "height": 2375,
+        "long_edge": 2375,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "06df91dc-3e94-499d-856c-74c1ac4e8fe5"
+    }
+  ],
+  "execution": {
+    "phases": {
+      "preflight": {
+        "status": "complete",
+        "started_at": "2026-12-31T17:42:03.738Z",
+        "completed_at": "2026-12-31T17:42:04.635Z"
+      },
+      "portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T17:42:04.636Z"
+      },
+      "commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T17:42:04.637Z",
+        "completed_at": "2026-12-31T17:42:35.003Z"
+      },
+      "cloudinary": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T17:42:35.004Z"
+      },
+      "remote-portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T17:42:35.005Z"
+      },
+      "homepage": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T17:42:35.005Z"
+      },
+      "commons-gallery": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T17:42:35.006Z"
+      },
+      "inventory-commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T17:42:35.007Z",
+        "completed_at": "2026-12-31T17:45:03.003Z"
+      },
+      "inventory-site": {
+        "status": "complete",
+        "started_at": "2026-12-31T17:45:03.004Z",
+        "completed_at": "2026-12-31T17:45:03.579Z"
+      }
+    },
+    "current_phase": null
+  },
+  "completed_at": "2026-12-31T17:45:03.579Z"
+}

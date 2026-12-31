@@ -1,0 +1,1501 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-31T16:52:13.316Z",
+	"approved_at": "2026-12-31T12:16:00-05:00",
+	"approval_note": "Jay picked each version on the December 31, 2026 page of 14 flagged photos.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 13,
+		"ready_count": 13
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/j9652.jpg",
+			"relative_path": "j9652.jpg",
+			"asset_id": "c4a1b86b6becdc180379bd57a1ec032d",
+			"sha256": "298d6c33cab30267a9b608665ae0a13d4669ca00e36cfbf882452c37a3a21def",
+			"file_size": 8970871,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:09"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09652. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_298d6c33.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_298d6c33.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09652.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Hugh Jackman]]\n[[Category:Global Citizen]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_298d6c33"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_298d6c33.jpg",
+					"size": "portrait",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_298d6c33"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09652.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09652.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09652.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "eaad0c68d3d5b97593943b974e46882abfb7cad1",
+					"timestamp": "2026-12-31T17:17:23Z",
+					"width": 3434,
+					"height": 4298,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:17:23.840Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3434,
+				"height": 4298,
+				"long_edge": 4298,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1221b4f8-f7cf-458f-9531-c937d4b2d96f"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/j9654.jpg",
+			"relative_path": "j9654.jpg",
+			"asset_id": "a775aa91404692d0a3695b90569a2bed",
+			"sha256": "357bfc314585fe279214f74d364d486f8f5aa917ec79e5ffc875076b7204dd09",
+			"file_size": 8743694,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:09"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09654. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_357bfc31.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_357bfc31.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09654.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Hugh Jackman]]\n[[Category:Global Citizen]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_357bfc31"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_357bfc31.jpg",
+					"size": "portrait",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_357bfc31"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09654.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09654.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09654.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "bb046d4ac33d9b116339dca99065ccc2e2258214",
+					"timestamp": "2026-12-31T17:17:36Z",
+					"width": 3434,
+					"height": 4298,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:17:37.503Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3434,
+				"height": 4298,
+				"long_edge": 4298,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e16734ef-8497-4d13-af61-bf9d7e6bbc30"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/j9645.jpg",
+			"relative_path": "j9645.jpg",
+			"asset_id": "a33500a3c5ace8d8148036b9a2bbee76",
+			"sha256": "a653af5b9eae3de1bcec28c7c9b44024a874f04eef028dc9c5d70208e9808f83",
+			"file_size": 15289972,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:06"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09645. Jay chose the crop on December 31, 2026 and flagged the published version for color correction that day. The picker offered only crops."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_a653af5b.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_a653af5b.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Hugh Jackman]]\n[[Category:Global Citizen]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_a653af5b"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_a653af5b.jpg",
+					"size": "landscape",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_a653af5b"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "e13c2fef97ca751bb712e718d4d7555e869b1299",
+					"timestamp": "2026-12-31T17:18:10Z",
+					"width": 6027,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:18:11.714Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6027,
+				"height": 4672,
+				"long_edge": 6027,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "eb2355f8-8da8-4ee7-9a27-4a31c6205085"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/j9711.jpg",
+			"relative_path": "j9711.jpg",
+			"asset_id": "5eaff6f568ab611e90a40c7ec89a90a4",
+			"sha256": "ddf1fd28ed86f62230d85e74000d56ef90e85083fa171fe7bf611552b3364dfc",
+			"file_size": 9328945,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/320 s",
+					"Aperture": "f/2",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:47:19"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09711. Jay chose the crop on December 31, 2026 and flagged the published version for color correction that day. The picker offered only crops."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_ddf1fd28.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_ddf1fd28.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Hugh Jackman]]\n[[Category:Global Citizen]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_ddf1fd28"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_ddf1fd28.jpg",
+					"size": "portrait",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_ddf1fd28"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "970131cf057886796d377af9327dc704f3b8d185",
+					"timestamp": "2026-12-31T17:19:01Z",
+					"width": 4205,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:19:01.913Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4205,
+				"height": 4672,
+				"long_edge": 4672,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "7d72b9d2-939d-4166-aac2-7ac50d4e1941"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/b0009.jpg",
+			"relative_path": "b0009.jpg",
+			"asset_id": "f8fd968135c0ff471094b9994f927065",
+			"sha256": "a5320031653d8f9aebb84de9e24966406349e12d339f0ce464e51df098100903",
+			"file_size": 10973081,
+			"metadata": {
+				"people": [
+					"Rachel Brosnahan"
+				],
+				"title": "Rachel Brosnahan at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Rachel_Brosnahan Rachel Brosnahan] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Rachel Brosnahan",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 14:08:14"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00009. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_a5320031.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_a5320031.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Rachel Brosnahan at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 00009.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Rachel Brosnahan",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Rachel_Brosnahan Rachel Brosnahan] at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Rachel Brosnahan]]\n[[Category:Global Citizen]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_a5320031"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_a5320031.jpg",
+					"size": "landscape",
+					"caption": "Rachel Brosnahan at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_a5320031"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Rachel Brosnahan at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 00009.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Brosnahan_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_00009.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Rachel_Brosnahan_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_00009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "864793e854a32c8f89e4673b70f7ea9e7d40bf16",
+					"timestamp": "2026-12-31T17:19:27Z",
+					"width": 5207,
+					"height": 4166,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:19:28.334Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 5207,
+				"height": 4166,
+				"long_edge": 5207,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "ee56a3cf-1502-4f81-9463-09d0a69f99d9"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/r6276.jpg",
+			"relative_path": "r6276.jpg",
+			"asset_id": "9154aca1209b76916cd751d6c2996e6d",
+			"sha256": "001502aa8ff18654e1e00b4e92a9844755239bc98154c5108de79e965e905e60",
+			"file_size": 24806725,
+			"metadata": {
+				"people": [
+					"Greg Rosenbaum"
+				],
+				"title": "Greg Rosenbaum at South by Southwest, 2026",
+				"caption": "Greg Rosenbaum at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Greg Rosenbaum",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-16",
+				"event_date": "2026-03-16",
+				"date": "2026-03-16",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/320 s",
+					"Aperture": "f/4",
+					"ISO": "3200",
+					"Focal length": "163 mm",
+					"Captured": "2026:03:16 14:01:44"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06276. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_001502aa.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_001502aa.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Greg Rosenbaum at South by Southwest, 2026 - photographed by Jay Dixit - 06276.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Greg Rosenbaum at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-16\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_001502aa"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_001502aa.jpg",
+					"size": "landscape",
+					"caption": "Greg Rosenbaum at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_001502aa"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Greg Rosenbaum at South by Southwest, 2026 - photographed by Jay Dixit - 06276.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Greg_Rosenbaum_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06276.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Greg_Rosenbaum_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_06276.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6695fbd97b3e78fde4bb62dba1a8419f03552a64",
+					"timestamp": "2026-12-31T17:20:08Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:20:09.232Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "c6804fcc-ce42-4c24-b78d-8b083125d6ed"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/p4783.jpg",
+			"relative_path": "p4783.jpg",
+			"asset_id": "97a4c752dc98dffc747e7b788f934ca1",
+			"sha256": "a6a6bc7ea988bfb281076c47c2fdc91b66402ef8b1a56def13be4e3ac2c34a7c",
+			"file_size": 27088938,
+			"metadata": {
+				"people": [
+					"Esther Perel"
+				],
+				"title": "Esther Perel at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Esther Perel",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-14",
+				"event_date": "2026-03-14",
+				"date": "2026-03-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/500 s",
+					"Aperture": "f/2.8",
+					"ISO": "1600",
+					"Focal length": "200 mm",
+					"Captured": "2026:03:14 16:31:44"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04783. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_a6a6bc7e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_a6a6bc7e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Esther Perel at South by Southwest, 2026 - photographed by Jay Dixit - 04783.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Esther Perel",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Esther Perel]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_a6a6bc7e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_a6a6bc7e.jpg",
+					"size": "landscape",
+					"caption": "Esther Perel at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_a6a6bc7e"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Esther Perel at South by Southwest, 2026 - photographed by Jay Dixit - 04783.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Esther_Perel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04783.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Esther_Perel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04783.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "3a3cc020f62031e35bd2e70884f837b76df4e303",
+					"timestamp": "2026-12-31T17:20:56Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:20:56.910Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1a9c7306-b0b6-4fd0-9f08-a6841994ebc8"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/p4840.jpg",
+			"relative_path": "p4840.jpg",
+			"asset_id": "5e610d86558e7530545e49036e38884d",
+			"sha256": "b37757fb278b5aac9eedbbb4fcc4375ca7a4b58d2cc02753cad8016d0755fe0f",
+			"file_size": 24649130,
+			"metadata": {
+				"people": [
+					"Esther Perel"
+				],
+				"title": "Esther Perel at South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.",
+				"event": "South by Southwest",
+				"keywords": [
+					"Esther Perel",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-14",
+				"event_date": "2026-03-14",
+				"date": "2026-03-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/500 s",
+					"Aperture": "f/2.8",
+					"ISO": "1600",
+					"Focal length": "185 mm",
+					"Captured": "2026:03:14 16:34:59"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04840. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_b37757fb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_b37757fb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Esther Perel at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Esther Perel",
+						"South by Southwest 2026"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Esther_Perel Esther Perel] at South by Southwest in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits SXSW 2026}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Esther Perel]]\n[[Category:South by Southwest 2026]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_b37757fb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_b37757fb.jpg",
+					"size": "landscape",
+					"caption": "Esther Perel at South by Southwest, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_b37757fb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Esther Perel at South by Southwest, 2026 - photographed by Jay Dixit - 04840.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Esther_Perel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04840.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Esther_Perel_at_South_by_Southwest%2C_2026_-_photographed_by_Jay_Dixit_-_04840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "949b649db9765cf5da76a6dde973e7836786cd65",
+					"timestamp": "2026-12-31T17:21:58Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:21:59.084Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "43892a10-b4aa-4d9e-aa30-27d960b654a7"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/x4285.jpg",
+			"relative_path": "x4285.jpg",
+			"asset_id": "41e96a0a27fcab52479ffb907f0fba4f",
+			"sha256": "96f8bc289c27e40f29673f6a8dadf11681f007b07d7008d6570a3edb123f8a98",
+			"file_size": 18334896,
+			"metadata": {
+				"people": [
+					"Brian Cox"
+				],
+				"title": "Brian Cox at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Brian_Cox_(actor) Brian Cox] at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Brian Cox",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "320",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 17:01:28"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04285. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_96f8bc28.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_96f8bc28.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Brian Cox (actor)",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Brian_Cox_(actor) Brian Cox] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Brian Cox (actor)]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_96f8bc28"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_96f8bc28.jpg",
+					"size": "landscape",
+					"caption": "Brian Cox at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_96f8bc28"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "81c06fe7698385efad4c233692d8a36dac198ea8",
+					"timestamp": "2026-12-31T17:22:40Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:22:41.302Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "adf922d2-4e37-4efc-97be-21ee86dc90f7"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/s4125.jpg",
+			"relative_path": "s4125.jpg",
+			"asset_id": "c3a5df19cc53edcae0584706c9403d99",
+			"sha256": "d7d9909310f49ab5fdaa04f632c9af3439ad174e26d9d1496539e294ade8a87c",
+			"file_size": 15968510,
+			"metadata": {
+				"people": [
+					"Alexandra Shipp",
+					"Alexandra Wilkie"
+				],
+				"title": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] and Alexandra Wilkie at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Alexandra Shipp",
+					"Alexandra Wilkie",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "200",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 16:59:07"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04125. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_d7d99093.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_d7d99093.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Alexandra Shipp",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] and Alexandra Wilkie at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Alexandra Shipp]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_d7d99093"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_d7d99093.jpg",
+					"size": "landscape",
+					"caption": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_d7d99093"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Shipp_and_Alexandra_Wilkie_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Alexandra_Shipp_and_Alexandra_Wilkie_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "9709674cd5486ea1688e3d4bdbebf55da77d5f5a",
+					"timestamp": "2026-12-31T17:23:32Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:23:33.523Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6bba0ce1-b12a-4c72-bed2-d952cd21ea4f"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/s4216.jpg",
+			"relative_path": "s4216.jpg",
+			"asset_id": "b649eceb148dc17b0da29e093aecb675",
+			"sha256": "6504825c84e794476fa6468c6e47b586e3f949de7dd7f6f35b862f4e6afd3fd3",
+			"file_size": 13672431,
+			"metadata": {
+				"people": [
+					"Alexandra Shipp",
+					"James Shipp Sr."
+				],
+				"title": "Alexandra Shipp and James Shipp Sr. at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] and James Shipp Sr. at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Alexandra Shipp",
+					"James Shipp Sr.",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "320",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 17:00:24"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04216. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_6504825c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_6504825c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Alexandra Shipp and James Shipp Sr. at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04216.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Alexandra Shipp",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Alexandra_Shipp Alexandra Shipp] and James Shipp Sr. at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Alexandra Shipp]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_6504825c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_6504825c.jpg",
+					"size": "landscape",
+					"caption": "Alexandra Shipp and James Shipp Sr. at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_6504825c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Alexandra Shipp and James Shipp Sr. at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04216.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Shipp_and_James_Shipp_Sr._at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04216.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Alexandra_Shipp_and_James_Shipp_Sr._at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04216.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "52c97651495b97f92da732306843f2fffd15d96b",
+					"timestamp": "2026-12-31T17:24:13Z",
+					"width": 5528,
+					"height": 4422,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:24:13.892Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 5528,
+				"height": 4422,
+				"long_edge": 5528,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "8fdf94b2-e909-4a2a-82dc-ae1728ff658c"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/sj2014.jpg",
+			"relative_path": "sj2014.jpg",
+			"asset_id": "1b20c4f1d7152c5c244e2a5a11effad0",
+			"sha256": "b078e3f82487f6c5a3a1df4f93dc3c64ea24776b2c1d98c62c7357a8641b2ecc",
+			"file_size": 15608652,
+			"metadata": {
+				"people": [
+					"Scarlett Johansson"
+				],
+				"title": "Scarlett Johansson at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Scarlett_Johansson Scarlett Johansson] at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Scarlett Johansson",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.2",
+					"ISO": "160",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:11:23"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 02014. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_b078e3f8.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_b078e3f8.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Scarlett Johansson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 02014.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Scarlett Johansson in 2025",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Scarlett_Johansson Scarlett Johansson] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Scarlett Johansson in 2025]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_b078e3f8"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_b078e3f8.jpg",
+					"size": "portrait",
+					"caption": "Scarlett Johansson at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_b078e3f8"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Scarlett Johansson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 02014.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_02014.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Scarlett_Johansson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_02014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d4ce3abe4633ef0c7420b99dccc2de53c2fb70c3",
+					"timestamp": "2026-12-31T17:24:55Z",
+					"width": 4672,
+					"height": 7008,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:24:55.979Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4672,
+				"height": 7008,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "210740a1-6c83-48eb-9530-690063eb1d8a"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/k1444.jpg",
+			"relative_path": "k1444.jpg",
+			"asset_id": "609615166b92bb3ffae94a3dd97c6619",
+			"sha256": "627ccda6197d77bbd13da172ab4e82a5aaec7691f0f6c471c2f9b80049904be9",
+			"file_size": 16519455,
+			"metadata": {
+				"people": [
+					"Erin Kellyman"
+				],
+				"title": "Erin Kellyman at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Erin_Kellyman Erin Kellyman] at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Erin Kellyman",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.5",
+					"ISO": "250",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:02:29"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01444. Color and crop approved by Jay on December 31, 2026."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_627ccda6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_627ccda6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Erin Kellyman",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Erin_Kellyman Erin Kellyman] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Erin Kellyman]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_627ccda6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_627ccda6.jpg",
+					"size": "landscape",
+					"caption": "Erin Kellyman at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_627ccda6"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "e42316ed52961475df9ae604ebc031beddbb6bb1",
+					"timestamp": "2026-12-31T17:25:20Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T17:25:21.705Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "3a763f9c-d8dc-469c-b74b-da60877344b9"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-31T17:17:05.771Z",
+				"completed_at": "2026-12-31T17:17:07.855Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T17:17:07.856Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T17:17:07.856Z",
+				"completed_at": "2026-12-31T17:25:21.711Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T17:25:21.712Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T17:25:21.713Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T17:25:21.713Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T17:25:21.714Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T17:25:21.715Z",
+				"completed_at": "2026-12-31T17:28:02.334Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-31T17:28:02.336Z",
+				"completed_at": "2026-12-31T17:28:02.817Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-31T17:28:02.818Z"
+}

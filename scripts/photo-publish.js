@@ -526,7 +526,7 @@ async function updateOrgInventory(manifest) {
 	const inventoryPath = manifest.batch.inventory_path;
 	let content = await fs.readFile(inventoryPath, 'utf8');
 	for (const photo of manifest.photos) {
-		if (photo.review.quality === 'unreviewed') continue;
+		let entryPhoto = photo;
 		const assetId = photo.asset_id || photo.sha256;
 		const start = `# BEGIN EXWALKER PHOTO ${assetId}`;
 		const end = `# END EXWALKER PHOTO ${assetId}`;
@@ -538,10 +538,16 @@ async function updateOrgInventory(manifest) {
 				throw new Error(`Inventory entry is missing its end marker: ${photo.sha256}`);
 			const currentEntry = content.slice(startIndex, currentEndIndex + end.length);
 			inventoryId ||= currentEntry.match(/^:ID:\s+(.+)$/m)?.[1]?.trim();
+			// An unrated plan must never erase a rating Jay already gave this photograph.
+			const savedQuality = currentEntry.match(/^:QUALITY:\s+(.+)$/m)?.[1]?.trim();
+			if (photo.review.quality === 'unreviewed' && savedQuality) {
+				const favorite = /^:FAVORITE:\s+yes\s*$/m.test(currentEntry);
+				entryPhoto = { ...photo, review: { ...photo.review, quality: savedQuality, favorite } };
+			}
 		}
 		inventoryId ||= randomUUID();
 		photo.inventory_id = inventoryId;
-		const entry = inventoryEntry(photo, inventoryId);
+		const entry = inventoryEntry(entryPhoto, inventoryId);
 		if (startIndex >= 0) {
 			const endIndex = content.indexOf(end, startIndex);
 			content = `${content.slice(0, startIndex)}${entry}${content.slice(endIndex + end.length).replace(/^\n?/, '\n')}`;
@@ -1142,9 +1148,6 @@ function validateExecutionManifest(manifest) {
 		const hasDestination = Object.values(photo.destinations).some(
 			(destination) => destination.enabled,
 		);
-		if (photo.review.quality === 'unreviewed') {
-			throw new Error(`Photograph quality is still unreviewed: ${photo.source}`);
-		}
 		if (photo.review.favorite && photo.review.quality !== 'great') {
 			throw new Error(`Only a great photograph can also be a favorite: ${photo.source}`);
 		}

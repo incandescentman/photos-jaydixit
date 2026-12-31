@@ -27,6 +27,7 @@
 		"photo:validate": "node scripts/photo-cli.js validate",
 		"photo:publish": "node scripts/photo-publish.js",
 		"photo:inventory": "node scripts/publication-inventory.js",
+		"photo:missing": "node scripts/photos-missing-from-commons.js",
 		"generate-metadata": "node scripts/generate-image-metadata.js"
 	},
 	"devDependencies": {

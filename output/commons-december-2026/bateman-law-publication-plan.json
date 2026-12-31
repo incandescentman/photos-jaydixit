@@ -1,0 +1,523 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T06:11:24.713Z",
+  "approved_at": "2026-12-31T01:12:13-05:00",
+  "approval_note": "",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-bateman-law",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 4,
+    "ready_count": 4
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-bateman-law/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09583-Edit.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09583-Edit.jpg",
+      "asset_id": "2cffe54e04800f7d35d44b9cff35b3eb",
+      "sha256": "c5673c844b15ccd6a87f5e21f4412d557e66e531b4e5ae54953296726083e784",
+      "file_size": 26572098,
+      "metadata": {
+        "people": [
+          "Jason Bateman",
+          "Jude Law"
+        ],
+        "title": "Jason Bateman and Jude Law at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] and [https://en.wikipedia.org/wiki/Jude_Law Jude Law] at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jason Bateman",
+          "Jude Law",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "2000",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 14:56:47"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09583."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_c5673c84.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_c5673c84.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Jason Bateman and Jude Law at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09583.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jason Bateman",
+            "Jude Law",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] and [https://en.wikipedia.org/wiki/Jude_Law Jude Law] at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jason Bateman]]\n[[Category:Jude Law]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_c5673c84"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_c5673c84.jpg",
+          "size": "landscape",
+          "caption": "Jason Bateman and Jude Law at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_c5673c84"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Jason Bateman and Jude Law at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09583.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_and_Jude_Law_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09583.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jason_Bateman_and_Jude_Law_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09583.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "c584c04c6ae9792eaf3f7adabb16fa5da287bea4",
+          "timestamp": "2026-12-31T06:12:54Z",
+          "width": 6874,
+          "height": 4583,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T06:12:54.935Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 6874,
+        "height": 4583,
+        "long_edge": 6874,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "204afaeb-c6ac-4da0-9c81-0234c6ef580d"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-bateman-law/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09836.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09836.jpg",
+      "asset_id": "73bf3c4d3e5b3ca1aa695d69d089a5d1",
+      "sha256": "521406ef4b30388632c7dbe62da1d8ac744a17e7953544c6e5204b92c6f3fb73",
+      "file_size": 22212031,
+      "metadata": {
+        "people": [
+          "Jason Bateman",
+          "Jude Law"
+        ],
+        "title": "Jason Bateman and Jude Law being interviewed at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] and [https://en.wikipedia.org/wiki/Jude_Law Jude Law] being interviewed at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jason Bateman",
+          "Jude Law",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "1600",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 15:03:17"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09836."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_521406ef.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_521406ef.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Jason Bateman and Jude Law being interviewed at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09836.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jason Bateman",
+            "Jude Law",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman] and [https://en.wikipedia.org/wiki/Jude_Law Jude Law] being interviewed at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jason Bateman]]\n[[Category:Jude Law]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_521406ef"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_521406ef.jpg",
+          "size": "landscape",
+          "caption": "Jason Bateman and Jude Law being interviewed at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_521406ef"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Jason Bateman and Jude Law being interviewed at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09836.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jason_Bateman_and_Jude_Law_being_interviewed_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09836.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Jason_Bateman_and_Jude_Law_being_interviewed_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09836.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "bbbda9eda746dac1ef8665d629890d17615396d3",
+          "timestamp": "2026-12-31T06:14:08Z",
+          "width": 7008,
+          "height": 4672,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T06:14:09.104Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 7008,
+        "height": 4672,
+        "long_edge": 7008,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "ba808dbc-5b0d-4a44-bf24-43ad693c1951"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-bateman-law/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09661.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09661.jpg",
+      "asset_id": "054402b4a9061f440d7d3325eacb6a10",
+      "sha256": "25b9ab056226f0f02d8ea01d7ec1bc09dd77ccd3f2bb02fc8bd496e94e396b96",
+      "file_size": 26258126,
+      "metadata": {
+        "people": [
+          "Jason Bateman",
+          "Jude Law",
+          "Kate Susman",
+          "Ben Jackson"
+        ],
+        "title": "Jason Bateman, Jude Law, Kate Susman and Ben Jackson at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman], [https://en.wikipedia.org/wiki/Jude_Law Jude Law], Kate Susman and Ben Jackson at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jason Bateman",
+          "Jude Law",
+          "Kate Susman",
+          "Ben Jackson",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "1600",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 14:59:06"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09661."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_25b9ab05.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_25b9ab05.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Jason Bateman, Jude Law, Kate Susman and Ben Jackson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09661.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jason Bateman",
+            "Jude Law",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jason_Bateman Jason Bateman], [https://en.wikipedia.org/wiki/Jude_Law Jude Law], Kate Susman and Ben Jackson at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jason Bateman]]\n[[Category:Jude Law]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_25b9ab05"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_25b9ab05.jpg",
+          "size": "landscape",
+          "caption": "Jason Bateman, Jude Law, Kate Susman and Ben Jackson at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_25b9ab05"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Jason Bateman, Jude Law, Kate Susman and Ben Jackson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09661.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jason_Bateman%2C_Jude_Law%2C_Kate_Susman_and_Ben_Jackson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09661.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Jason_Bateman%2C_Jude_Law%2C_Kate_Susman_and_Ben_Jackson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09661.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "0c89ddb6699e678d86d19c8e975b08dae7690d8d",
+          "timestamp": "2026-12-31T06:14:50Z",
+          "width": 7008,
+          "height": 4672,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T06:14:51.364Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 7008,
+        "height": 4672,
+        "long_edge": 7008,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "53174bfb-e221-444e-b941-c2d3e1aae4fa"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_commons-bateman-law/jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09339.jpg",
+      "relative_path": "jay-dixit_2025-09-08_TIFF-day-1_Hamnet-Russell-crowe-rami-malek_09339.jpg",
+      "asset_id": "d4c80ec30a26a5c3a57c4493940a50d6",
+      "sha256": "439e4ead68e77638228ea68e61504d6fc758ab7600a4c4c79fe3f56da74d8057",
+      "file_size": 27855279,
+      "metadata": {
+        "people": [
+          "Jude Law",
+          "Ben Jackson"
+        ],
+        "title": "Jude Law and Ben Jackson at the Toronto International Film Festival, 2025",
+        "caption": "[https://en.wikipedia.org/wiki/Jude_Law Jude Law] and Ben Jackson at the Toronto International Film Festival in 2025.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Jude Law",
+          "Ben Jackson",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-09-07",
+        "event_date": "2025-09-07",
+        "date": "2025-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "1250",
+          "Focal length": "85 mm",
+          "Captured": "2025:09:07 14:48:47"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 09339."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_439e4ead.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_439e4ead.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Jude Law and Ben Jackson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09339.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Photographs by Jay Dixit",
+            "Jude Law",
+            "2025 Toronto International Film Festival"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Jude_Law Jude Law] and Ben Jackson at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Jude Law]]\n[[Category:2025 Toronto International Film Festival]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_439e4ead"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_439e4ead.jpg",
+          "size": "landscape",
+          "caption": "Jude Law and Ben Jackson at the Toronto International Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_439e4ead"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Jude Law and Ben Jackson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 09339.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Jude_Law_and_Ben_Jackson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09339.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Jude_Law_and_Ben_Jackson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_09339.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "211c504b60031be4df0b852e2ef0036cce7d3f82",
+          "timestamp": "2026-12-31T06:16:47Z",
+          "width": 7008,
+          "height": 4672,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T06:16:48.294Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 7008,
+        "height": 4672,
+        "long_edge": 7008,
+        "acknowledgment_required": false,
+        "acknowledged": false,
+        "warning": null
+      },
+      "inventory_id": "d742f0d9-ad84-4b55-ab08-f67ba67ffdc9"
+    }
+  ],
+  "execution": {
+    "phases": {
+      "preflight": {
+        "status": "complete",
+        "started_at": "2026-12-31T06:16:10.796Z",
+        "completed_at": "2026-12-31T06:16:12.096Z"
+      },
+      "portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T06:16:12.097Z"
+      },
+      "commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T06:16:12.098Z",
+        "completed_at": "2026-12-31T06:16:48.300Z"
+      },
+      "cloudinary": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T06:16:48.301Z"
+      },
+      "remote-portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T06:16:48.302Z"
+      },
+      "homepage": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T06:16:48.302Z"
+      },
+      "commons-gallery": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T06:16:48.302Z"
+      },
+      "inventory-commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T06:16:48.303Z",
+        "completed_at": "2026-12-31T06:19:03.361Z"
+      },
+      "inventory-site": {
+        "status": "complete",
+        "started_at": "2026-12-31T06:19:03.368Z",
+        "completed_at": "2026-12-31T06:19:03.900Z"
+      }
+    },
+    "current_phase": null
+  },
+  "completed_at": "2026-12-31T06:19:03.900Z"
+}

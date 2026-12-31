@@ -1,0 +1,2044 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-31T02:52:17.674Z",
+	"approved_at": null,
+	"approval_note": "",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 21,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00141.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00141.jpg",
+			"asset_id": "45c9f0bad86af7dc41f019185ab8dada",
+			"sha256": "e358d632289b0239e82e4e00ee7f90dabc83e6325929eb08b535dad89a3121ea",
+			"file_size": 2158661,
+			"metadata": {
+				"people": [
+					"Anoushka Sinha",
+					"Rachel Brosnahan"
+				],
+				"title": "Anoushka Sinha and Rachel Brosnahan at Global Citizen NOW in New York City, 2026",
+				"caption": "Anoushka Sinha and [https://en.wikipedia.org/wiki/Rachel_Brosnahan Rachel Brosnahan] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Anoushka Sinha",
+					"Rachel Brosnahan",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "500",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 14:15:10"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [
+					"Anoushka Sinha: confirmed by Jay, 2026-12-30"
+				],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00141."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_e358d632.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_e358d632.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Anoushka Sinha and Rachel Brosnahan at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 00141.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Rachel Brosnahan",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_e358d632"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_e358d632.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_e358d632"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2400,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-03-14_SXSW-2026-Alanis-Morissette/2026-03-14_SXSW-2026-Alanis-Morissette_jay-dixit-photos_05340.jpg",
+			"relative_path": "2026-03-14_SXSW-2026-Alanis-Morissette_jay-dixit-photos_05340.jpg",
+			"asset_id": "9d8edddda969a1876ff39c3c3d286f5f",
+			"sha256": "61aa46660e03d5500bee0b585f64f47d9d1665a6dfa83a78e938175471d223be",
+			"file_size": 5083411,
+			"metadata": {
+				"people": [
+					"Alanis Morissette",
+					"St. Vincent"
+				],
+				"title": "Alanis Morissette and St. Vincent at Stubb's during South by Southwest, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Alanis_Morissette Alanis Morissette] and [https://en.wikipedia.org/wiki/St._Vincent_(musician) St. Vincent] at Stubb's during South by Southwest in 2026.",
+				"event": "Stubb's during South by Southwest",
+				"keywords": [
+					"Alanis Morissette",
+					"St. Vincent",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-03-15",
+				"event_date": "2026-03-14",
+				"date": "2026-03-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 70-200mm F2.8 GM OSS II",
+					"Exposure": "1/400 s",
+					"Aperture": "f/2.8",
+					"ISO": "500",
+					"Focal length": "194 mm",
+					"Captured": "2026:03:15 01:11:55"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": false,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05340."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_61aa4666.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_61aa4666.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Alanis Morissette and St. Vincent at Stubb's during South by Southwest, 2026 - photographed by Jay Dixit - 05340.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Alanis Morissette",
+						"St. Vincent (musician)",
+						"South by Southwest 2026",
+						"Stubb's Bar-B-Q"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2026}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_61aa4666"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_61aa4666.jpg",
+					"size": "portrait",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_61aa4666"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 2916,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03308.jpg",
+			"relative_path": "2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03308.jpg",
+			"asset_id": "81fb3be80832e76c7b967a4f854286b3",
+			"sha256": "bd7710bcc63a964887140422c5e8ce10d76d43a8faae3bc6d237aa96667ee60b",
+			"file_size": 1433783,
+			"metadata": {
+				"people": [
+					"Colin Farrell",
+					"Fala Chen",
+					"Edward Berger"
+				],
+				"title": "Colin Farrell, Fala Chen and Edward Berger at the Toronto International Film Festival premiere of Ballad of a Small Player, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Colin_Farrell Colin Farrell], [https://en.wikipedia.org/wiki/Fala_Chen Fala Chen] and [https://en.wikipedia.org/wiki/Edward_Berger Edward Berger] at the Toronto International Film Festival premiere of Ballad of a Small Player in 2025.",
+				"event": "Toronto International Film Festival premiere of Ballad of a Small Player",
+				"keywords": [
+					"Colin Farrell",
+					"Fala Chen",
+					"Edward Berger",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-09",
+				"event_date": "2025-09-09",
+				"date": "2025-09-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2025:09:09 15:10:48"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [
+					"Fala Chen and Edward Berger: confirmed by Jay, 2026-12-30"
+				],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 03308."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_bd7710bc.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_bd7710bc.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Colin Farrell, Fala Chen and Edward Berger at the Toronto International Film Festival premiere of Ballad of a Small Player, 2025 - photographed by Jay Dixit - 03308.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Colin Farrell in 2025",
+						"Fala Chen",
+						"Edward Berger",
+						"2025 Toronto International Film Festival",
+						"Ballad of a Small Player"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_bd7710bc"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_bd7710bc.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_bd7710bc"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00157.jpg",
+			"relative_path": "2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00157.jpg",
+			"asset_id": "585336bed2cd5e73c9a2b5499bc8b3c1",
+			"sha256": "9917c3e48469fdcc4139ffd029aa6528ee932696e4f3f7a7c0616013e6a29b74",
+			"file_size": 1248972,
+			"metadata": {
+				"people": [
+					"Britney Theriot",
+					"Russell Crowe"
+				],
+				"title": "Britney Theriot and Russell Crowe at the Toronto International Film Festival premiere of Nuremberg, 2025",
+				"caption": "Britney Theriot and [https://en.wikipedia.org/wiki/Russell_Crowe Russell Crowe] at the Toronto International Film Festival premiere of Nuremberg in 2025.",
+				"event": "Toronto International Film Festival premiere of Nuremberg",
+				"keywords": [
+					"Britney Theriot",
+					"Russell Crowe",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-07",
+				"event_date": "2025-09-07",
+				"date": "2025-09-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/500 s",
+					"Aperture": "f/2",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2025:09:07 17:03:09"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [
+					"Britney Theriot: confirmed by Jay, 2026-12-30"
+				],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00157."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_9917c3e4.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_9917c3e4.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Britney Theriot and Russell Crowe at the Toronto International Film Festival premiere of Nuremberg, 2025 - photographed by Jay Dixit - 00157.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Russell Crowe in 2025",
+						"2025 Toronto International Film Festival",
+						"Nuremberg (2025 film)"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_9917c3e4"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_9917c3e4.jpg",
+					"size": "portrait",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_9917c3e4"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 2000,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00523.jpg",
+			"relative_path": "2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00523.jpg",
+			"asset_id": "7e69b3dd6acb6f453e3cb3c20810fb4d",
+			"sha256": "ccb1065e5b58f57969fe2039545364bb762e1f32b73bc1c429014f1bd2addb87",
+			"file_size": 953392,
+			"metadata": {
+				"people": [
+					"Rami Malek"
+				],
+				"title": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Rami_Malek Rami Malek] at the Toronto International Film Festival premiere of Nuremberg in 2025.",
+				"event": "Toronto International Film Festival premiere of Nuremberg",
+				"keywords": [
+					"Rami Malek",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-07",
+				"event_date": "2025-09-07",
+				"date": "2025-09-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/400 s",
+					"Aperture": "f/2.8",
+					"ISO": "125",
+					"Focal length": "85 mm",
+					"Captured": "2025:09:07 17:09:40"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00523."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_ccb1065e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_ccb1065e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025 - photographed by Jay Dixit - 00523.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Rami Malek",
+						"2025 Toronto International Film Festival",
+						"Nuremberg (2025 film)"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_ccb1065e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_ccb1065e.jpg",
+					"size": "portrait",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_ccb1065e"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 2000,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00528.jpg",
+			"relative_path": "2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_00528.jpg",
+			"asset_id": "d7b79da05939630ccc97387907eee74f",
+			"sha256": "75d4166e36e056bfd2e7e15bc6b22b5a4c8fa3819209ac671b4ee27556ce69b0",
+			"file_size": 801410,
+			"metadata": {
+				"people": [
+					"Rami Malek"
+				],
+				"title": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Rami_Malek Rami Malek] at the Toronto International Film Festival premiere of Nuremberg in 2025.",
+				"event": "Toronto International Film Festival premiere of Nuremberg",
+				"keywords": [
+					"Rami Malek",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-07",
+				"event_date": "2025-09-07",
+				"date": "2025-09-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/400 s",
+					"Aperture": "f/2.8",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2025:09:07 17:09:41"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00528."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_75d4166e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_75d4166e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Rami Malek at the Toronto International Film Festival premiere of Nuremberg, 2025 - photographed by Jay Dixit - 00528.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Rami Malek",
+						"2025 Toronto International Film Festival",
+						"Nuremberg (2025 film)"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_75d4166e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_75d4166e.jpg",
+					"size": "portrait",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_75d4166e"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 2000,
+				"height": 3000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox/2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03436.jpg",
+			"relative_path": "2025-09-13_TIFF-day-3_Colin-Ferrell_Matt-Dillon_Brian-Cox_jay-dixit-photos_03436.jpg",
+			"asset_id": "cd6251978ab01c646049f0e4750f8deb",
+			"sha256": "9836bb6eefb315342439fe47e03f6109dfb6365d93e369ad7bb4e3b807a93a16",
+			"file_size": 1315870,
+			"metadata": {
+				"people": [
+					"Matt Dillon"
+				],
+				"title": "Matt Dillon at the Toronto International Film Festival, 2025",
+				"caption": "Toronto crowds cheer to welcome [https://en.wikipedia.org/wiki/Matt_Dillon Matt Dillon] to the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Matt Dillon",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-10",
+				"event_date": "2025-09-10",
+				"date": "2025-09-10",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/2.8",
+					"ISO": "100",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:10 16:26:35"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 03436."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_9836bb6e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_9836bb6e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Matt Dillon at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 03436.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Matt Dillon (actor)",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_9836bb6e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_9836bb6e.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_9836bb6e"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/highlights/emma-stone_nyff.jpg",
+			"relative_path": "emma-stone_nyff.jpg",
+			"asset_id": "5270886da5c54f176de70d27ced10bde",
+			"sha256": "a3a0ada6a742788911696c0a167caec4f9bab6b2f1807c20f60c5be64739cbb7",
+			"file_size": 954095,
+			"metadata": {
+				"people": [
+					"Emma Stone"
+				],
+				"title": "Emma Stone at the New York Film Festival, 2024",
+				"caption": "[https://en.wikipedia.org/wiki/Emma_Stone Emma Stone] at the New York Film Festival in 2024.",
+				"event": "New York Film Festival",
+				"keywords": [
+					"Emma Stone",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2024-10-05",
+				"event_date": "2024-10-05",
+				"date": "2024-10-05",
+				"camera": {}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05923."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_a3a0ada6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_a3a0ada6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Emma Stone at the New York Film Festival, 2024 - photographed by Jay Dixit - 05923.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Emma Stone in 2024",
+						"2024 New York Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits NYFF 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-08-19\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_a3a0ada6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_a3a0ada6.jpg",
+					"size": "portrait",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_a3a0ada6"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 1707,
+				"height": 2560,
+				"long_edge": 2560,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/highlights/kieran-culkin_new-york-film-festival.jpg",
+			"relative_path": "kieran-culkin_new-york-film-festival.jpg",
+			"asset_id": "59704b8a91fc1cbdb12642c44643bd8d",
+			"sha256": "10cc3f32bf683091139fd5b281c024cca0db1d61e8c05b63814a1f5ffbccde1b",
+			"file_size": 1220801,
+			"metadata": {
+				"people": [
+					"Kieran Culkin",
+					"Jazz Charton"
+				],
+				"title": "Kieran Culkin and Jazz Charton at the New York Film Festival, 2024",
+				"caption": "[https://en.wikipedia.org/wiki/Kieran_Culkin Kieran Culkin] and Jazz Charton at the New York Film Festival in 2024.",
+				"event": "New York Film Festival",
+				"keywords": [
+					"Kieran Culkin",
+					"Jazz Charton",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2024-10-05",
+				"event_date": "2024-10-05",
+				"date": "2024-10-05",
+				"camera": {}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [
+					"Jazz Charton: confirmed by Jay, 2026-12-30"
+				],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05835."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_10cc3f32.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_10cc3f32.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Kieran Culkin and Jazz Charton at the New York Film Festival, 2024 - photographed by Jay Dixit - 05835.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Kieran Culkin",
+						"Jazz Charton",
+						"2024 New York Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits NYFF 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kieran Culkin at the New York Film Festival}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-03-30\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_10cc3f32"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_10cc3f32.jpg",
+					"size": "portrait",
+					"caption": "Kieran Culkin at the New York Film Festival",
+					"public_id": "highlights/unidentified-person_event_2026_10cc3f32"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 1707,
+				"height": 2560,
+				"long_edge": 2560,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00205.jpg",
+			"relative_path": "2026-07-09_concrete-kingdom_00205.jpg",
+			"asset_id": "31698975c2f771d3f780a013a3139a68",
+			"sha256": "8f7dfc30e60f7f03ef32952bb83780bab3beb707df1658009e29702f14d1bde0",
+			"file_size": 1548980,
+			"metadata": {
+				"people": [
+					"NFG Collective"
+				],
+				"title": "NFG Collective at Pianos in New York City, 2026",
+				"caption": "NFG Collective at Pianos in New York City in 2026.",
+				"event": "Pianos in New York City",
+				"keywords": [
+					"NFG Collective",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-07-09",
+				"event_date": "2026-07-09",
+				"date": "2026-07-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 55mm F1.8 ZA",
+					"Exposure": "1/200 s",
+					"Aperture": "f/1.8",
+					"ISO": "1250",
+					"Focal length": "55 mm",
+					"Captured": "2026:07:09 19:34:13"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00205."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_8f7dfc30.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_8f7dfc30.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "NFG Collective at Pianos in New York City, 2026 - photographed by Jay Dixit - 00205.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-07-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_8f7dfc30"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_8f7dfc30.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_8f7dfc30"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00254.jpg",
+			"relative_path": "2026-07-09_concrete-kingdom_00254.jpg",
+			"asset_id": "f8f25a321af1ed4713c10186abc7074c",
+			"sha256": "086b7cdc3bf0bcdde4f7285706dbe3664da9d983fd206a70064fcb938a890cd1",
+			"file_size": 2352962,
+			"metadata": {
+				"people": [
+					"NFG Collective"
+				],
+				"title": "NFG Collective at Pianos in New York City, 2026",
+				"caption": "NFG Collective at Pianos in New York City in 2026.",
+				"event": "Pianos in New York City",
+				"keywords": [
+					"NFG Collective",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-07-09",
+				"event_date": "2026-07-09",
+				"date": "2026-07-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 55mm F1.8 ZA",
+					"Exposure": "1/200 s",
+					"Aperture": "f/1.8",
+					"ISO": "1250",
+					"Focal length": "55 mm",
+					"Captured": "2026:07:09 19:40:25"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00254."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_086b7cdc.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_086b7cdc.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "NFG Collective at Pianos in New York City, 2026 - photographed by Jay Dixit - 00254.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-07-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_086b7cdc"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_086b7cdc.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_086b7cdc"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00259.jpg",
+			"relative_path": "2026-07-09_concrete-kingdom_00259.jpg",
+			"asset_id": "a40b11813e21d5ce882bed9d770fb346",
+			"sha256": "18c1f8f940eefb6426f0b26fa7636f0ada95d49ee080b26c265523b5660627f2",
+			"file_size": 2504137,
+			"metadata": {
+				"people": [
+					"NFG Collective"
+				],
+				"title": "NFG Collective at Pianos in New York City, 2026",
+				"caption": "NFG Collective at Pianos in New York City in 2026.",
+				"event": "Pianos in New York City",
+				"keywords": [
+					"NFG Collective",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-07-09",
+				"event_date": "2026-07-09",
+				"date": "2026-07-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 55mm F1.8 ZA",
+					"Exposure": "1/200 s",
+					"Aperture": "f/1.8",
+					"ISO": "3200",
+					"Focal length": "55 mm",
+					"Captured": "2026:07:09 19:40:28"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00259."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_18c1f8f9.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_18c1f8f9.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "NFG Collective at Pianos in New York City, 2026 - photographed by Jay Dixit - 00259.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-07-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_18c1f8f9"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_18c1f8f9.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_18c1f8f9"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00441.jpg",
+			"relative_path": "2026-07-09_concrete-kingdom_00441.jpg",
+			"asset_id": "e538fd470706f7a3014d4c461b6146da",
+			"sha256": "ee34644f97896e38fe9564812b80145b2e8c94684983ed0e8e8ee47cd77170d5",
+			"file_size": 2273321,
+			"metadata": {
+				"people": [
+					"NFG Collective"
+				],
+				"title": "NFG Collective at Pianos in New York City, 2026",
+				"caption": "NFG Collective at Pianos in New York City in 2026.",
+				"event": "Pianos in New York City",
+				"keywords": [
+					"NFG Collective",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-07-09",
+				"event_date": "2026-07-09",
+				"date": "2026-07-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 55mm F1.8 ZA",
+					"Exposure": "1/200 s",
+					"Aperture": "f/1.8",
+					"ISO": "1250",
+					"Focal length": "55 mm",
+					"Captured": "2026:07:09 19:45:55"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00441."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_ee34644f.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_ee34644f.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "NFG Collective at Pianos in New York City, 2026 - photographed by Jay Dixit - 00441.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-07-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_ee34644f"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_ee34644f.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_ee34644f"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-07-09_concrete-kingdom/2026-07-09_concrete-kingdom_00959.jpg",
+			"relative_path": "2026-07-09_concrete-kingdom_00959.jpg",
+			"asset_id": "8dea139621c6de919b86829da3fd62f7",
+			"sha256": "b49a8ec644295ec37fa8d4bd103c6e24bb6c9c5de7fd3866f05464ff466428b9",
+			"file_size": 2515783,
+			"metadata": {
+				"people": [
+					"NFG Collective"
+				],
+				"title": "NFG Collective at Pianos in New York City, 2026",
+				"caption": "NFG Collective at Pianos in New York City in 2026.",
+				"event": "Pianos in New York City",
+				"keywords": [
+					"NFG Collective",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-07-09",
+				"event_date": "2026-07-09",
+				"date": "2026-07-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 55mm F1.8 ZA",
+					"Exposure": "1/160 s",
+					"Aperture": "f/1.8",
+					"ISO": "3200",
+					"Focal length": "55 mm",
+					"Captured": "2026:07:09 19:56:27"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00959."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_b49a8ec6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_b49a8ec6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "NFG Collective at Pianos in New York City, 2026 - photographed by Jay Dixit - 00959.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-07-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_b49a8ec6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_b49a8ec6.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_b49a8ec6"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-07-07_Gaby-Olive-Gymnopedie/2025-07-07_Gaby-Olive-Gymnopedie-24.jpg",
+			"relative_path": "2025-07-07_Gaby-Olive-Gymnopedie-24.jpg",
+			"asset_id": "67fa449fcf8f97765a54664b4cdb7971",
+			"sha256": "5fb035fa37648edaa33a8f18ad29916d6342ddbb2d7aa399000442c6ac6229c4",
+			"file_size": 1207493,
+			"metadata": {
+				"people": [
+					"Olive"
+				],
+				"title": "Olive at Gymnopedie in Brooklyn, 2025",
+				"caption": "Olive at Gymnopedie in Brooklyn in 2025.",
+				"event": "Gymnopedie in Brooklyn",
+				"keywords": [
+					"Olive",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-07-07",
+				"event_date": "2025-07-07",
+				"date": "2025-07-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/160 s",
+					"Aperture": "f/1.4",
+					"ISO": "640",
+					"Focal length": "85 mm",
+					"Captured": "2025:07:07 18:06:28"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 08856."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_5fb035fa.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_5fb035fa.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Olive at Gymnopedie in Brooklyn, 2025 - photographed by Jay Dixit - 08856.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-07-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_5fb035fa"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_5fb035fa.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_5fb035fa"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2025-07-07_Gaby-Olive-Gymnopedie/2025-07-07_Gaby-Olive-Gymnopedie-70.jpg",
+			"relative_path": "2025-07-07_Gaby-Olive-Gymnopedie-70.jpg",
+			"asset_id": "2b90ff3c6e6bd22d830f05120f980627",
+			"sha256": "13af0be6b4f0327048646a8aede8da56a0671936ed36783e7ac5d4ef39ca76ff",
+			"file_size": 1800692,
+			"metadata": {
+				"people": [
+					"Olive"
+				],
+				"title": "Olive at Gymnopedie in Brooklyn, 2025",
+				"caption": "Olive at Gymnopedie in Brooklyn in 2025.",
+				"event": "Gymnopedie in Brooklyn",
+				"keywords": [
+					"Olive",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-07-07",
+				"event_date": "2025-07-07",
+				"date": "2025-07-07",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/160 s",
+					"Aperture": "f/1.4",
+					"ISO": "800",
+					"Focal length": "85 mm",
+					"Captured": "2025:07:07 20:16:24"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09502."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_13af0be6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_13af0be6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Olive at Gymnopedie in Brooklyn, 2025 - photographed by Jay Dixit - 09502.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 concerts in New York City"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-07-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_13af0be6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_13af0be6.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2025_13af0be6"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09645.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09645.jpg",
+			"asset_id": "df1da3c08cea9ba33133fedeffcacb64",
+			"sha256": "5d18ee32cc3d7867a9c53f2456db1bda18862bac35aff075a80383f452e1a44c",
+			"file_size": 1026175,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:06"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09645. On hold until edited and approved. Needs fixing: crop out excess on the right side."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_5d18ee32.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_5d18ee32.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_5d18ee32"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_5d18ee32.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_5d18ee32"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09652.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09652.jpg",
+			"asset_id": "7952d215d57d74696c74e1928404acc3",
+			"sha256": "c9ee6cdd1ce4572bed4253e6d628abe58da59acff246db29d99ad99eb4433368",
+			"file_size": 1146211,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:09"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09652. On hold until edited and approved. Needs fixing: color correction, crop out excess on the right side."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_c9ee6cdd.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_c9ee6cdd.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09652.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_c9ee6cdd"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_c9ee6cdd.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_c9ee6cdd"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09654.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09654.jpg",
+			"asset_id": "ed4dc24baa741d9a9a852c1e9ec45f87",
+			"sha256": "1f87c469acdfb669e5f088cadf17a49eddd0bada8574d75693d49a6627057e45",
+			"file_size": 1114042,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:09"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09654. On hold until edited and approved. Needs fixing: color correction, crop out excess on the right side."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_1f87c469.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_1f87c469.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09654.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_1f87c469"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_1f87c469.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_1f87c469"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09711.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_09711.jpg",
+			"asset_id": "da36b07045a594eac61de3dd02ab2bb7",
+			"sha256": "a91c573e501b35dfc19aeb0fd7c30e7990b9b6e7b52c722e65e3a08753aeb72e",
+			"file_size": 980111,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Hugh_Jackman Hugh Jackman] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Hugh Jackman",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/320 s",
+					"Aperture": "f/2",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:47:19"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09711. On hold until edited and approved. Needs fixing: crop."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_a91c573e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_a91c573e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Hugh Jackman",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_a91c573e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_a91c573e.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_a91c573e"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2000,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan/2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00009.jpg",
+			"relative_path": "2026-05-14_global-citizen-now_Paul-Gimenez_hugh-jackman_rachel-brosnahan_00009.jpg",
+			"asset_id": "68ca4227c80114b3e5910a70d34e5dcd",
+			"sha256": "e53df4b3d408367aec18ccdf01cc5a87a23e3093c5f4120678104d6b630f5c81",
+			"file_size": 1550044,
+			"metadata": {
+				"people": [
+					"Rachel Brosnahan"
+				],
+				"title": "Rachel Brosnahan at Global Citizen NOW in New York City, 2026",
+				"caption": "[https://en.wikipedia.org/wiki/Rachel_Brosnahan Rachel Brosnahan] at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW in New York City",
+				"keywords": [
+					"Rachel Brosnahan",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.4",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 14:08:14"
+				}
+			},
+			"review": {
+				"approved": false,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00009. On hold until edited and approved. Needs fixing: color."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_e53df4b3.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_e53df4b3.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Rachel Brosnahan at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 00009.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Rachel Brosnahan",
+						"Global Citizen"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_e53df4b3"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_e53df4b3.jpg",
+					"size": "landscape",
+					"caption": "",
+					"public_id": "highlights/unidentified-person_event_2026_e53df4b3"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 3000,
+				"height": 2400,
+				"long_edge": 3000,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		}
+	]
+}

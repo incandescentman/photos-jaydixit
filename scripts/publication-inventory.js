@@ -91,6 +91,8 @@ async function fetchCurrentFiles(pageIds) {
 				pages.set(key, {
 					...existing,
 					...page,
+					// Image history continues newest first. Keep the current revision.
+					imageinfo: existing?.imageinfo?.length ? existing.imageinfo : page.imageinfo,
 					categories: [...(existing?.categories || []), ...(page.categories || [])],
 				});
 			}
@@ -184,6 +186,14 @@ async function syncCommonsInventory(content, dryRun) {
 	const groups = groupEvents(events);
 	const pageIds = groups.filter((group) => group.pageid).map((group) => String(group.pageid));
 	const currentPages = await fetchCurrentFiles(pageIds);
+	// A batch response can lag behind the upload log immediately after a replacement.
+	for (const group of groups) {
+		const id = String(group.pageid);
+		const info = currentPages.get(id)?.imageinfo?.[0];
+		if (!info || !group.events.some((event) => event.timestamp > info.timestamp)) continue;
+		const fresh = (await fetchCurrentFiles([id])).get(id);
+		if (fresh?.imageinfo?.[0]?.timestamp > info.timestamp) currentPages.set(id, fresh);
+	}
 	const refreshedAt = new Date().toISOString();
 	const latest = [...events].sort((left, right) =>
 		right.timestamp.localeCompare(left.timestamp),

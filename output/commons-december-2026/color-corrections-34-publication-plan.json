@@ -1,0 +1,3196 @@
+{
+  "manifest_version": 1,
+  "generated_at": "2026-12-31T07:42:05.517Z",
+  "approved_at": "2026-12-31T02:42:27-05:00",
+  "approval_note": "Jay approved each color correction on the two December 31, 2026 approval pages.",
+  "batch": {
+    "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections",
+    "gallery": "unused",
+    "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+    "required_fields": [
+      "title",
+      "caption",
+      "keywords",
+      "people",
+      "event"
+    ],
+    "photo_count": 27,
+    "ready_count": 27
+  },
+  "photos": [
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/apatowwiki.jpg",
+      "relative_path": "apatowwiki.jpg",
+      "asset_id": "b02d56352a6da9797004274fdac583fa",
+      "sha256": "24f079f7bde2daf7cc06966448ca6d86fd507cda6ed37e971f9832e575e19d50",
+      "file_size": 12219502,
+      "metadata": {
+        "people": [
+          "Judd Apatow"
+        ],
+        "title": "Judd Apatow at South by Southwest, 2024",
+        "caption": "Judd Apatow at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Judd Apatow",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-08",
+        "event_date": "2024-03-08",
+        "date": "2024-03-08",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "1000",
+          "Focal length": "166 mm",
+          "Captured": "2024:03:08 23:52:45"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_24f079f7.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_24f079f7.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "2024-03-08 SXSW-2024 comedy-directors 3.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Judd Apatow at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_24f079f7"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_24f079f7.jpg",
+          "size": "portrait",
+          "caption": "Judd Apatow at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_24f079f7"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:2024-03-08 SXSW-2024 comedy-directors 3.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-08_SXSW-2024_comedy-directors_3.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2024-03-08_SXSW-2024_comedy-directors_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "66ff862d551c489f939a9fc3436320e10277259f",
+            "timestamp": "2024-03-15T06:44:33Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:2024-03-08 SXSW-2024 comedy-directors 3.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-08_SXSW-2024_comedy-directors_3.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2024-03-08_SXSW-2024_comedy-directors_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "b44f9f6c3288ed1dc1ba08f39d45556094cd4ec1",
+          "timestamp": "2026-12-31T07:44:41Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:44:43.157Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "65e1b0e7-d64a-4d11-9aed-93469343dca8"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/ozwiki.jpg",
+      "relative_path": "ozwiki.jpg",
+      "asset_id": "47d69d154e640d93c642d389b3a05d71",
+      "sha256": "370d3b31af77a2fcf15ccc85a1d294522739abcafaee4bc81ecf0a1d94c5d1aa",
+      "file_size": 13046062,
+      "metadata": {
+        "people": [
+          "Frank Oz"
+        ],
+        "title": "Frank Oz at South by Southwest, 2024",
+        "caption": "Frank Oz at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Frank Oz",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-08",
+        "event_date": "2024-03-08",
+        "date": "2024-03-08",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "1250",
+          "Focal length": "166 mm",
+          "Captured": "2024:03:08 23:46:33"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_370d3b31.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_370d3b31.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "2024-03-08 SXSW-2024 comedy-directors 1.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Frank Oz at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_370d3b31"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_370d3b31.jpg",
+          "size": "portrait",
+          "caption": "Frank Oz at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_370d3b31"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:2024-03-08 SXSW-2024 comedy-directors 1.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-08_SXSW-2024_comedy-directors_1.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-08_SXSW-2024_comedy-directors_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "0e50410ffe5f8f065a69060d9c99ee3ed77aec79",
+            "timestamp": "2024-03-15T06:44:17Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:2024-03-08 SXSW-2024 comedy-directors 1.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-08_SXSW-2024_comedy-directors_1.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-08_SXSW-2024_comedy-directors_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "7bc697bb44d6219630bc6c3dc6788c728b4a7c76",
+          "timestamp": "2026-12-31T07:45:20Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:45:22.424Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "823139b2-eefc-4d6d-bdfa-af4787eddb31"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/skarsgard.jpg",
+      "relative_path": "skarsgard.jpg",
+      "asset_id": "d21462cda8188f0d4b580b212a2110af",
+      "sha256": "7bf3164ac85cfaa6fbd7515ce9ac86defab6670c031c2251f307cf20db737512",
+      "file_size": 9515969,
+      "metadata": {
+        "people": [
+          "Alexander Skarsgård"
+        ],
+        "title": "Alexander Skarsgård at the New York Film Festival, 2025",
+        "caption": "Alexander Skarsgård at the New York Film Festival in 2025.",
+        "event": "New York Film Festival",
+        "keywords": [
+          "Alexander Skarsgård",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2025-10-04",
+        "event_date": "2025-10-04",
+        "date": "2025-10-04",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "1600",
+          "Focal length": "85 mm",
+          "Captured": "2025:10:04 20:42:01"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_7bf3164a.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_7bf3164a.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Alexander Skarsgård at the New York Film Festival in 2025.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Alexander Skarsgård at the New York Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-10-04\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_7bf3164a"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_7bf3164a.jpg",
+          "size": "portrait",
+          "caption": "Alexander Skarsgård at the New York Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_7bf3164a"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Alexander Skarsgård at the New York Film Festival in 2025.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_the_New_York_Film_Festival_in_2025.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Alexander_Skarsg%C3%A5rd_at_the_New_York_Film_Festival_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "3db7ec2efaee1f54abf142982979282b95ff50ca",
+            "timestamp": "2025-10-05T17:31:10Z",
+            "width": 2000,
+            "height": 3000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Alexander Skarsgård at the New York Film Festival in 2025.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Alexander_Skarsg%C3%A5rd_at_the_New_York_Film_Festival_in_2025.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Alexander_Skarsg%C3%A5rd_at_the_New_York_Film_Festival_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "f2744ff305580d48e20067b61ca281c5a84d2091",
+          "timestamp": "2026-12-31T07:45:30Z",
+          "width": 3062,
+          "height": 4593,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:45:32.435Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3062,
+        "height": 4593,
+        "long_edge": 4593,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "fe905af1-aa9e-4cc4-86d1-bdc26c39ee28"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/robinson.jpg",
+      "relative_path": "robinson.jpg",
+      "asset_id": "55ad2c0e42af6d721b557a86b775b25d",
+      "sha256": "138ce938116278db48645fee08bc1c9f791319821828ebf33c9ac476191306a6",
+      "file_size": 4478158,
+      "metadata": {
+        "people": [
+          "James A. Robinson"
+        ],
+        "title": "James A. Robinson at the Nobel Lectures, 2024",
+        "caption": "James A. Robinson at the Nobel Lectures in 2024.",
+        "event": "Nobel Lectures",
+        "keywords": [
+          "James A. Robinson",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-12-08",
+        "event_date": "2024-12-08",
+        "date": "2024-12-08",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "2000",
+          "Focal length": "180 mm",
+          "Captured": "2024:12:08 09:13:22"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_138ce938.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_138ce938.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "James A. Robinson at the 2024 Nobel Lectures 2.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=James A. Robinson at the Nobel Lectures in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_138ce938"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_138ce938.jpg",
+          "size": "portrait",
+          "caption": "James A. Robinson at the Nobel Lectures, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_138ce938"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:James A. Robinson at the 2024 Nobel Lectures 2.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:James_A._Robinson_at_the_2024_Nobel_Lectures_2.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/James_A._Robinson_at_the_2024_Nobel_Lectures_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "b407b4c495dc64c786b69056632643b31760bb55",
+            "timestamp": "2024-12-12T01:00:08Z",
+            "width": 2456,
+            "height": 3070,
+            "user": "Jaydixit"
+          },
+          "title": "File:James A. Robinson at the 2024 Nobel Lectures 2.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:James_A._Robinson_at_the_2024_Nobel_Lectures_2.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/James_A._Robinson_at_the_2024_Nobel_Lectures_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "0a7ada2212bd4ac8a35ade80bf9e6c41f5615953",
+          "timestamp": "2026-12-31T07:45:41Z",
+          "width": 2456,
+          "height": 3070,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:45:43.554Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 2456,
+        "height": 3070,
+        "long_edge": 3070,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "335e0f9d-3b72-4c81-a0bd-6d385ff39911"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/smigel.jpg",
+      "relative_path": "smigel.jpg",
+      "asset_id": "1529f87f21f087cdefb646e6e392d498",
+      "sha256": "c42af08b05a4dde6bc7c943d84d546480d6c9baaf2d00252dab1909c01dcffb5",
+      "file_size": 11470721,
+      "metadata": {
+        "people": [
+          "Robert Smigel"
+        ],
+        "title": "Robert Smigel at South by Southwest, 2024",
+        "caption": "Robert Smigel at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Robert Smigel",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-08",
+        "event_date": "2024-03-08",
+        "date": "2024-03-08",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "800",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:08 23:39:17"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_c42af08b.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_c42af08b.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "2024-03-09 SXSW Creating-Comedy-from-the-Director's-Chair 10.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Robert Smigel at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_c42af08b"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_c42af08b.jpg",
+          "size": "portrait",
+          "caption": "Robert Smigel at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_c42af08b"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:2024-03-09 SXSW Creating-Comedy-from-the-Director's-Chair 10.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Creating-Comedy-from-the-Director's-Chair_10.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2024-03-09_SXSW_Creating-Comedy-from-the-Director%27s-Chair_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "67926a82cc0170a9f15ae06d5158c63bfdfc0b82",
+            "timestamp": "2024-03-11T04:22:25Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:2024-03-09 SXSW Creating-Comedy-from-the-Director's-Chair 10.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Creating-Comedy-from-the-Director's-Chair_10.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2024-03-09_SXSW_Creating-Comedy-from-the-Director%27s-Chair_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "2cf24b580c450f39c866928cb6fd2f3cd904bed1",
+          "timestamp": "2026-12-31T07:45:54Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:45:57.162Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "9d6dc372-7550-4f9c-a0c8-2302420441d8"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/acemoglu.jpg",
+      "relative_path": "acemoglu.jpg",
+      "asset_id": "6b584581f5aab11a8c6298d3a6df64da",
+      "sha256": "8535e9fe19425008d3fcc1b57b4f47843da10965072a631ca05bb055f52bdc0a",
+      "file_size": 11938992,
+      "metadata": {
+        "people": [
+          "Daron Acemoglu"
+        ],
+        "title": "Daron Acemoglu at the Nobel Lectures, 2024",
+        "caption": "Daron Acemoglu at the Nobel Lectures in 2024.",
+        "event": "Nobel Lectures",
+        "keywords": [
+          "Daron Acemoglu",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-12-08",
+        "event_date": "2024-12-08",
+        "date": "2024-12-08",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "3200",
+          "Focal length": "180 mm",
+          "Captured": "2024:12:08 08:28:06"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_8535e9fe.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8535e9fe.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Daron Acemoglu at the 2024 Nobel Lectures.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Daron Acemoglu at the Nobel Lectures in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_8535e9fe"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_8535e9fe.jpg",
+          "size": "landscape",
+          "caption": "Daron Acemoglu at the Nobel Lectures, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_8535e9fe"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Daron Acemoglu at the 2024 Nobel Lectures.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Daron_Acemoglu_at_the_2024_Nobel_Lectures.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Daron_Acemoglu_at_the_2024_Nobel_Lectures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "fbde08fdcc2c73fa1c2d7698a7e9c6f846610144",
+            "timestamp": "2024-12-12T01:06:18Z",
+            "width": 4734,
+            "height": 3787,
+            "user": "Jaydixit"
+          },
+          "title": "File:Daron Acemoglu at the 2024 Nobel Lectures.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Daron_Acemoglu_at_the_2024_Nobel_Lectures.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Daron_Acemoglu_at_the_2024_Nobel_Lectures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "b8a4b201ee9fab5867f4c1fd4e603c7d0789939e",
+          "timestamp": "2026-12-31T07:46:03Z",
+          "width": 4734,
+          "height": 3787,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:46:04.454Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4734,
+        "height": 3787,
+        "long_edge": 4734,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "e92ac295-debd-4815-893d-2870050440ed"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/goldberg.jpg",
+      "relative_path": "goldberg.jpg",
+      "asset_id": "4776f95a966385360853ce8b38f9eada",
+      "sha256": "f5182a837fffb97d42aec7ff3c5f2321befe1021eac8e39ba9aa18cac0e9cb24",
+      "file_size": 7807101,
+      "metadata": {
+        "people": [
+          "Sarah Goldberg"
+        ],
+        "title": "Sarah Goldberg at the Sundance Film Festival, 2025",
+        "caption": "Sarah Goldberg at the Sundance Film Festival in 2025.",
+        "event": "Sundance Film Festival",
+        "keywords": [
+          "Sarah Goldberg",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2025-01-24",
+        "event_date": "2025-01-24",
+        "date": "2025-01-24",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "FE 85mm F1.8",
+          "Exposure": "1/250 s",
+          "Aperture": "f/1.8",
+          "ISO": "100",
+          "Focal length": "85 mm",
+          "Captured": "2025:01:24 19:47:29"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_f5182a83.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_f5182a83.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Sarah Goldberg at the 2025 Sundance Film Festival 01.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Sarah Goldberg at the Sundance Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_f5182a83"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_f5182a83.jpg",
+          "size": "portrait",
+          "caption": "Sarah Goldberg at the Sundance Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_f5182a83"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Sarah Goldberg at the 2025 Sundance Film Festival 01.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "cfa26904ff64b6b3ced6e6be0cd28dc69372bb38",
+            "timestamp": "2025-03-23T18:29:33Z",
+            "width": 3366,
+            "height": 5109,
+            "user": "Jaydixit"
+          },
+          "title": "File:Sarah Goldberg at the 2025 Sundance Film Festival 01.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sarah_Goldberg_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "b0ad309769ba394c89d189d1a53a2ea65b53b1e6",
+          "timestamp": "2026-12-31T07:46:09Z",
+          "width": 3366,
+          "height": 5109,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:46:11.740Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3366,
+        "height": 5109,
+        "long_edge": 5109,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "fa8debec-ff9c-4b4f-941e-b2a4a9a8507e"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/pace.jpg",
+      "relative_path": "pace.jpg",
+      "asset_id": "693b9a2d64cf9adc786ba964c2f4c1e8",
+      "sha256": "c66de1c6ec71ca10f130e35102cfb2a9d6d2aa7da3a9e98202dcbfc7d5052224",
+      "file_size": 17784210,
+      "metadata": {
+        "people": [
+          "Julie Pace"
+        ],
+        "title": "Julie Pace at the International Journalism Festival, 2024",
+        "caption": "Julie Pace at the International Journalism Festival in 2024.",
+        "event": "International Journalism Festival",
+        "keywords": [
+          "Julie Pace",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-04-19",
+        "event_date": "2024-04-19",
+        "date": "2024-04-19",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/2.8",
+          "ISO": "1250",
+          "Focal length": "149 mm",
+          "Captured": "2024:04:19 08:18:15"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_c66de1c6.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_c66de1c6.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Julie Pace at the International Journalism Festival 2024 in Perugia, Italy photo 2.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Julie Pace at the International Journalism Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-04-19\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_c66de1c6"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_c66de1c6.jpg",
+          "size": "landscape",
+          "caption": "Julie Pace at the International Journalism Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_c66de1c6"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Julie Pace at the International Journalism Festival 2024 in Perugia, Italy photo 2.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Julie_Pace_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_photo_2.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Julie_Pace_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_photo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "3a1fca10afe59221eb9e4f2a84a0d53fdeca85fd",
+            "timestamp": "2024-05-01T14:45:51Z",
+            "width": 6000,
+            "height": 4000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Julie Pace at the International Journalism Festival 2024 in Perugia, Italy photo 2.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Julie_Pace_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_photo_2.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Julie_Pace_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_photo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "b04b019f8992b0889f8544773ee3bd9232518e5c",
+          "timestamp": "2026-12-31T07:46:29Z",
+          "width": 6000,
+          "height": 4000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:46:30.586Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 6000,
+        "height": 4000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "959a18fa-9733-4570-80e5-92232f8a3c1d"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/gethard.jpg",
+      "relative_path": "gethard.jpg",
+      "asset_id": "ce31aa3c3df27685d83fe56c51b7f7fc",
+      "sha256": "343f99925f9b973556d7696678f042aeb913e2459ee719a7deace0df54c5411e",
+      "file_size": 17806217,
+      "metadata": {
+        "people": [
+          "Chris Gethard"
+        ],
+        "title": "Chris Gethard at South by Southwest, 2024",
+        "caption": "Chris Gethard at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Chris Gethard",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-10",
+        "event_date": "2024-03-10",
+        "date": "2024-03-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/5.6",
+          "ISO": "5000",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:10 18:36:50"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_343f9992.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_343f9992.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "2024-03-10 SXSW improv4humans 8.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Chris Gethard at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_343f9992"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_343f9992.jpg",
+          "size": "portrait",
+          "caption": "Chris Gethard at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_343f9992"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:2024-03-10 SXSW improv4humans 8.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-10_SXSW_improv4humans_8.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/2024-03-10_SXSW_improv4humans_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "de4d1cf1bf743c73a02fd08a8b5c134378f09713",
+            "timestamp": "2024-03-15T05:57:40Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:2024-03-10 SXSW improv4humans 8.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-10_SXSW_improv4humans_8.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/2024-03-10_SXSW_improv4humans_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "367200a3bb7da69b688e079dae4568cac92d3be7",
+          "timestamp": "2026-12-31T07:46:41Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:46:42.827Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "55a780bc-0721-4586-912c-7078a84ad6a5"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/kurzweil.jpg",
+      "relative_path": "kurzweil.jpg",
+      "asset_id": "9eb84d5e6dc955db8bbff56f2b197666",
+      "sha256": "82704e974ba80b4cadd58c0cdd9bdc047c3dbdf05ac3fb2d62dd664fdb9f9502",
+      "file_size": 17471981,
+      "metadata": {
+        "people": [
+          "Ray Kurzweil"
+        ],
+        "title": "Ray Kurzweil at South by Southwest, 2024",
+        "caption": "Ray Kurzweil at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Ray Kurzweil",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-10",
+        "event_date": "2024-03-10",
+        "date": "2024-03-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "800",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:10 14:46:31"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_82704e97.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_82704e97.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Ray-Kurzweil-at-SXSW 2024 7.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Ray Kurzweil at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_82704e97"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_82704e97.jpg",
+          "size": "landscape",
+          "caption": "Ray Kurzweil at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_82704e97"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Ray-Kurzweil-at-SXSW 2024 7.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Ray-Kurzweil-at-SXSW_2024_7.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ray-Kurzweil-at-SXSW_2024_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "019bcd948efeb1b519c6062e6e47a1fb24bb04d3",
+            "timestamp": "2024-03-15T05:17:40Z",
+            "width": 6000,
+            "height": 4000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Ray-Kurzweil-at-SXSW 2024 7.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ray-Kurzweil-at-SXSW_2024_7.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ray-Kurzweil-at-SXSW_2024_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "d781fb7dc06b8547b4372763781d3061f24c4a2a",
+          "timestamp": "2026-12-31T07:46:49Z",
+          "width": 6000,
+          "height": 4000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:46:51.202Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 6000,
+        "height": 4000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "35635026-2abd-4e1a-9a23-a8029b24e8f9"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/smorona.jpg",
+      "relative_path": "smorona.jpg",
+      "asset_id": "83fccccb31bc80a0ce62ffe006a0d9f4",
+      "sha256": "6e0feb1663aefeeef986812bb347c298b42f98197a8c1685f93c82a7139a6f72",
+      "file_size": 7050681,
+      "metadata": {
+        "people": [
+          "Anna Smoroňová"
+        ],
+        "title": "Anna Smoroňová at the Sundance Film Festival, 2025",
+        "caption": "Anna Smoroňová at the Sundance Film Festival in 2025.",
+        "event": "Sundance Film Festival",
+        "keywords": [
+          "Anna Smoroňová",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2025-01-24",
+        "event_date": "2025-01-24",
+        "date": "2025-01-24",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "FE 85mm F1.8",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "250",
+          "Focal length": "85 mm",
+          "Captured": "2025:01:24 19:22:33"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_6e0feb16.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_6e0feb16.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Anna Smoroňová at the 2025 Sundance Film Festival.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Anna Smoroňová at the Sundance Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_6e0feb16"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_6e0feb16.jpg",
+          "size": "portrait",
+          "caption": "Anna Smoroňová at the Sundance Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_6e0feb16"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Anna Smoroňová at the 2025 Sundance Film Festival.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Anna_Smoro%C5%88ov%C3%A1_at_the_2025_Sundance_Film_Festival.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Anna_Smoro%C5%88ov%C3%A1_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "f75cf0e12aef3d249b955a202fc5a87d2ea77ff6",
+            "timestamp": "2025-03-23T18:26:09Z",
+            "width": 3297,
+            "height": 3879,
+            "user": "Jaydixit"
+          },
+          "title": "File:Anna Smoroňová at the 2025 Sundance Film Festival.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Anna_Smoro%C5%88ov%C3%A1_at_the_2025_Sundance_Film_Festival.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Anna_Smoro%C5%88ov%C3%A1_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "62758308746990f50e2da0400b9319fc63cee5a1",
+          "timestamp": "2026-12-31T07:46:56Z",
+          "width": 3297,
+          "height": 3879,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:47:29.045Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3297,
+        "height": 3879,
+        "long_edge": 3879,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "508f738e-1f7e-4dbe-8887-ead9f39d4040"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/helmswiki.jpg",
+      "relative_path": "helmswiki.jpg",
+      "asset_id": "efad645520b3929bfb78024b70ecac1e",
+      "sha256": "4e321e3bcc47acfeb1fafa16433ef9d3411092148c6e46366d81965fe6325422",
+      "file_size": 7542471,
+      "metadata": {
+        "people": [
+          "Ed Helms"
+        ],
+        "title": "Ed Helms at the Toronto International Film Festival, 2026",
+        "caption": "Ed Helms at the Toronto International Film Festival in 2026.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Ed Helms",
+          "2026"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2026-09-12",
+        "event_date": "2026-09-12",
+        "date": "2026-09-12",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/500 s",
+          "Aperture": "f/4",
+          "ISO": "200",
+          "Focal length": "85 mm",
+          "Captured": "2026:09:12 17:01:03"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2026_4e321e3b.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_4e321e3b.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Ed Helms at Toronto International Film Festival 2026 - 9.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Ed Helms at the Toronto International Film Festival in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-09-12\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2026_4e321e3b"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2026_4e321e3b.jpg",
+          "size": "portrait",
+          "caption": "Ed Helms at the Toronto International Film Festival, 2026",
+          "public_id": "highlights/unidentified-person_event_2026_4e321e3b"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Ed Helms at Toronto International Film Festival 2026 - 9.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Ed_Helms_at_Toronto_International_Film_Festival_2026_-_9.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ed_Helms_at_Toronto_International_Film_Festival_2026_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "a6e5482de063fa11d6c713e02107b4f92412af3d",
+            "timestamp": "2026-09-16T05:59:33Z",
+            "width": 2400,
+            "height": 3000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Ed Helms at Toronto International Film Festival 2026 - 9.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ed_Helms_at_Toronto_International_Film_Festival_2026_-_9.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ed_Helms_at_Toronto_International_Film_Festival_2026_-_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "eb88949b63871d984f8f528460f0f7b2a490f3a5",
+          "timestamp": "2026-12-31T07:47:34Z",
+          "width": 3322,
+          "height": 4152,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:47:35.866Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3322,
+        "height": 4152,
+        "long_edge": 4152,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "384a5563-02cb-49d3-a4c9-22842bf76e41"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/howard.jpg",
+      "relative_path": "howard.jpg",
+      "asset_id": "c469d85113eb2751202a6ba8ef668250",
+      "sha256": "8046ac135b22e5316189c9425a7e07cd52f6e7483ef0d6a2694d4f4f55ebebd0",
+      "file_size": 9637374,
+      "metadata": {
+        "people": [
+          "Ron Howard"
+        ],
+        "title": "Ron Howard at the Toronto International Film Festival, 2024",
+        "caption": "Ron Howard at the Toronto International Film Festival in 2024.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Ron Howard",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-07",
+        "event_date": "2024-09-07",
+        "date": "2024-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "320",
+          "Focal length": "81 mm",
+          "Captured": "2024:09:07 16:05:36"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_8046ac13.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8046ac13.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Ron Howard at the 2024 Toronto International Film Festival 05.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Ron Howard at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_8046ac13"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_8046ac13.jpg",
+          "size": "portrait",
+          "caption": "Ron Howard at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_8046ac13"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Ron Howard at the 2024 Toronto International Film Festival 05.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "9f7bdc7b6262d69ee2328cb0458fec150a63f36f",
+            "timestamp": "2024-10-07T16:23:14Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Ron Howard at the 2024 Toronto International Film Festival 05.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "ab951f63fc9765dbcbac02ca0af79b85dd01d743",
+          "timestamp": "2026-12-31T07:47:43Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:47:45.078Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "98173067-d779-4094-9545-130f240fbf2b"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/schrader.jpg",
+      "relative_path": "schrader.jpg",
+      "asset_id": "292ffeebf462b35444f1b0389ca314f7",
+      "sha256": "201c7d8d851b96e6b7d224907998fc8c28958425265887b91c2a920d9a7a236f",
+      "file_size": 12928283,
+      "metadata": {
+        "people": [
+          "Paul Schrader"
+        ],
+        "title": "Paul Schrader at the Toronto International Film Festival, 2024",
+        "caption": "Paul Schrader at the Toronto International Film Festival in 2024.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Paul Schrader",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-13",
+        "event_date": "2024-09-13",
+        "date": "2024-09-13",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/4",
+          "ISO": "400",
+          "Focal length": "70 mm",
+          "Captured": "2024:09:13 15:56:08"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_201c7d8d.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_201c7d8d.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Paul Schrader at the 2024 Toronto International Film Festival.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Paul Schrader at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_201c7d8d"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_201c7d8d.jpg",
+          "size": "portrait",
+          "caption": "Paul Schrader at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_201c7d8d"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Paul Schrader at the 2024 Toronto International Film Festival.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Paul_Schrader_at_the_2024_Toronto_International_Film_Festival.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paul_Schrader_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "de0cdd7d7f12479e963fa07eb7db7574f07ff54e",
+            "timestamp": "2025-01-21T18:40:40Z",
+            "width": 2795,
+            "height": 4192,
+            "user": "Jaydixit"
+          },
+          "title": "File:Paul Schrader at the 2024 Toronto International Film Festival.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Paul_Schrader_at_the_2024_Toronto_International_Film_Festival.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Paul_Schrader_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "8d871ade82ca843f4bccdda2227d247e1d8e9720",
+          "timestamp": "2026-12-31T07:47:53Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:47:55.571Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "d958a318-b66d-4c4c-ab76-d3e3351d36da"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/gerberwikiD.jpg",
+      "relative_path": "gerberwikiD.jpg",
+      "asset_id": "78a81f86a5fce7913f45d7f5503741bd",
+      "sha256": "57a1ef01bdd8ff886c0e2db273638c5fc40f258f6cdb8ac117ada12cbce881b4",
+      "file_size": 16379638,
+      "metadata": {
+        "people": [
+          "Kaia Gerber"
+        ],
+        "title": "Kaia Gerber at the Toronto International Film Festival, 2024",
+        "caption": "Kaia Gerber at the Toronto International Film Festival in 2024.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Kaia Gerber",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-10",
+        "event_date": "2024-09-10",
+        "date": "2024-09-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/1000 s",
+          "Aperture": "f/4",
+          "ISO": "500",
+          "Focal length": "70 mm",
+          "Captured": "2024:09:10 15:11:35"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_57a1ef01.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_57a1ef01.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Kaia Gerber at the 2024 Toronto International Film Festival 01.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kaia Gerber at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_57a1ef01"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_57a1ef01.jpg",
+          "size": "portrait",
+          "caption": "Kaia Gerber at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_57a1ef01"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Kaia Gerber at the 2024 Toronto International Film Festival 01.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "88c9751cc08b0840c13e6a5a81ae8183595ef734",
+            "timestamp": "2024-10-01T17:29:33Z",
+            "width": 3773,
+            "height": 5660,
+            "user": "Jaydixit"
+          },
+          "title": "File:Kaia Gerber at the 2024 Toronto International Film Festival 01.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "2a521e6b0fa1e47971e9b501075665e40812d45d",
+          "timestamp": "2026-12-31T07:48:02Z",
+          "width": 3773,
+          "height": 5660,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:48:04.176Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3773,
+        "height": 5660,
+        "long_edge": 5660,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "4c02a932-78bc-45f5-aaab-cc156fed5374"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/krollD.jpg",
+      "relative_path": "krollD.jpg",
+      "asset_id": "9883acf951a182ee2895644183b71e2e",
+      "sha256": "8184ee06e153a263ae1f24d78ab82369c62c2347ad2da78ed753a16e68cecb7f",
+      "file_size": 15046881,
+      "metadata": {
+        "people": [
+          "Nick Kroll"
+        ],
+        "title": "Nick Kroll at South by Southwest, 2024",
+        "caption": "Nick Kroll at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Nick Kroll",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-09",
+        "event_date": "2024-03-09",
+        "date": "2024-03-09",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/3.5",
+          "ISO": "250",
+          "Focal length": "137 mm",
+          "Captured": "2024:03:09 15:34:24"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_8184ee06.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8184ee06.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06581.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Nick Kroll at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_8184ee06"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_8184ee06.jpg",
+          "size": "landscape",
+          "caption": "Nick Kroll at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_8184ee06"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06581.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06581.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "3d8aefed597fc0d2a287a1447175d3d42856b60e",
+            "timestamp": "2024-03-11T03:02:08Z",
+            "width": 6000,
+            "height": 4000,
+            "user": "Jaydixit"
+          },
+          "title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06581.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06581.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "47e0f03f79c4555b068df7b1405fde7d6f9ac570",
+          "timestamp": "2026-12-31T07:48:11Z",
+          "width": 6000,
+          "height": 4000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:48:13.501Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 6000,
+        "height": 4000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "e15a3cea-d848-49fd-83d1-bfe403f359a4"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/qualleyD.jpg",
+      "relative_path": "qualleyD.jpg",
+      "asset_id": "9e042417b5d20cacdf4fb6dacd83e33b",
+      "sha256": "9920da489e267fc75ae8b3bcaf7dd74201c3158d1f47e67c1a57f5ecc4a2aa93",
+      "file_size": 5800025,
+      "metadata": {
+        "people": [
+          "Margaret Qualley"
+        ],
+        "title": "Margaret Qualley at the Toronto International Film Festival, 2024",
+        "caption": "Margaret Qualley at the Toronto International Film Festival in 2024.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Margaret Qualley",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-05",
+        "event_date": "2024-09-05",
+        "date": "2024-09-05",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/4",
+          "ISO": "250",
+          "Focal length": "70 mm",
+          "Captured": "2024:09:05 23:04:18"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_9920da48.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_9920da48.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Margaret Qualley at the 2024 Toronto International Film Festival 2.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Margaret Qualley at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-05\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_9920da48"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_9920da48.jpg",
+          "size": "portrait",
+          "caption": "Margaret Qualley at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_9920da48"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Margaret Qualley at the 2024 Toronto International Film Festival 2.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2024_Toronto_International_Film_Festival_2.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Margaret_Qualley_at_the_2024_Toronto_International_Film_Festival_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "1b753306e4bfe6a1afc45caffaa0660563a46b34",
+            "timestamp": "2024-09-28T17:05:36Z",
+            "width": 3200,
+            "height": 4000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Margaret Qualley at the 2024 Toronto International Film Festival 2.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2024_Toronto_International_Film_Festival_2.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Margaret_Qualley_at_the_2024_Toronto_International_Film_Festival_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "ada946eba2bdf3453100987a8087d6cdce81403d",
+          "timestamp": "2026-12-31T07:48:24Z",
+          "width": 3200,
+          "height": 4000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:48:27.076Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3200,
+        "height": 4000,
+        "long_edge": 4000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "c87fe9f5-b55e-4978-9b47-abbc6bdbd748"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/francoD.jpg",
+      "relative_path": "francoD.jpg",
+      "asset_id": "ff99fbe69b69a37c0e0f2f938792c5c6",
+      "sha256": "18f0bc96b492195a7e45345e83b72578d1f3c91784fce21403a6d28db09565bc",
+      "file_size": 7510496,
+      "metadata": {
+        "people": [
+          "Dave Franco"
+        ],
+        "title": "Dave Franco at the Sundance Film Festival, 2025",
+        "caption": "Dave Franco at the Sundance Film Festival in 2025.",
+        "event": "Sundance Film Festival",
+        "keywords": [
+          "Dave Franco",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2025-01-24",
+        "event_date": "2025-01-24",
+        "date": "2025-01-24",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "FE 85mm F1.8",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "200",
+          "Focal length": "85 mm",
+          "Captured": "2025:01:24 19:36:09"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_18f0bc96.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_18f0bc96.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 01.jpg",
+          "replacement_comment": "Color correction: more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Dave Franco at the Sundance Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_18f0bc96"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_18f0bc96.jpg",
+          "size": "portrait",
+          "caption": "Dave Franco at the Sundance Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_18f0bc96"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 01.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_01.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "973b2d794b23bf8bc645a4b8a31b2549f3766953",
+            "timestamp": "2025-03-23T18:28:48Z",
+            "width": 3102,
+            "height": 3878,
+            "user": "Jaydixit"
+          },
+          "title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 01.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_01.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "3f7d17bca9135f0604a8fe76c246f9eca2e592cf",
+          "timestamp": "2026-12-31T07:48:49Z",
+          "width": 3102,
+          "height": 3878,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:48:51.760Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3102,
+        "height": 3878,
+        "long_edge": 3878,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "5ffb5e6d-28d9-4e34-bbfc-0131883c6b5d"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/cannavaleD.jpg",
+      "relative_path": "cannavaleD.jpg",
+      "asset_id": "e028b030341afe1a1227b4d31b56e5a3",
+      "sha256": "ff59ee374376b7e64e807e9813303c361e52868f265c4224d7f68dadb7013716",
+      "file_size": 13920960,
+      "metadata": {
+        "people": [
+          "Bobby Cannavale"
+        ],
+        "title": "Bobby Cannavale at the Toronto International Film Festival, 2024",
+        "caption": "Bobby Cannavale at the Toronto International Film Festival in 2024.",
+        "event": "Toronto International Film Festival",
+        "keywords": [
+          "Bobby Cannavale",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-06",
+        "event_date": "2024-09-06",
+        "date": "2024-09-06",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/2.8",
+          "ISO": "500",
+          "Focal length": "114 mm",
+          "Captured": "2024:09:06 16:04:01"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Color correction approved by Jay on December 31, 2026."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_ff59ee37.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_ff59ee37.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new-version",
+          "filename": "Bobby Cannavale at the 2024 Toronto International Film Festival.jpg",
+          "replacement_comment": "Color correction: more contrast and more natural skin tones",
+          "categories": [
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Bobby Cannavale at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-06\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_ff59ee37"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_ff59ee37.jpg",
+          "size": "portrait",
+          "caption": "Bobby Cannavale at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_ff59ee37"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "replaced-with-new-version",
+          "previous": {
+            "title": "File:Bobby Cannavale at the 2024 Toronto International Film Festival.jpg",
+            "page_url": "https://commons.wikimedia.org/wiki/File:Bobby_Cannavale_at_the_2024_Toronto_International_Film_Festival.jpg",
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bobby_Cannavale_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sha1": "810edfe65c7f659545266222985462be7a79dda5",
+            "timestamp": "2024-09-28T17:05:32Z",
+            "width": 4000,
+            "height": 6000,
+            "user": "Jaydixit"
+          },
+          "title": "File:Bobby Cannavale at the 2024 Toronto International Film Festival.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Bobby_Cannavale_at_the_2024_Toronto_International_Film_Festival.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bobby_Cannavale_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "01e4191aeb1740f19c766dffff2d0adf428c461c",
+          "timestamp": "2026-12-31T07:48:58Z",
+          "width": 4000,
+          "height": 6000,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:49:00.637Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 4000,
+        "height": 6000,
+        "long_edge": 6000,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "316a8340-cf31-4af9-a5ff-52da1fa86bbd"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/chris-gethard_crop_08445.jpg",
+      "relative_path": "crops/chris-gethard_crop_08445.jpg",
+      "asset_id": "3cfeeb35322148723b0bc3281a3e5e05",
+      "sha256": "7fc0d4a086c4ca388e4cce973716e82b4fafd744b28d78696cf16e72f4404e00",
+      "file_size": 1311234,
+      "metadata": {
+        "people": [
+          "Chris Gethard"
+        ],
+        "title": "Chris Gethard at South by Southwest, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Chris_Gethard Chris Gethard] performing at improv4humans at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Chris Gethard",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-10",
+        "event_date": "2024-03-10",
+        "date": "2024-03-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/5.6",
+          "ISO": "5000",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:10 18:36:50"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 08445. Crop of 2024-03-10 SXSW improv4humans 8.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_7fc0d4a0.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_7fc0d4a0.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Chris Gethard at South by Southwest, 2024 - photographed by Jay Dixit - 08445.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Improv4humans podcast at South by Southwest 2024",
+            "Chris Gethard",
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{Cc-by-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Chris_Gethard Chris Gethard] performing at improv4humans at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Improv4humans podcast at South by Southwest 2024]]\n[[Category:Chris Gethard]]\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_7fc0d4a0"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_7fc0d4a0.jpg",
+          "size": "portrait",
+          "caption": "Chris Gethard at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_7fc0d4a0"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Chris Gethard at South by Southwest, 2024 - photographed by Jay Dixit - 08445.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Chris_Gethard_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_08445.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Chris_Gethard_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_08445.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "f1b0ed7bf6750fed3f6db715dc554d6d7395bd42",
+          "timestamp": "2026-12-31T07:49:10Z",
+          "width": 1523,
+          "height": 1993,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:49:11.338Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 1523,
+        "height": 1993,
+        "long_edge": 1993,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "b9de8f32-f114-4cad-9ffb-65c0843fc622"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/ray-kurzweil_crop_08096.jpg",
+      "relative_path": "crops/ray-kurzweil_crop_08096.jpg",
+      "asset_id": "cd06dcefe95c45a01e6b581a5212c1a2",
+      "sha256": "92bb05e1e927e1e9deae879f7435e1860879aed28c0503d03716bc1e8a97aee0",
+      "file_size": 4776727,
+      "metadata": {
+        "people": [
+          "Ray Kurzweil"
+        ],
+        "title": "Ray Kurzweil at South by Southwest, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Ray_Kurzweil Ray Kurzweil] at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Ray Kurzweil",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-10",
+        "event_date": "2024-03-10",
+        "date": "2024-03-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "800",
+          "Focal length": "180 mm",
+          "Captured": "2024:03:10 14:46:31"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 08096. Crop of Ray-Kurzweil-at-SXSW 2024 7.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_92bb05e1.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_92bb05e1.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Ray Kurzweil at South by Southwest, 2024 - photographed by Jay Dixit - 08096.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Speakers at SXSW 2024",
+            "Ray Kurzweil",
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{Cc-by-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Ray_Kurzweil Ray Kurzweil] at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Speakers at SXSW 2024]]\n[[Category:Ray Kurzweil]]\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_92bb05e1"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_92bb05e1.jpg",
+          "size": "portrait",
+          "caption": "Ray Kurzweil at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_92bb05e1"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Ray Kurzweil at South by Southwest, 2024 - photographed by Jay Dixit - 08096.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ray_Kurzweil_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_08096.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ray_Kurzweil_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_08096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "f60c6eb8dcc0cb8dcfca1e982425e7356bfce379",
+          "timestamp": "2026-12-31T07:49:29Z",
+          "width": 3086,
+          "height": 3380,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:49:30.148Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 3086,
+        "height": 3380,
+        "long_edge": 3380,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "7cfcad03-54c8-477f-a466-1005854236a0"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/anna-smoronova_crop_05494.jpg",
+      "relative_path": "crops/anna-smoronova_crop_05494.jpg",
+      "asset_id": "7358423d53bb8c27eac83ea0bd07c756",
+      "sha256": "69ac41bde757eee4097824113a496c89819e30236b810d9dfcbad10228f7c134",
+      "file_size": 1486240,
+      "metadata": {
+        "people": [
+          "Anna Smoroňová"
+        ],
+        "title": "Anna Smoroňová at the Sundance Film Festival, 2025",
+        "caption": "Anna Smoroňová, cinematographer, at the Sundance Film Festival premiere of ''Bubble & Squeak'' in 2025.",
+        "event": "the Sundance Film Festival",
+        "keywords": [
+          "Anna Smoroňová",
+          "2025"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2025-01-24",
+        "event_date": "2025-01-24",
+        "date": "2025-01-24",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "FE 85mm F1.8",
+          "Exposure": "1/250 s",
+          "Aperture": "f/2.8",
+          "ISO": "250",
+          "Focal length": "85 mm",
+          "Captured": "2025:01:24 19:22:33"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 05494. Crop of Anna Smoroňová at the 2025 Sundance Film Festival.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2025_69ac41bd.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_69ac41bd.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Anna Smoroňová at the Sundance Film Festival, 2025 - photographed by Jay Dixit - 05494.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "2025 Sundance Film Festival premiere of Bubble & Squeak",
+            "Anna Smoroñová",
+            "Women in 2025",
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits Sundance 2025}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Anna Smoroňová, cinematographer, at the Sundance Film Festival premiere of ''Bubble & Squeak'' in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Sundance 2025}}\n\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Anna Smoroñová]]\n[[Category:Women in 2025]]\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2025_69ac41bd"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2025_69ac41bd.jpg",
+          "size": "portrait",
+          "caption": "Anna Smoroňová at the Sundance Film Festival, 2025",
+          "public_id": "highlights/unidentified-person_event_2025_69ac41bd"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Anna Smoroňová at the Sundance Film Festival, 2025 - photographed by Jay Dixit - 05494.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Anna_Smoro%C5%88ov%C3%A1_at_the_Sundance_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_05494.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Anna_Smoro%C5%88ov%C3%A1_at_the_Sundance_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_05494.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "f2916701562b1c34c8c21786a6c9ff59e0ef5405",
+          "timestamp": "2026-12-31T07:49:52Z",
+          "width": 1986,
+          "height": 2332,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:49:53.445Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 1986,
+        "height": 2332,
+        "long_edge": 2332,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "38b330fb-cf0f-439b-a5e8-b8faeeabad4a"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/ed-helms_crop_04557.jpg",
+      "relative_path": "crops/ed-helms_crop_04557.jpg",
+      "asset_id": "3d7aab4877edc7dfe1543643424a3241",
+      "sha256": "22fd21bf213d930110eb99a82d0c97ce36a0dc34f06ed60e3161fe3698531930",
+      "file_size": 2724663,
+      "metadata": {
+        "people": [
+          "Ed Helms"
+        ],
+        "title": "Ed Helms at the Toronto International Film Festival, 2026",
+        "caption": "[https://en.wikipedia.org/wiki/Ed_Helms Ed Helms] at the Toronto International Film Festival world premiere of ''Babies'' in 2026.",
+        "event": "the Toronto International Film Festival",
+        "keywords": [
+          "Ed Helms",
+          "2026"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "",
+        "capture_date": "2026-09-12",
+        "event_date": "2026-09-12",
+        "date": "2026-09-12",
+        "camera": {
+          "Camera": "SONY ILCE-7M4",
+          "Lens": "85mm F1.4 DG DN | Art 020",
+          "Exposure": "1/500 s",
+          "Aperture": "f/4",
+          "ISO": "200",
+          "Focal length": "85 mm",
+          "Captured": "2026:09:12 17:01:03"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 04557. Crop of Ed Helms at Toronto International Film Festival 2026 - 9.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2026_22fd21bf.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_22fd21bf.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Ed Helms at the Toronto International Film Festival, 2026 - photographed by Jay Dixit - 04557.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Ed Helms",
+            "2026 Toronto International Film Festival",
+            "Photographs by Jay Dixit",
+            "Babies (2026 film)"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2026}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Ed_Helms Ed Helms] at the Toronto International Film Festival world premiere of ''Babies'' in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-09-12\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2026}}\n\n[[Category:Ed Helms]]\n[[Category:2026 Toronto International Film Festival]]\n[[Category:Photographs by Jay Dixit]]\n[[Category:Babies (2026 film)]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2026_22fd21bf"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2026_22fd21bf.jpg",
+          "size": "portrait",
+          "caption": "Ed Helms at the Toronto International Film Festival, 2026",
+          "public_id": "highlights/unidentified-person_event_2026_22fd21bf"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Ed Helms at the Toronto International Film Festival, 2026 - photographed by Jay Dixit - 04557.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ed_Helms_at_the_Toronto_International_Film_Festival%2C_2026_-_photographed_by_Jay_Dixit_-_04557.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ed_Helms_at_the_Toronto_International_Film_Festival%2C_2026_-_photographed_by_Jay_Dixit_-_04557.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "00c03de2c138e5d2ab8098ecba515311982e103c",
+          "timestamp": "2026-12-31T07:49:59Z",
+          "width": 2657,
+          "height": 3322,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:50:00.402Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 2657,
+        "height": 3322,
+        "long_edge": 3322,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "1226cd9d-4ec4-4a60-b3c7-41c0da4486ad"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/ron-howard_crop_00036.jpg",
+      "relative_path": "crops/ron-howard_crop_00036.jpg",
+      "asset_id": "ad20d4f697c0171e7e57c10e427d6494",
+      "sha256": "76fe9082ac5a34317599691737187ed3ddcb5a9d6d5a88946b887e3d20e08110",
+      "file_size": 1208065,
+      "metadata": {
+        "people": [
+          "Ron Howard"
+        ],
+        "title": "Ron Howard at the Toronto International Film Festival, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Ron_Howard Ron Howard], director, at the Toronto International Film Festival premiere of ''Eden'' in 2024.",
+        "event": "the Toronto International Film Festival",
+        "keywords": [
+          "Ron Howard",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-07",
+        "event_date": "2024-09-07",
+        "date": "2024-09-07",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/250 s",
+          "Aperture": "f/4",
+          "ISO": "320",
+          "Focal length": "81 mm",
+          "Captured": "2024:09:07 16:05:36"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 00036. Crop of Ron Howard at the 2024 Toronto International Film Festival 05.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_76fe9082.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_76fe9082.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Ron Howard at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 00036.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "WikiPortraits at 2024 Toronto International Film Festival",
+            "2024 TIFF Premiere of Eden (2024 film)",
+            "Photographs by Jay Dixit",
+            "Ron Howard"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Ron_Howard Ron Howard], director, at the Toronto International Film Festival premiere of ''Eden'' in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2024}}\n\n[[Category:WikiPortraits at 2024 Toronto International Film Festival]]\n[[Category:2024 TIFF Premiere of Eden (2024 film)]]\n[[Category:Photographs by Jay Dixit]]\n[[Category:Ron Howard]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_76fe9082"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_76fe9082.jpg",
+          "size": "portrait",
+          "caption": "Ron Howard at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_76fe9082"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Ron Howard at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 00036.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Ron_Howard_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_00036.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ron_Howard_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_00036.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "0f7d1696e93271a00807b93376e2ac84858251a7",
+          "timestamp": "2026-12-31T07:50:05Z",
+          "width": 1816,
+          "height": 2420,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:50:06.691Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 1816,
+        "height": 2420,
+        "long_edge": 2420,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "2575518f-84d4-42f6-b534-2a0468e7f082"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/paul-schrader_crop_03406.jpg",
+      "relative_path": "crops/paul-schrader_crop_03406.jpg",
+      "asset_id": "ae893c7944eb8c55c3c2f1f58b316b07",
+      "sha256": "a1e3b291f3633a0eec92398dffad3d2b65caf2d761fbf1d4be478c83a861e3a7",
+      "file_size": 2453571,
+      "metadata": {
+        "people": [
+          "Paul Schrader"
+        ],
+        "title": "Paul Schrader at the Toronto International Film Festival, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Paul_Schrader Paul Schrader] at the Toronto International Film Festival in 2024.",
+        "event": "the Toronto International Film Festival",
+        "keywords": [
+          "Paul Schrader",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-13",
+        "event_date": "2024-09-13",
+        "date": "2024-09-13",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/4",
+          "ISO": "400",
+          "Focal length": "70 mm",
+          "Captured": "2024:09:13 15:56:08"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": false,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 03406. Crop of Paul Schrader at the 2024 Toronto International Film Festival.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_a1e3b291.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_a1e3b291.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Paul Schrader at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 03406.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "WikiPortraits at 2024 Toronto International Film Festival",
+            "2024 TIFF Premiere of Oh, Canada",
+            "Paul Schrader",
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Paul_Schrader Paul Schrader] at the Toronto International Film Festival in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-13\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2024}}\n\n[[Category:WikiPortraits at 2024 Toronto International Film Festival]]\n[[Category:2024 TIFF Premiere of Oh, Canada]]\n[[Category:Paul Schrader]]\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_a1e3b291"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_a1e3b291.jpg",
+          "size": "landscape",
+          "caption": "Paul Schrader at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_a1e3b291"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Paul Schrader at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 03406.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Paul_Schrader_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_03406.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Paul_Schrader_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_03406.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "1445073cf99f9e9f07b7b0d3d596a7c97c480d92",
+          "timestamp": "2026-12-31T07:50:13Z",
+          "width": 2727,
+          "height": 2724,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:50:13.976Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 2727,
+        "height": 2724,
+        "long_edge": 2727,
+        "acknowledgment_required": true,
+        "acknowledged": false,
+        "warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+      },
+      "inventory_id": "49fe3287-a0f7-4442-afd3-e3ef9f434176"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/kaia-gerber_crop_02455.jpg",
+      "relative_path": "crops/kaia-gerber_crop_02455.jpg",
+      "asset_id": "ee9c63384ad14f571e095fd07c05442b",
+      "sha256": "1543d7fd3fc75bdcf758fb3dc3c198869830f95d0570e5516449fe267405d01c",
+      "file_size": 3375663,
+      "metadata": {
+        "people": [
+          "Kaia Gerber"
+        ],
+        "title": "Kaia Gerber at the Toronto International Film Festival, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Kaia_Gerber Kaia Gerber] at the Toronto International Film Festival premiere of ''Saturday Night'' in 2024.",
+        "event": "the Toronto International Film Festival",
+        "keywords": [
+          "Kaia Gerber",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-09-10",
+        "event_date": "2024-09-10",
+        "date": "2024-09-10",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/1000 s",
+          "Aperture": "f/4",
+          "ISO": "500",
+          "Focal length": "70 mm",
+          "Captured": "2024:09:10 15:11:35"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 02455. Crop of Kaia Gerber at the 2024 Toronto International Film Festival 01.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_1543d7fd.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_1543d7fd.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Kaia Gerber at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 02455.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "2024 TIFF Premiere of Saturday Night (2024 film)",
+            "Kaia Gerber",
+            "Photographs by Jay Dixit",
+            "WikiPortraits photos of females"
+          ],
+          "license": "{{self|cc-by-sa-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits TIFF 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Kaia_Gerber Kaia Gerber] at the Toronto International Film Festival premiere of ''Saturday Night'' in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2024}}\n\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Kaia Gerber]]\n[[Category:Photographs by Jay Dixit]]\n[[Category:WikiPortraits photos of females]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_1543d7fd"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_1543d7fd.jpg",
+          "size": "portrait",
+          "caption": "Kaia Gerber at the Toronto International Film Festival, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_1543d7fd"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Kaia Gerber at the Toronto International Film Festival, 2024 - photographed by Jay Dixit - 02455.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_02455.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Kaia_Gerber_at_the_Toronto_International_Film_Festival%2C_2024_-_photographed_by_Jay_Dixit_-_02455.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "0a56ba6f94833da66ad1349342329a10b1180285",
+          "timestamp": "2026-12-31T07:50:21Z",
+          "width": 2393,
+          "height": 3591,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:50:21.718Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 2393,
+        "height": 3591,
+        "long_edge": 3591,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "602a5011-6925-4752-a201-c81eb12c5a16"
+    },
+    {
+      "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/crops/nick-kroll_crop_06581.jpg",
+      "relative_path": "crops/nick-kroll_crop_06581.jpg",
+      "asset_id": "700b3cf4981117f0f2a0633de60e46b1",
+      "sha256": "b0eaf2ad31c84ad8a16b2708504075cbde6aa515c1e6647f78edd21a3e847349",
+      "file_size": 2607824,
+      "metadata": {
+        "people": [
+          "Nick Kroll"
+        ],
+        "title": "Nick Kroll at South by Southwest, 2024",
+        "caption": "[https://en.wikipedia.org/wiki/Nick_Kroll Nick Kroll] at South by Southwest in 2024.",
+        "event": "South by Southwest",
+        "keywords": [
+          "Nick Kroll",
+          "2024"
+        ],
+        "city": "",
+        "state": "",
+        "country": "",
+        "creator": [
+          "Jay Dixit"
+        ],
+        "credit": "",
+        "rights": "Jay Dixit 2021. All rights reserved.",
+        "capture_date": "2024-03-09",
+        "event_date": "2024-03-09",
+        "date": "2024-03-09",
+        "camera": {
+          "Camera": "SONY ILCE-7M3",
+          "Lens": "E 70-180mm F2.8 A056",
+          "Exposure": "1/200 s",
+          "Aperture": "f/3.5",
+          "ISO": "250",
+          "Focal length": "137 mm",
+          "Captured": "2024:03:09 15:34:24"
+        }
+      },
+      "review": {
+        "approved": true,
+        "commons_small_image_acknowledged": true,
+        "quality": "unreviewed",
+        "favorite": false,
+        "event_date_approved": true,
+        "identity_notes": [],
+        "unidentified_people": [],
+        "publication_notes": "Original frame 06581. Crop of 2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06581.jpg."
+      },
+      "issues": [],
+      "destinations": {
+        "portfolio": {
+          "enabled": false,
+          "delivery": "cloudinary",
+          "gallery": "unused",
+          "filename": "unidentified-person_event_2024_b0eaf2ad.jpg",
+          "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_b0eaf2ad.jpg"
+        },
+        "commons": {
+          "enabled": true,
+          "mode": "new",
+          "filename": "Nick Kroll at South by Southwest, 2024 - photographed by Jay Dixit - 06581.jpg",
+          "replacement_comment": "",
+          "categories": [
+            "Nick Kroll",
+            "I Don't Understand You",
+            "Speakers at SXSW 2024",
+            "Photographs by Jay Dixit"
+          ],
+          "license": "{{Cc-by-4.0}}",
+          "campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+          "gallery_urls": [],
+          "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Nick_Kroll Nick Kroll] at South by Southwest in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Nick Kroll]]\n[[Category:I Don't Understand You]]\n[[Category:Speakers at SXSW 2024]]\n[[Category:Photographs by Jay Dixit]]\n"
+        },
+        "cloudinary": {
+          "enabled": false,
+          "derive_public_id_from_portfolio": true,
+          "public_id": "photos/unused/unidentified-person_event_2024_b0eaf2ad"
+        },
+        "homepage": {
+          "enabled": false,
+          "derive_filename_from_portfolio": true,
+          "filename": "unidentified-person_event_2024_b0eaf2ad.jpg",
+          "size": "portrait",
+          "caption": "Nick Kroll at South by Southwest, 2024",
+          "public_id": "highlights/unidentified-person_event_2024_b0eaf2ad"
+        }
+      },
+      "receipts": {
+        "commons": {
+          "status": "uploaded",
+          "title": "File:Nick Kroll at South by Southwest, 2024 - photographed by Jay Dixit - 06581.jpg",
+          "page_url": "https://commons.wikimedia.org/wiki/File:Nick_Kroll_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_06581.jpg",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Nick_Kroll_at_South_by_Southwest%2C_2024_-_photographed_by_Jay_Dixit_-_06581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sha1": "a2ce112d1b045dbc78014302c442eda06fa62861",
+          "timestamp": "2026-12-31T07:50:27Z",
+          "width": 2615,
+          "height": 3504,
+          "user": "Jaydixit",
+          "verified_at": "2026-12-31T07:50:28.580Z"
+        }
+      },
+      "commons_size_review": {
+        "width": 2615,
+        "height": 3504,
+        "long_edge": 3504,
+        "acknowledgment_required": false,
+        "acknowledged": true,
+        "warning": null
+      },
+      "inventory_id": "6b36cc40-d570-4cc2-b1b2-ee7b3a666d92"
+    }
+  ],
+  "execution": {
+    "phases": {
+      "preflight": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:44:16.960Z",
+        "completed_at": "2026-12-31T07:44:20.127Z"
+      },
+      "portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:44:20.128Z"
+      },
+      "commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:44:20.129Z",
+        "completed_at": "2026-12-31T07:50:28.590Z"
+      },
+      "cloudinary": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:50:28.592Z"
+      },
+      "remote-portfolio": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:50:28.593Z"
+      },
+      "homepage": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:50:28.593Z"
+      },
+      "commons-gallery": {
+        "status": "skipped",
+        "completed_at": "2026-12-31T07:50:28.594Z"
+      },
+      "inventory-commons": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:50:28.595Z",
+        "completed_at": "2026-12-31T07:54:00.774Z"
+      },
+      "inventory-site": {
+        "status": "complete",
+        "started_at": "2026-12-31T07:54:00.775Z",
+        "completed_at": "2026-12-31T07:54:01.456Z"
+      }
+    },
+    "current_phase": null
+  },
+  "completed_at": "2026-12-31T07:54:01.457Z"
+}
