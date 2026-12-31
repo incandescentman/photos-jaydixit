@@ -5,7 +5,8 @@ import conanAfterImg from '../assets/images/wikiportraits/conan-obrien_sundance_
 import fondazionePradaBeforeImg from '../assets/images/wikiportraits/fondazione-prada-before-2015.jpg';
 import fondazionePradaAfterImg from '../assets/images/wikiportraits/fondazione-prada-after-2025.jpg';
 import jasonBeforeImg from '../assets/images/wikiportraits/jason-bateman-before.jpg';
-import jasonAfterImg from '../gallery/photos/red-carpet/tiff/jason-bateman_tiff_2025.jpg';
+// The version on his Wikipedia page. The galleries use a later edit with the background logos removed.
+import jasonAfterImg from '../assets/images/wikiportraits/jason-bateman_tiff_2025.jpg';
 import jeremyBeforeImg from '../assets/images/wikiportraits/jeremy-strong-before.jpg';
 import jeremyAfterImg from '../assets/images/wikiportraits/jeremy-strong_the-apprentice-premiere_2024.jpg';
 import johnBeforeImg from '../assets/images/wikiportraits/john-hopfield-before-2016.jpg';
