@@ -21,6 +21,7 @@ const comparisonSequence = [
 	'Issa Rae',
 	'Seth Rogen',
 	'Rick Hansen',
+	'Emma Stone',
 ];
 
 const comparisonAnchor = (name: string) =>
@@ -126,6 +127,9 @@ const sequencedComparisons = await Promise.all(
 										data-pswp-width={comparison.beforeImage.width}
 										data-pswp-height={comparison.beforeImage.height}
 										data-pswp-caption={`${comparison.name} — ${comparison.beforeSource}`}
+										data-exhibition-commons={comparison.beforeCommonsUrl}
+										data-exhibition-license={comparison.beforeLicense}
+										data-exhibition-license-url={comparison.beforeLicenseUrl}
 										data-exhibition-story={`/before-and-after/#${comparison.anchor}`}
 										data-exhibition-story-label="View the comparison"
 										data-cropped="true"
@@ -413,7 +417,8 @@ const sequencedComparisons = await Promise.all(
 	.comparison-card {
 		display: grid;
 		gap: 1.25rem;
-		scroll-margin-top: 2rem;
+		/* Clears the fixed header plus the 56px the card is offset before it animates in. */
+		scroll-margin-top: 14rem;
 	}
 
 	.comparison-header {

@@ -29,6 +29,8 @@ import sethBeforeImg from '../assets/images/wikiportraits/seth-rogen-before.jpg'
 import sethAfterImg from '../gallery/photos/red-carpet/tiff/seth-rogen_tiff_2026_8.jpg';
 import rickBeforeImg from '../assets/images/wikiportraits/rick-hansen-before.jpg';
 import rickAfterImg from '../gallery/photos/red-carpet/tiff/rick-hansen_tiff_2026_1.jpg';
+import emmaBeforeImg from '../assets/images/wikiportraits/emma-stone-before-2025.jpg';
+import emmaAfterImg from '../gallery/highlights/emma-stone_nyff.jpg';
 
 export interface BeforeAfterComparison {
 	name: string;
@@ -46,6 +48,9 @@ export interface BeforeAfterComparison {
 	sourceCredit?: string;
 	license?: string;
 	licenseUrl?: string;
+	beforeCommonsUrl?: string;
+	beforeLicense?: string;
+	beforeLicenseUrl?: string;
 }
 
 // Before/after pairs - Wikipedia portrait upgrades.
@@ -262,5 +267,27 @@ export const comparisons: BeforeAfterComparison[] = [
 		beforePos: 'center top',
 		afterPos: 'center top',
 		sourceCredit: 'Jay Dixit',
+	},
+	{
+		name: 'Emma Stone',
+		beforeImage: emmaBeforeImg,
+		afterImage: emmaAfterImg,
+		article: 'https://en.wikipedia.org/wiki/Emma_Stone',
+		event: 'New York Film Festival 2024',
+		beforeSource: 'Previous Wikipedia portrait',
+		afterSource: 'Jay Dixit, NYFF 2024',
+		beforePos: 'center top',
+		afterPos: 'center top',
+		beforeCommonsUrl:
+			'https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_(cropped).jpg',
+		beforeLicense: 'CC BY-SA 4.0',
+		beforeLicenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+		commonsUrl:
+			'https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_New_York_Film_Festival,_2024_-_photographed_by_Jay_Dixit_-_05923.jpg',
+		uploadStatus: 'uploaded',
+		articleUsageStatus: 'lead',
+		sourceCredit: 'Jay Dixit',
+		license: 'CC BY-SA 4.0',
+		licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
 	},
 ];
