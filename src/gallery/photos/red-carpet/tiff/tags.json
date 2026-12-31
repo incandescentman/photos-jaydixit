@@ -8,7 +8,7 @@
 		"jason-bateman-jude-law_tiff_2025.jpg": "Jason Bateman and Jude Law at the Toronto Film Festival.",
 		"jude-law-ben-jackson_tiff_2025.jpg": "Jude Law and Ben Jackson at the Toronto Film Festival.",
 		"jason-bateman_tiff_2025.jpg": "Jason Bateman at the Toronto Film Festival.",
-		"jason-bateman-jude-law-ben-jackson_tiff_2025.jpg": "Jason Bateman, Jude Law, and Ben Jackson at the Toronto Film Festival.",
+		"jason-bateman-jude-law-ben-jackson_tiff_2025.jpg": "Jason Bateman, Jude Law, Kate Susman, and Ben Jackson at the Toronto Film Festival.",
 		"jason-bateman-jude-law-09836_tiff_2025.jpg": "Jason Bateman and Jude Law at the Toronto Film Festival."
 	},
 	"overrides": {
@@ -38,9 +38,9 @@
 			"people": ["Jason Bateman"]
 		},
 		"jason-bateman-jude-law-ben-jackson_tiff_2025.jpg": {
-			"title": "Jason Bateman, Jude Law, and Ben Jackson",
+			"title": "Jason Bateman, Jude Law, Kate Susman, and Ben Jackson",
 			"tags": ["2025"],
-			"people": ["Jason Bateman", "Jude Law", "Ben Jackson"]
+			"people": ["Jason Bateman", "Jude Law", "Kate Susman", "Ben Jackson"]
 		},
 		"jason-bateman-jude-law-09836_tiff_2025.jpg": {
 			"title": "Jason Bateman and Jude Law",
