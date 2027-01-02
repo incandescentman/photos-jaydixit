@@ -292,6 +292,41 @@ test('mobile homepage does not repeat hero photographs in the wall', async ({ pa
 	await expect(page.locator('.pswp__counter')).toHaveText('1 / 17');
 });
 
+for (const width of [900, 1100, 1440, 1920]) {
+	test(`homepage wall leaves no empty space between photographs at ${width}px`, async ({
+		page,
+	}) => {
+		await page.setViewportSize({ width, height: 1000 });
+		await page.emulateMedia({ reducedMotion: 'reduce' });
+		await page.goto('/');
+		await page.addStyleTag({ content: '.wall-card { content-visibility: visible !important; }' });
+
+		// In each of 12 columns, find the tallest stretch with no photograph in it.
+		// Ordinary spacing is about 12% of the wall's width or less.
+		const tallestGap = await page.locator('.photo-wall').evaluate((wall) => {
+			const frame = wall.getBoundingClientRect();
+			const photos = [...wall.querySelectorAll('.wall-media')].map((media) =>
+				media.getBoundingClientRect(),
+			);
+			const gaps = Array.from({ length: 12 }, (_, column) => {
+				const x = frame.left + (frame.width * (column + 0.5)) / 12;
+				const inColumn = photos
+					.filter((photo) => photo.left <= x && photo.right >= x)
+					.sort((a, b) => a.top - b.top);
+				let bottom = frame.top;
+				let tallest = 0;
+				for (const photo of inColumn) {
+					tallest = Math.max(tallest, photo.top - bottom);
+					bottom = Math.max(bottom, photo.bottom);
+				}
+				return Math.max(tallest, frame.bottom - bottom);
+			});
+			return Math.max(...gaps) / frame.width;
+		});
+		expect(tallestGap).toBeLessThan(0.14);
+	});
+}
+
 for (const route of ['/', '/gallery/red-carpet/sundance/']) {
 	test(`PhotoSwipe opens on first click and Escape closes on ${route}`, async ({ page }) => {
 		await page.goto(route);

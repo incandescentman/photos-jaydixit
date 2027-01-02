@@ -222,26 +222,28 @@ const mobilePreservedHiddenWallIds = new Set([
 // Above 1180px the wall is a 12-column dense grid: portrait and tall cards span 3,
 // feature and landscape cards span 6, and full landscapes span the whole row. To add
 // a photograph, rearrange the rows and let the wall get longer. Every other photo can
-// stay, at its current size. `wall-two-rows` lets a feature's row hold a second row of
-// cards beside it, such as two portraits with a landscape below them. Count that
-// feature as 12 columns, and keep the spans before the full landscapes summing to a
-// multiple of 12 so that no row ends half empty. `wall-portrait-feature` keeps a
-// feature's 4 / 5 frame on phones, where plain features switch to 3 / 2. `focus`
-// sets the photograph's object-position when the frame crops it.
+// stay, at its current size. Leave no empty space: a lone vertical feature is much
+// taller than the cards beside it, so give it `wall-two-rows` and follow it with two
+// portraits and a landscape. Count that feature as 12 columns, and keep the spans before
+// the full landscapes summing to a multiple of 12 so that no row ends half empty.
+// From 821 to 1180px portraits span 4, landscapes span 8, and a `wall-two-rows` feature
+// spans 8 beside two stacked portraits, so check that the same order fills those rows too.
+// `wall-portrait-feature` keeps a feature's 4 / 5 frame on phones, where plain features
+// switch to 3 / 2. `focus` sets the photograph's object-position when the frame crops it.
 const wallEntries: { image: number; layout: string; focus?: string }[] = [
-	{ image: 2, layout: 'wall-feature' }, // Vanessa Kirby
+	{ image: 2, layout: 'wall-feature wall-two-rows' }, // Vanessa Kirby
 	{ image: 0, layout: 'wall-portrait' }, // John Hopfield
-	{ image: 9, layout: 'wall-landscape' }, // Ana de Armas, Sydney Sweeney, and Ron Howard
 	{ image: 22, layout: 'wall-portrait' }, // Sydney Sweeney
+	{ image: 9, layout: 'wall-landscape' }, // Ana de Armas, Sydney Sweeney, and Ron Howard
 	{ image: 8, layout: 'wall-tall' }, // Jude Law
 	{ image: 3, layout: 'wall-portrait' }, // Jeremy Strong
-	{ image: 18, layout: 'wall-tall' }, // Jason Collett
 	{ image: 10, layout: 'wall-landscape' }, // Vinod Khosla
-	{ image: 24, layout: 'wall-feature wall-portrait-feature' }, // Ana de Armas and Sydney Sweeney
-	{ image: 19, layout: 'wall-portrait' }, // Kieran Culkin
+	{ image: 24, layout: 'wall-feature wall-portrait-feature wall-two-rows' }, // Ana de Armas and Sydney Sweeney
 	{ image: 5, layout: 'wall-portrait' }, // Dave Franco
 	{ image: 25, layout: 'wall-tall' }, // Willem Dafoe
 	{ image: 32, layout: 'wall-landscape' }, // Jason Bateman and Jude Law
+	{ image: 18, layout: 'wall-tall' }, // Jason Collett
+	{ image: 19, layout: 'wall-portrait' }, // Kieran Culkin
 	{ image: 11, layout: 'wall-portrait' }, // Emma Stone
 	{ image: 31, layout: 'wall-portrait' }, // Jason Bateman
 	{ image: 17, layout: 'wall-tall' }, // Gabriel LaBelle
@@ -274,9 +276,11 @@ const wallImageSizes = (index: number) => {
 	const layout = wallPhotos[index].layout;
 	const isFull = layout.includes('wall-full-landscape');
 	const isWide = layout.includes('wall-feature') || layout.includes('wall-landscape');
+	const isTwoThirds = layout.includes('wall-two-rows') || layout.includes('wall-landscape');
+	const tablet = isFull ? '100vw' : isTwoThirds ? '67vw' : isWide ? '50vw' : '33vw';
 
 	return cldSizes(
-		`(max-width: 540px) calc(100vw - 16px), (max-width: 820px) calc(100vw - 24px), (max-width: 1180px) ${isFull ? '100vw' : isWide ? '50vw' : '33vw'}, ${isFull ? '100vw' : isWide ? '50vw' : '25vw'}`,
+		`(max-width: 540px) calc(100vw - 16px), (max-width: 820px) calc(100vw - 24px), (max-width: 1180px) ${tablet}, ${isFull ? '100vw' : isWide ? '50vw' : '25vw'}`,
 	);
 };
 
@@ -1418,14 +1422,39 @@ const description =
 		grid-column: 1 / -1;
 	}
 
-	@media (min-width: 1181px) {
+	/* The photo fills the height of the two rows beside it, close to its own 2 / 3 shape. */
+	@media (min-width: 821px) {
 		.wall-card.wall-two-rows {
 			grid-row: span 2;
+			align-self: stretch;
+			position: relative;
+		}
+
+		.wall-card.wall-two-rows a {
+			position: absolute;
+			inset: 0;
+		}
+
+		.wall-card.wall-two-rows .wall-media {
+			height: 100%;
+			aspect-ratio: auto;
 		}
 	}
 
 	.wall-card.wall-tall {
 		grid-column: span 3;
+	}
+
+	@media (min-width: 821px) and (max-width: 1180px) {
+		.wall-card,
+		.wall-card.wall-tall {
+			grid-column: span 4;
+		}
+
+		.wall-card.wall-landscape:not(.wall-full-landscape),
+		.wall-card.wall-two-rows {
+			grid-column: span 8;
+		}
 	}
 
 	.wall-card a {
@@ -1527,16 +1556,6 @@ const description =
 		.editorial-profile {
 			grid-template-columns: 48px minmax(360px, 0.9fr) minmax(360px, 1fr);
 			gap: 30px;
-		}
-
-		.wall-card,
-		.wall-card.wall-tall {
-			grid-column: span 4;
-		}
-
-		.wall-card.wall-feature,
-		.wall-card.wall-landscape {
-			grid-column: span 6;
 		}
 	}
 
