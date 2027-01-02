@@ -1,0 +1,308 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T07:33:30.402Z",
+	"approved_at": "2027-01-02T07:33:30Z",
+	"approval_note": "Jay picked each corrected version on tmp/homepage-color, January 2, 2027: Willem Dafoe C (changed from B), Lisa Gilroy C. Same shots as the files they replace.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/homepage/picked",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 2,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/homepage/picked/lisa-gilroy_03797.jpg",
+			"relative_path": "lisa-gilroy_03797.jpg",
+			"asset_id": "5df3abf1bc44e0cb3ab49c5e75cad3e3",
+			"sha256": "b697b36f2ae5ee75ec35ff6e8e01899a0cf487d217d99fa19dbe76335e00dc77",
+			"file_size": 12379730,
+			"metadata": {
+				"people": [
+					"Lisa Gilroy"
+				],
+				"title": "Lisa Gilroy at SXSW in 2025",
+				"caption": "Lisa Gilroy at SXSW in 2025.",
+				"event": "SXSW 2025",
+				"keywords": [
+					"Lisa Gilroy",
+					"SXSW 2025",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-03-08",
+				"event_date": "2025-03-08",
+				"date": "2025-03-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/2.8",
+					"ISO": "320",
+					"Focal length": "138 mm",
+					"Captured": "2025:03:08 19:18:23"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 03797. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_b697b36f.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_b697b36f.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Lisa Gilroy at SXSW in 2025.jpg",
+					"replacement_comment": "Color correction: less purple light on her face",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Lisa Gilroy"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Lisa Gilroy at SXSW in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-03-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Lisa Gilroy]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_b697b36f"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_b697b36f.jpg",
+					"size": "portrait",
+					"caption": "Lisa Gilroy at SXSW in 2025",
+					"public_id": "highlights/unidentified-person_event_2025_b697b36f"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Lisa Gilroy at SXSW in 2025.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Lisa_Gilroy_at_SXSW_in_2025.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lisa_Gilroy_at_SXSW_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "ac032fb07c08fbc9c87030743d63bd099ccbe4e5",
+						"timestamp": "2025-06-08T19:41:59Z",
+						"width": 1968,
+						"height": 2952,
+						"user": "Jaydixit"
+					},
+					"title": "File:Lisa Gilroy at SXSW in 2025.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Lisa_Gilroy_at_SXSW_in_2025.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lisa_Gilroy_at_SXSW_in_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "11bbad184319828b40cec932a316d8070f83d97f",
+					"timestamp": "2027-01-02T07:35:15Z",
+					"width": 3935,
+					"height": 5903,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T07:35:17.158Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3935,
+				"height": 5903,
+				"long_edge": 5903,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "58d1c09c-b490-4975-9985-da9a2e4d60a5"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/homepage/picked/willem-dafoe_02191.jpg",
+			"relative_path": "willem-dafoe_02191.jpg",
+			"asset_id": "14648089e7d5495e218b9d7c26d6a68a",
+			"sha256": "0a3e156b4de87162c8cc74b82832e12e8c2121a785cf3bba6332d6db01b4bebc",
+			"file_size": 3966407,
+			"metadata": {
+				"people": [
+					"Willem Dafoe"
+				],
+				"title": "Willem Dafoe at the 2024 Toronto International Film Festival",
+				"caption": "Willem Dafoe at the 2024 Toronto International Film Festival.",
+				"event": "2024 Toronto International Film Festival",
+				"keywords": [
+					"Willem Dafoe",
+					"2024 Toronto International Film Festival",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-09-10",
+				"event_date": "2024-09-10",
+				"date": "2024-09-10",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/320 s",
+					"Aperture": "f/4",
+					"ISO": "500",
+					"Focal length": "121 mm",
+					"Captured": "2024:09:10 15:06:39"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 02191. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_0a3e156b.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0a3e156b.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+					"replacement_comment": "Color correction: softer highlights and less orange skin",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Willem Dafoe"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Willem Dafoe at the 2024 Toronto International Film Festival.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Willem Dafoe]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_0a3e156b"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_0a3e156b.jpg",
+					"size": "portrait",
+					"caption": "Willem Dafoe at the 2024 Toronto International Film Festival",
+					"public_id": "highlights/unidentified-person_event_2024_0a3e156b"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "e4374f3449f3ff6795da8c7cab5162f96dfa47fa",
+						"timestamp": "2026-08-23T07:04:02Z",
+						"width": 2400,
+						"height": 3000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "71560f8e860763cadb90f150b372abbea93b11d7",
+					"timestamp": "2027-01-02T07:35:27Z",
+					"width": 2415,
+					"height": 3019,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T07:35:29.029Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2415,
+				"height": 3019,
+				"long_edge": 3019,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "060f3703-07c2-4b76-ab5f-3a96146cbaee"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T07:35:03.914Z",
+				"completed_at": "2027-01-02T07:35:04.972Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:35:04.973Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T07:35:04.973Z",
+				"completed_at": "2027-01-02T07:35:29.031Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:35:29.031Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:35:29.032Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:35:29.032Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:35:29.032Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T07:35:29.033Z",
+				"completed_at": "2027-01-02T07:37:04.406Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T07:37:04.407Z",
+				"completed_at": "2027-01-02T07:37:04.947Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T07:37:04.948Z"
+}
