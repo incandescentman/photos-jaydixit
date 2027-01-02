@@ -266,11 +266,9 @@ test('mobile homepage does not repeat hero photographs in the wall', async ({ pa
 			.evaluateAll((cards) => cards.map((card) => getComputedStyle(card).display)),
 	).toEqual(Array(10).fill('none'));
 	expect(wallSources.filter((source) => heroSources.includes(source))).toEqual([]);
-	await expect(
-		page.locator('[data-wall-card]:not([data-mobile-duplicate="true"]) .wall-number-mobile'),
-	).toHaveText(Array.from({ length: 17 }, (_, index) => String(index + 1)));
 
 	for (const [index, caption] of [
+		[3, 'Ana de Armas and Sydney Sweeney at the 2024 Toronto International Film Festival'],
 		[8, 'Seth Rogen at the Toronto International Film Festival world premiere of Babies.'],
 		[12, 'Scarlett Johansson at the Toronto International Film Festival in 2025.'],
 		[13, 'Anna Kendrick at the Toronto International Film Festival world premiere of Babies.'],

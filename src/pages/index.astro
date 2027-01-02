@@ -257,19 +257,16 @@ const wallEntries: { image: number; layout: string; focus?: string }[] = [
 	{ image: 37, layout: 'wall-landscape wall-full-landscape' }, // Oslo torchlight procession 21
 	{ image: 38, layout: 'wall-landscape wall-full-landscape' }, // Oslo torchlight procession 15
 ];
-let mobileWallPosition = 0;
 const wallPhotos = wallEntries.map(({ image, layout, focus }) => {
 	const photo = imageData(image);
 	const mobileDuplicate =
 		heroPublicIds.has(photo.publicId) || mobilePreservedHiddenWallIds.has(photo.publicId);
-	const mobilePosition = mobileDuplicate ? null : ++mobileWallPosition;
 
 	return {
 		...photo,
 		layout,
 		focus,
 		mobileDuplicate,
-		mobilePosition,
 	};
 });
 
@@ -529,7 +526,6 @@ const description =
 							class={`wall-card ${photo.layout}`}
 							data-wall-card
 							data-mobile-duplicate={photo.mobileDuplicate ? 'true' : undefined}
-							data-mobile-position={photo.mobilePosition ?? undefined}
 							style={`--card-index: ${index}`}
 						>
 							<a
@@ -558,12 +554,6 @@ const description =
 										loading="lazy"
 										decoding="async"
 									/>
-									<span class="wall-number" aria-hidden="true">
-										<span class="wall-number-desktop">{index + 1}</span>
-										{photo.mobilePosition !== null && (
-											<span class="wall-number-mobile">{photo.mobilePosition}</span>
-										)}
-									</span>
 									<span class="wall-arrow" aria-hidden="true">
 										↗
 									</span>
@@ -1470,7 +1460,6 @@ const description =
 			filter 400ms ease;
 	}
 
-	.wall-number,
 	.wall-arrow {
 		position: absolute;
 		z-index: 2;
@@ -1485,14 +1474,6 @@ const description =
 		font-size: 9px;
 		font-weight: 600;
 		backdrop-filter: blur(8px);
-	}
-
-	.wall-number-mobile {
-		display: none;
-	}
-
-	.wall-number {
-		left: 12px;
 	}
 
 	.wall-arrow {
@@ -1872,14 +1853,6 @@ const description =
 
 		.wall-card[data-mobile-duplicate='true'] {
 			display: none;
-		}
-
-		.wall-number-desktop {
-			display: none;
-		}
-
-		.wall-number-mobile {
-			display: inline;
 		}
 
 		.wall-card,

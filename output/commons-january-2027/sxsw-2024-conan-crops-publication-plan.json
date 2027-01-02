@@ -1,0 +1,234 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T07:50:20.470Z",
+	"approved_at": "2027-01-02T07:50:20Z",
+	"approval_note": "Jay, January 2, 2027: \"yes replace the two orange conan\", about the two crops another editor made from his photos.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan-crops",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 2,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan-crops/conan-obrien-sxsw_07090-cropped.jpg",
+			"relative_path": "conan-obrien-sxsw_07090-cropped.jpg",
+			"asset_id": "e1e9ae81e6cdad9524e505ed7ef159a1",
+			"sha256": "18406dc5e54c0cc90ad98a9a523caeae2cb2479927324fa9f2ad9454b39fc594",
+			"file_size": 2075591,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at SXSW in 2024",
+				"caption": "Conan O'Brien at SXSW in 2024.",
+				"event": "SXSW 2024",
+				"keywords": [
+					"Conan O'Brien",
+					"SXSW 2024",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:21:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": true,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07090. Same crop that Cerebral726 made, cut from the corrected photo. Color correction only."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_18406dc5.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_18406dc5.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07090 (cropped).jpg",
+					"replacement_comment": "Color correction by the photographer: less orange skin. Same crop.",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Conan O'Brien"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at SXSW in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Conan O'Brien]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_18406dc5"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_18406dc5.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at SXSW in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_18406dc5"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 1847,
+				"height": 2423,
+				"long_edge": 2423,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan-crops/conan-obrien-sxsw_07123-cropped.jpg",
+			"relative_path": "conan-obrien-sxsw_07123-cropped.jpg",
+			"asset_id": "7beda00893b515957777aac39da659de",
+			"sha256": "d6f0caaf7ed86168c02204f6e6a6ecddb2b43e9eeca50dfcebe6526faebf59f2",
+			"file_size": 2290966,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at SXSW in 2024",
+				"caption": "Conan O'Brien at SXSW in 2024.",
+				"event": "SXSW 2024",
+				"keywords": [
+					"Conan O'Brien",
+					"SXSW 2024",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:23:16"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": true,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07123. Same crop that Cerebral726 made, cut from the corrected photo. Color correction only."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_d6f0caaf.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_d6f0caaf.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07123 (cropped).jpg",
+					"replacement_comment": "Color correction by the photographer: less orange skin. Same crop.",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Conan O'Brien"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at SXSW in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_d6f0caaf"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_d6f0caaf.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at SXSW in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_d6f0caaf"
+				}
+			},
+			"receipts": {},
+			"commons_size_review": {
+				"width": 2098,
+				"height": 2487,
+				"long_edge": 2487,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			}
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T07:51:08.695Z",
+				"completed_at": "2027-01-02T07:51:09.473Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T07:51:09.474Z"
+			},
+			"commons": {
+				"status": "failed",
+				"started_at": "2027-01-02T07:51:09.474Z",
+				"failed_at": "2027-01-02T07:51:12.628Z",
+				"error": "See command diagnostics; secret values are never persisted in the manifest."
+			}
+		},
+		"current_phase": "commons"
+	}
+}
