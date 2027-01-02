@@ -1,0 +1,1899 @@
+{
+ "manifest_version": 1,
+ "generated_at": "2027-01-02T04:26:58.352Z",
+ "approved_at": "2027-01-02T04:26:58.381125Z",
+ "approval_note": "Jay chose each version on the comparison page, January 1, 2027 (tmp/color-batch/index.choices.json)",
+ "batch": {
+  "source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff",
+  "gallery": "unused",
+  "inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+  "required_fields": [
+   "title",
+   "caption",
+   "keywords",
+   "people",
+   "event"
+  ],
+  "photo_count": 15,
+  "ready_count": 15
+ },
+ "photos": [
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-07_TIFF_Ana-de-Armas_Sydney-Sweeney_Jude-Law_01201.jpg",
+   "relative_path": "jay-dixit_2024-09-07_TIFF_Ana-de-Armas_Sydney-Sweeney_Jude-Law_01201.jpg",
+   "asset_id": "329c21c6a69b2c703a7a3b8f92bdbfde",
+   "sha256": "0e95db58706c26f0ea84edca0d1d6c344a1844b675442bb97c61088fc5f3700e",
+   "file_size": 13772751,
+   "metadata": {
+    "people": [
+     "Jude Law"
+    ],
+    "title": "Jude Law at the 2024 Toronto International Film Festival",
+    "caption": "Jude Law, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie Eden.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Jude Law",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-07",
+    "event_date": "2024-09-07",
+    "date": "2024-09-07",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/250 s",
+     "Aperture": "f/4",
+     "ISO": "125",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:07 16:30:54"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 01201. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_0e95db58.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0e95db58.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Jude Law at the 2024 Toronto International Film Festival 03.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Eden (2024 film)",
+      "Clothing in 2024",
+      "Jude Law in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Jude Law, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie Eden.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Eden (2024 film)]]\n[[Category:Clothing in 2024]]\n[[Category:Jude Law in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_0e95db58"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_0e95db58.jpg",
+     "size": "portrait",
+     "caption": "Jude Law at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_0e95db58"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Jude Law at the 2024 Toronto International Film Festival 03.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jude_Law_at_the_2024_Toronto_International_Film_Festival_03.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Jude_Law_at_the_2024_Toronto_International_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "af9c5b46a7a7ae14b23fea490c30b7c4cdc3b7cd",
+      "timestamp": "2024-10-07T16:24:28Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Jude Law at the 2024 Toronto International Film Festival 03.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jude_Law_at_the_2024_Toronto_International_Film_Festival_03.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Jude_Law_at_the_2024_Toronto_International_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "588fa0cc3f6e4669b12fcfaccfcf015327b51d98",
+     "timestamp": "2027-01-02T04:29:22Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:29:23.628Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "eac8792b-93cb-44db-8354-349c96bf7895"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-07_TIFF_Ana-de-Armas_Sydney-Sweeney_Jude-Law_01225.jpg",
+   "relative_path": "jay-dixit_2024-09-07_TIFF_Ana-de-Armas_Sydney-Sweeney_Jude-Law_01225.jpg",
+   "asset_id": "1d3e0f003a55d391053d35417112f840",
+   "sha256": "a733d89968856821086f43080293d46d64528e2b427040c8963d2329499e8258",
+   "file_size": 14174852,
+   "metadata": {
+    "people": [
+     "Jude Law"
+    ],
+    "title": "Jude Law at the 2024 Toronto International Film Festival",
+    "caption": "Jude Law, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie Eden.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Jude Law",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-07",
+    "event_date": "2024-09-07",
+    "date": "2024-09-07",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/250 s",
+     "Aperture": "f/4",
+     "ISO": "100",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:07 16:31:04"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 01225. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_a733d899.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_a733d899.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Jude Law at the 2024 Toronto International Film Festival 04.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Eden (2024 film)",
+      "Clothing in 2024",
+      "Jude Law in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Jude Law, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie Eden.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-07\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Eden (2024 film)]]\n[[Category:Clothing in 2024]]\n[[Category:Jude Law in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_a733d899"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_a733d899.jpg",
+     "size": "portrait",
+     "caption": "Jude Law at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_a733d899"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Jude Law at the 2024 Toronto International Film Festival 04.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Jude_Law_at_the_2024_Toronto_International_Film_Festival_04.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jude_Law_at_the_2024_Toronto_International_Film_Festival_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "9fa1cb5bc7f9bc431c6d9a8d941ea9df4eb1b645",
+      "timestamp": "2024-10-07T16:24:31Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Jude Law at the 2024 Toronto International Film Festival 04.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Jude_Law_at_the_2024_Toronto_International_Film_Festival_04.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jude_Law_at_the_2024_Toronto_International_Film_Festival_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "58a7a9a7cf7670ad12b0038dd39051fae0533006",
+     "timestamp": "2027-01-02T04:29:33Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:29:35.142Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "fe7f24c9-be4d-4f76-897f-a2b5852d11e2"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02200.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02200.jpg",
+   "asset_id": "491fde5dd5cd3773cac68d119c8cafe3",
+   "sha256": "29703b126d0c1b68d9132dc46677dd0f1f87cd853cb48e2a642df9b3d3830671",
+   "file_size": 13912988,
+   "metadata": {
+    "people": [
+     "Gabriel LaBelle",
+     "Willem Dafoe"
+    ],
+    "title": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival",
+    "caption": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Gabriel LaBelle",
+     "Willem Dafoe",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/320 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "96 mm",
+     "Captured": "2024:09:10 15:06:41"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02200. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_29703b12.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_29703b12.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Gabriel LaBelle",
+      "Willem Dafoe in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Gabriel LaBelle]]\n[[Category:Willem Dafoe in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_29703b12"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_29703b12.jpg",
+     "size": "landscape",
+     "caption": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_29703b12"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "88944ccc39f085b212ba2bcbe1e7086a41043bf5",
+      "timestamp": "2024-10-01T17:43:52Z",
+      "width": 6000,
+      "height": 4000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "99deff677252330053a092697ddc1e418b795aa2",
+     "timestamp": "2027-01-02T04:29:54Z",
+     "width": 6000,
+     "height": 4000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:30:25.604Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 6000,
+    "height": 4000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "a21e8ec1-4746-4680-ad26-38736d109108"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02201.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02201.jpg",
+   "asset_id": "0da61f3636f72722f2634b370b925422",
+   "sha256": "1a222ba2ef01159fcda33831650fbf964b77bfac6e01c13eb4a3352a3af26ce0",
+   "file_size": 13858112,
+   "metadata": {
+    "people": [
+     "Gabriel LaBelle",
+     "Willem Dafoe"
+    ],
+    "title": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival",
+    "caption": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Gabriel LaBelle",
+     "Willem Dafoe",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/320 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "96 mm",
+     "Captured": "2024:09:10 15:06:41"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02201. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_1a222ba2.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_1a222ba2.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Gabriel LaBelle",
+      "Willem Dafoe in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Gabriel LaBelle]]\n[[Category:Willem Dafoe in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_1a222ba2"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_1a222ba2.jpg",
+     "size": "landscape",
+     "caption": "Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_1a222ba2"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "1ce4822f999e67522ca25a629c3d09940b00b5a2",
+      "timestamp": "2024-10-01T17:43:51Z",
+      "width": 6000,
+      "height": 4000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Gabriel LaBelle and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gabriel_LaBelle_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "fed4971cfdbe4c93ec2ad074da6f210b5b571904",
+     "timestamp": "2027-01-02T04:30:35Z",
+     "width": 6000,
+     "height": 4000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:30:36.638Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 6000,
+    "height": 4000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "8ad80fe7-2eb9-408e-81ea-dcf55ecd6af1"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02257.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02257.jpg",
+   "asset_id": "4d5d10da4259326f4850f0b2e6dc8d47",
+   "sha256": "6f92ee35da885f1732959673b35b85b90bb762a03fb105ac16c4b550987cc3e7",
+   "file_size": 17530309,
+   "metadata": {
+    "people": [
+     "Rachel Sennott",
+     "Willem Dafoe"
+    ],
+    "title": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival",
+    "caption": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Rachel Sennott",
+     "Willem Dafoe",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/500 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:08:33"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02257. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_6f92ee35.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_6f92ee35.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Rachel Sennott",
+      "Willem Dafoe in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Rachel Sennott]]\n[[Category:Willem Dafoe in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_6f92ee35"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_6f92ee35.jpg",
+     "size": "portrait",
+     "caption": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_6f92ee35"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "68ea159196f51d6360f4463b083e365aed0b4d68",
+      "timestamp": "2024-10-01T17:50:36Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 02.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "c877b46ca3e1db0ec04e05a0fd4463e8cfc05bbd",
+     "timestamp": "2027-01-02T04:30:59Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:31:01.261Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "762509c2-6c02-4aff-b89f-168e8f7ce896"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02258.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02258.jpg",
+   "asset_id": "fc21f2cd6523fd2a3ec457d905ac0725",
+   "sha256": "0864ea66dd3e39b2b720311bc29e632d660cbc5d721eaa2f7ce0b0ee3279a70e",
+   "file_size": 17822280,
+   "metadata": {
+    "people": [
+     "Rachel Sennott",
+     "Willem Dafoe"
+    ],
+    "title": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival",
+    "caption": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Rachel Sennott",
+     "Willem Dafoe",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/500 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:08:34"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02258. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_0864ea66.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0864ea66.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Rachel Sennott",
+      "Willem Dafoe in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Rachel Sennott]]\n[[Category:Willem Dafoe in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_0864ea66"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_0864ea66.jpg",
+     "size": "portrait",
+     "caption": "Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_0864ea66"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "53139a473d3e59de27640443ed5246e1e4823bf0",
+      "timestamp": "2024-10-01T17:50:35Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Rachel Sennott and Willem Dafoe at the 2024 Toronto International Film Festival 01.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rachel_Sennott_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "3b7b64587038bac5e91007ce2ab0258153cf8938",
+     "timestamp": "2027-01-02T04:31:16Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:31:18.143Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "dd819e80-a23b-40d4-84fd-b518d0773229"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02291.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02291.jpg",
+   "asset_id": "182383c1bcdea7c6d39cb3b845f87c25",
+   "sha256": "9e6ef2d76df67b88526b287f2a8793e528bf3ff2ba854701d576ca927ac58481",
+   "file_size": 14874115,
+   "metadata": {
+    "people": [
+     "Nicholas Braun",
+     "Rachel Sennott",
+     "Willem Dafoe"
+    ],
+    "title": "Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival",
+    "caption": "Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Nicholas Braun",
+     "Rachel Sennott",
+     "Willem Dafoe",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/500 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:08:46"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02291. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_9e6ef2d7.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_9e6ef2d7.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Nicholas Braun",
+      "Rachel Sennott",
+      "Willem Dafoe in 2024"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Nicholas Braun]]\n[[Category:Rachel Sennott]]\n[[Category:Willem Dafoe in 2024]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_9e6ef2d7"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_9e6ef2d7.jpg",
+     "size": "landscape",
+     "caption": "Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_9e6ef2d7"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Nicholas_Braun%2C_Rachel_Sennott%2C_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nicholas_Braun%2C_Rachel_Sennott%2C_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "6b8ca94d3278705c5cbb54f4c08576957024a74c",
+      "timestamp": "2024-10-01T17:46:18Z",
+      "width": 6000,
+      "height": 4000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Nicholas Braun, Rachel Sennott, and Willem Dafoe at the 2024 Toronto International Film Festival.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Nicholas_Braun%2C_Rachel_Sennott%2C_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nicholas_Braun%2C_Rachel_Sennott%2C_and_Willem_Dafoe_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "11eb71ecfd6602214609b82d3bf8c0cd236b79da",
+     "timestamp": "2027-01-02T04:31:29Z",
+     "width": 6000,
+     "height": 4000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:31:30.653Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 6000,
+    "height": 4000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "77f5ab67-41f8-4b49-9f05-06636f46f43d"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02428.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02428.jpg",
+   "asset_id": "41467c2a1c08111aaf502926d911f016",
+   "sha256": "54c0e8ef6b802407161644425926cabef82ee11f6a58e0b66dd692bcfb4e3391",
+   "file_size": 21457215,
+   "metadata": {
+    "people": [
+     "Kaia Gerber",
+     "Cory Michael Smith"
+    ],
+    "title": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+    "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Kaia Gerber",
+     "Cory Michael Smith",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/1000 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:11:08"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02428. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_54c0e8ef.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_54c0e8ef.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 03.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "1 man with 1 woman",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Actors in 2024",
+      "Cory Michael Smith",
+      "Kaia Gerber"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:1 man with 1 woman]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Actors in 2024]]\n[[Category:Cory Michael Smith]]\n[[Category:Kaia Gerber]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_54c0e8ef"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_54c0e8ef.jpg",
+     "size": "portrait",
+     "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_54c0e8ef"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 03.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_03.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "e6a512564d6ef31f3dfd7a4ea56d79f27183625d",
+      "timestamp": "2024-10-01T17:39:39Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 03.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_03.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "4b0c6d0cd8b7ea1116a002fa6b3d8c8aa0082aba",
+     "timestamp": "2027-01-02T04:31:40Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:31:42.231Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "de7343a5-1a11-4827-900d-f4812191f3e1"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02431.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02431.jpg",
+   "asset_id": "59fd61e2eaef5c192bcf51fd052bae9b",
+   "sha256": "5cd9a16881c0c58df27f34e5e696d8204aaefff88edb85c2df8d4e201fcc70fb",
+   "file_size": 19993705,
+   "metadata": {
+    "people": [
+     "Kaia Gerber",
+     "Cory Michael Smith"
+    ],
+    "title": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+    "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Kaia Gerber",
+     "Cory Michael Smith",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/1000 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:11:10"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02431. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_5cd9a168.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_5cd9a168.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 01.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "1 man with 1 woman",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Actors in 2024",
+      "Cory Michael Smith",
+      "Kaia Gerber"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:1 man with 1 woman]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Actors in 2024]]\n[[Category:Cory Michael Smith]]\n[[Category:Kaia Gerber]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_5cd9a168"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_5cd9a168.jpg",
+     "size": "portrait",
+     "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_5cd9a168"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 01.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "7dff6594e3b283313380d2bee8141265b611f4c1",
+      "timestamp": "2024-10-01T17:39:39Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 01.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_01.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "bcf956954cfcbccaa1db7f05530de968b82435ba",
+     "timestamp": "2027-01-02T04:31:52Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:31:54.071Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "c6704ed0-677d-4f77-a34f-177a192e5b30"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02435.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02435.jpg",
+   "asset_id": "2ebe63bd1d966b30aa560ba70e116714",
+   "sha256": "2b2e2bcf509c816a909da3524e20446cceae41e8e6239701b06b9ae7ff335aa2",
+   "file_size": 20265172,
+   "metadata": {
+    "people": [
+     "Kaia Gerber",
+     "Cory Michael Smith"
+    ],
+    "title": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+    "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Kaia Gerber",
+     "Cory Michael Smith",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/1000 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:11:13"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02435. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_2b2e2bcf.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_2b2e2bcf.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 02.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "1 man with 1 woman",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Actors in 2024",
+      "Cory Michael Smith",
+      "Kaia Gerber"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:1 man with 1 woman]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Actors in 2024]]\n[[Category:Cory Michael Smith]]\n[[Category:Kaia Gerber]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_2b2e2bcf"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_2b2e2bcf.jpg",
+     "size": "portrait",
+     "caption": "Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_2b2e2bcf"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "adc91d7740b43dea3dfbddd089f37bdc373beb87",
+      "timestamp": "2024-10-01T17:39:38Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival 02.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Kaia_Gerber_and_Cory_Michael_Smith_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "1a7471ee45d91af18217cbf6b7a79ab0a8f43c19",
+     "timestamp": "2027-01-02T04:32:07Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:32:08.895Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "ade15c71-0c9d-49ff-9c74-589b417d6e9f"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02453.jpg",
+   "relative_path": "jay-dixit_2024-09-10_TIFF-red-carpet_Saturday-Night_Toronto_02453.jpg",
+   "asset_id": "634b874bc11560689b690a6d8fe91a68",
+   "sha256": "4c78702725972a8a21cbf5d300921f9776d01f85091b5e12acad20f232b9a65d",
+   "file_size": 20862580,
+   "metadata": {
+    "people": [
+     "Kaia Gerber"
+    ],
+    "title": "Kaia Gerber at the 2024 Toronto International Film Festival",
+    "caption": "Kaia Gerber, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.",
+    "event": "2024 Toronto International Film Festival",
+    "keywords": [
+     "Kaia Gerber",
+     "2024 Toronto International Film Festival",
+     "2024"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2024-09-10",
+    "event_date": "2024-09-10",
+    "date": "2024-09-10",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "E 70-180mm F2.8 A056",
+     "Exposure": "1/1000 s",
+     "Aperture": "f/4",
+     "ISO": "500",
+     "Focal length": "70 mm",
+     "Captured": "2024:09:10 15:11:35"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 02453. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2024_4c787027.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_4c787027.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Kaia Gerber at the 2024 Toronto International Film Festival 02.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2024 TIFF Premiere of Saturday Night (2024 film)",
+      "Black clothing in 2024",
+      "Kaia Gerber"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Kaia Gerber, actor, at the 2024 Toronto International Film Festival (TIFF) for the movie SATURDAY NIGHT.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-09-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2024 TIFF Premiere of Saturday Night (2024 film)]]\n[[Category:Black clothing in 2024]]\n[[Category:Kaia Gerber]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2024_4c787027"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2024_4c787027.jpg",
+     "size": "portrait",
+     "caption": "Kaia Gerber at the 2024 Toronto International Film Festival",
+     "public_id": "highlights/unidentified-person_event_2024_4c787027"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Kaia Gerber at the 2024 Toronto International Film Festival 02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "a9e84bb6751d003c0a9e634883be8f17d5431629",
+      "timestamp": "2024-10-01T17:29:33Z",
+      "width": 4000,
+      "height": 6000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Kaia Gerber at the 2024 Toronto International Film Festival 02.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "ca610000a4d26a5445e6a2c7b68ea0c88e4716d3",
+     "timestamp": "2027-01-02T04:32:21Z",
+     "width": 4000,
+     "height": 6000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:32:23.660Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 4000,
+    "height": 6000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "a50babc0-aacf-413f-abf8-d2197a33eb9a"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05525.jpg",
+   "relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05525.jpg",
+   "asset_id": "dc151f85bd3e3cf35d139620577ddc7c",
+   "sha256": "71b3e1c5ff9f91afd38d39d22feaca2039f06f10be6ac9078c90dd40d02e893a",
+   "file_size": 15191866,
+   "metadata": {
+    "people": [
+     "Chelsea Davenport"
+    ],
+    "title": "Chelsea Davenport at the 2025 Sundance Film Festival",
+    "caption": "Chelsea Davenport, executive producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+    "event": "2025 Sundance Film Festival",
+    "keywords": [
+     "Chelsea Davenport",
+     "2025 Sundance Film Festival",
+     "2025"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2025-01-24",
+    "event_date": "2025-01-24",
+    "date": "2025-01-24",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "FE 85mm F1.8",
+     "Exposure": "1/250 s",
+     "Aperture": "f/3.2",
+     "ISO": "250",
+     "Focal length": "85 mm",
+     "Captured": "2025:01:24 19:23:53"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 05525. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2025_71b3e1c5.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_71b3e1c5.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Chelsea Davenport at the 2025 Sundance Film Festival.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2025 Sundance Film Festival premiere of Bubble & Squeak",
+      "Chelsea Davenport",
+      "Clothing in 2025"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Chelsea Davenport, executive producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Chelsea Davenport]]\n[[Category:Clothing in 2025]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2025_71b3e1c5"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2025_71b3e1c5.jpg",
+     "size": "landscape",
+     "caption": "Chelsea Davenport at the 2025 Sundance Film Festival",
+     "public_id": "highlights/unidentified-person_event_2025_71b3e1c5"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Chelsea Davenport at the 2025 Sundance Film Festival.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chelsea_Davenport_at_the_2025_Sundance_Film_Festival.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chelsea_Davenport_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "4da0b43ed5c37f6f55aa1c276f6aa19910cccf49",
+      "timestamp": "2025-03-23T18:26:28Z",
+      "width": 6000,
+      "height": 4000,
+      "user": "Jaydixit"
+     },
+     "title": "File:Chelsea Davenport at the 2025 Sundance Film Festival.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Chelsea_Davenport_at_the_2025_Sundance_Film_Festival.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Chelsea_Davenport_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "15817021a67c5a70a936c50599721b59896181b8",
+     "timestamp": "2027-01-02T04:32:30Z",
+     "width": 6000,
+     "height": 4000,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:32:32.300Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 6000,
+    "height": 4000,
+    "long_edge": 6000,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "1af511db-d236-47aa-a152-50c6ff808464"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05534.jpg",
+   "relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05534.jpg",
+   "asset_id": "8b35533028203ff23fb5617a0b66c30d",
+   "sha256": "90d6b762ed3d02642f02581f06668501848ebed1156913d6134702279fe60991",
+   "file_size": 7577717,
+   "metadata": {
+    "people": [
+     "Brad Oberhofer"
+    ],
+    "title": "Brad Oberhofer at the 2025 Sundance Film Festival",
+    "caption": "Brad Oberhofer, composer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+    "event": "2025 Sundance Film Festival",
+    "keywords": [
+     "Brad Oberhofer",
+     "2025 Sundance Film Festival",
+     "2025"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2025-01-24",
+    "event_date": "2025-01-24",
+    "date": "2025-01-24",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "FE 85mm F1.8",
+     "Exposure": "1/250 s",
+     "Aperture": "f/3.2",
+     "ISO": "320",
+     "Focal length": "85 mm",
+     "Captured": "2025:01:24 19:24:25"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 05534. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2025_90d6b762.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_90d6b762.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Brad Oberhofer at the 2025 Sundance Film Festival.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2025 Sundance Film Festival premiere of Bubble & Squeak",
+      "Brad Oberhofer",
+      "Men wearing black leather jackets"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Brad Oberhofer, composer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Brad Oberhofer]]\n[[Category:Men wearing black leather jackets]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2025_90d6b762"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2025_90d6b762.jpg",
+     "size": "portrait",
+     "caption": "Brad Oberhofer at the 2025 Sundance Film Festival",
+     "public_id": "highlights/unidentified-person_event_2025_90d6b762"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Brad Oberhofer at the 2025 Sundance Film Festival.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Brad_Oberhofer_at_the_2025_Sundance_Film_Festival.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Brad_Oberhofer_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "4a529c92d6eedbea955bb95313c7382fec887f98",
+      "timestamp": "2025-03-23T18:26:50Z",
+      "width": 3157,
+      "height": 3946,
+      "user": "Jaydixit"
+     },
+     "title": "File:Brad Oberhofer at the 2025 Sundance Film Festival.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Brad_Oberhofer_at_the_2025_Sundance_Film_Festival.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Brad_Oberhofer_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "2b590693a94b15130cb4702edce16cd50b0a4b6c",
+     "timestamp": "2027-01-02T04:32:37Z",
+     "width": 3157,
+     "height": 3946,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:32:39.120Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 3157,
+    "height": 3946,
+    "long_edge": 3946,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "752971db-7f06-4dff-9a99-1a42dad0fd2b"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05566.jpg",
+   "relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05566.jpg",
+   "asset_id": "4fe5b719d3b0b6a705658acd95196bfd",
+   "sha256": "98dd04b2a0f61526842e1c72d874ab044721dc7fe833231bba104727c4196f28",
+   "file_size": 8005802,
+   "metadata": {
+    "people": [
+     "Evan Twohy"
+    ],
+    "title": "Evan Twohy at the 2025 Sundance Film Festival",
+    "caption": "Evan Twohy, director, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+    "event": "2025 Sundance Film Festival",
+    "keywords": [
+     "Evan Twohy",
+     "2025 Sundance Film Festival",
+     "2025"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2025-01-24",
+    "event_date": "2025-01-24",
+    "date": "2025-01-24",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "FE 85mm F1.8",
+     "Exposure": "1/250 s",
+     "Aperture": "f/2.8",
+     "ISO": "160",
+     "Focal length": "85 mm",
+     "Captured": "2025:01:24 19:25:56"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 05566. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2025_98dd04b2.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_98dd04b2.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Evan Twohy at the 2025 Sundance Film Festival 01.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2025 Sundance Film Festival premiere of Bubble & Squeak",
+      "Clothing in 2025",
+      "Evan Twohy",
+      "Men with beards"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Evan Twohy, director, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Clothing in 2025]]\n[[Category:Evan Twohy]]\n[[Category:Men with beards]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2025_98dd04b2"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2025_98dd04b2.jpg",
+     "size": "portrait",
+     "caption": "Evan Twohy at the 2025 Sundance Film Festival",
+     "public_id": "highlights/unidentified-person_event_2025_98dd04b2"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Evan Twohy at the 2025 Sundance Film Festival 01.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_at_the_2025_Sundance_Film_Festival_01.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Evan_Twohy_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "a71a47c13a696a2a17c7c09bcf54b7b7c2a5a68e",
+      "timestamp": "2025-03-23T18:27:14Z",
+      "width": 3071,
+      "height": 3839,
+      "user": "Jaydixit"
+     },
+     "title": "File:Evan Twohy at the 2025 Sundance Film Festival 01.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_at_the_2025_Sundance_Film_Festival_01.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Evan_Twohy_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "3c4b017aae01eb319ef25e02042f90133b20f377",
+     "timestamp": "2027-01-02T04:32:45Z",
+     "width": 3071,
+     "height": 3839,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:32:46.743Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 3071,
+    "height": 3839,
+    "long_edge": 3839,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "d7826409-a9a5-4405-97cd-d951c8ed7583"
+  },
+  {
+   "source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05600.jpg",
+   "relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05600.jpg",
+   "asset_id": "21cda040aaa50fb1770c0197b14f52a6",
+   "sha256": "149935d0603069f995dd8c26f63f95e24e0a4faf34adc59a1c8d15d878e536a4",
+   "file_size": 9294824,
+   "metadata": {
+    "people": [
+     "Evan Twohy"
+    ],
+    "title": "Evan Twohy at the 2025 Sundance Film Festival",
+    "caption": "Evan Twohy, director, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+    "event": "2025 Sundance Film Festival",
+    "keywords": [
+     "Evan Twohy",
+     "2025 Sundance Film Festival",
+     "2025"
+    ],
+    "city": "",
+    "state": "",
+    "country": "",
+    "creator": [
+     "Jay Dixit"
+    ],
+    "credit": "",
+    "rights": "Jay Dixit 2021. All rights reserved.",
+    "capture_date": "2025-01-24",
+    "event_date": "2025-01-24",
+    "date": "2025-01-24",
+    "camera": {
+     "Camera": "SONY ILCE-7M3",
+     "Lens": "FE 85mm F1.8",
+     "Exposure": "1/250 s",
+     "Aperture": "f/3.2",
+     "ISO": "250",
+     "Focal length": "85 mm",
+     "Captured": "2025:01:24 19:27:12"
+    }
+   },
+   "review": {
+    "approved": true,
+    "commons_small_image_acknowledged": false,
+    "quality": "unreviewed",
+    "favorite": false,
+    "event_date_approved": true,
+    "identity_notes": [],
+    "unidentified_people": [],
+    "publication_notes": "Original frame 05600. Color correction only. Same photo and framing."
+   },
+   "issues": [],
+   "destinations": {
+    "portfolio": {
+     "enabled": false,
+     "delivery": "cloudinary",
+     "gallery": "unused",
+     "filename": "unidentified-person_event_2025_149935d0.jpg",
+     "path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_149935d0.jpg"
+    },
+    "commons": {
+     "enabled": true,
+     "mode": "new-version",
+     "filename": "Evan Twohy at the 2025 Sundance Film Festival 02.jpg",
+     "replacement_comment": "Color correction: more natural skin tones",
+     "categories": [
+      "Photographs by Jay Dixit",
+      "2025 Sundance Film Festival premiere of Bubble & Squeak",
+      "Clothing in 2025",
+      "Elizabeth Raiss",
+      "Evan Twohy"
+     ],
+     "license": "{{self|cc-by-sa-4.0}}",
+     "campaign_wikitext": "{{WikiPortraits}}",
+     "gallery_urls": [],
+     "description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Evan Twohy, director, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Clothing in 2025]]\n[[Category:Elizabeth Raiss]]\n[[Category:Evan Twohy]]\n"
+    },
+    "cloudinary": {
+     "enabled": false,
+     "derive_public_id_from_portfolio": true,
+     "public_id": "photos/unused/unidentified-person_event_2025_149935d0"
+    },
+    "homepage": {
+     "enabled": false,
+     "derive_filename_from_portfolio": true,
+     "filename": "unidentified-person_event_2025_149935d0.jpg",
+     "size": "landscape",
+     "caption": "Evan Twohy at the 2025 Sundance Film Festival",
+     "public_id": "highlights/unidentified-person_event_2025_149935d0"
+    }
+   },
+   "receipts": {
+    "commons": {
+     "status": "replaced-with-new-version",
+     "previous": {
+      "title": "File:Evan Twohy at the 2025 Sundance Film Festival 02.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_at_the_2025_Sundance_Film_Festival_02.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Evan_Twohy_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "sha1": "92ac740d9d2c7a44376141f12f19effdb0b23ee5",
+      "timestamp": "2025-03-23T18:27:13Z",
+      "width": 3904,
+      "height": 3895,
+      "user": "Jaydixit"
+     },
+     "title": "File:Evan Twohy at the 2025 Sundance Film Festival 02.jpg",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_at_the_2025_Sundance_Film_Festival_02.jpg",
+     "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Evan_Twohy_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "sha1": "914e414afda23687ee33eb57cd5485515ddbb141",
+     "timestamp": "2027-01-02T04:32:51Z",
+     "width": 3904,
+     "height": 3895,
+     "user": "Jaydixit",
+     "verified_at": "2027-01-02T04:33:23.631Z"
+    }
+   },
+   "commons_size_review": {
+    "width": 3904,
+    "height": 3895,
+    "long_edge": 3904,
+    "acknowledgment_required": false,
+    "acknowledged": false,
+    "warning": null
+   },
+   "inventory_id": "ef7fbba7-c88c-47d1-a108-1ff859239a81"
+  }
+ ],
+ "execution": {
+  "phases": {
+   "preflight": {
+    "status": "complete",
+    "started_at": "2027-01-02T04:29:06.469Z",
+    "completed_at": "2027-01-02T04:29:09.219Z"
+   },
+   "portfolio": {
+    "status": "skipped",
+    "completed_at": "2027-01-02T04:29:09.221Z"
+   },
+   "commons": {
+    "status": "failed",
+    "started_at": "2027-01-02T04:29:09.221Z",
+    "failed_at": "2027-01-02T04:33:26.807Z",
+    "error": "See command diagnostics; secret values are never persisted in the manifest."
+   }
+  },
+  "current_phase": "commons"
+ }
+}

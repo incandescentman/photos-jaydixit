@@ -1,0 +1,1291 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T04:34:35.550Z",
+	"approved_at": "2027-01-02T04:34:35.575018Z",
+	"approval_note": "Jay chose each version on the comparison page, January 1, 2027 (tmp/color-batch/index.choices.json)",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 10,
+		"ready_count": 10
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05605.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05605.jpg",
+			"asset_id": "6c2593c539e61229b6b4160bd029cbd1",
+			"sha256": "62176be33d62c9b643dfba4c94447f9dceedd90ef3820c70d232b6fb78f3ebbf",
+			"file_size": 8894920,
+			"metadata": {
+				"people": [
+					"Evan Twohy",
+					"Elizabeth Raiss"
+				],
+				"title": "Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival",
+				"caption": "Director Evan Twohy and actress Elizabeth Raiss at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Evan Twohy",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:27:13"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05605. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_62176be3.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_62176be3.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival 03.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Not available"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Director Evan Twohy and actress Elizabeth Raiss at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Not available]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_62176be3"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_62176be3.jpg",
+					"size": "landscape",
+					"caption": "Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_62176be3"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival 03.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_and_Elizabeth_Raiss_at_the_2025_Sundance_Film_Festival_03.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Evan_Twohy_and_Elizabeth_Raiss_at_the_2025_Sundance_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "082e875cf6ece7cc2bc7837daa9cb6af92ed0763",
+						"timestamp": "2025-03-23T18:27:14Z",
+						"width": 3904,
+						"height": 3895,
+						"user": "Jaydixit"
+					},
+					"title": "File:Evan Twohy and Elizabeth Raiss at the 2025 Sundance Film Festival 03.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Evan_Twohy_and_Elizabeth_Raiss_at_the_2025_Sundance_Film_Festival_03.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Evan_Twohy_and_Elizabeth_Raiss_at_the_2025_Sundance_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "dded1965f1eab2dea022354847a3881677f750e4",
+					"timestamp": "2027-01-02T04:35:17Z",
+					"width": 3904,
+					"height": 3895,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:35:19.186Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3904,
+				"height": 3895,
+				"long_edge": 3904,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "4e621488-49ee-4a0a-943c-a97a7a7cc453"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05651.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05651.jpg",
+			"asset_id": "af9c5f437155bbb589a73b0b46448974",
+			"sha256": "d7bc70bf0418ee0644d07c242d72d080af23eb3ce77da77615edade9a7e0464f",
+			"file_size": 6884091,
+			"metadata": {
+				"people": [
+					"Steven Yeun"
+				],
+				"title": "Steven Yeun at the 2025 Sundance Film Festival",
+				"caption": "Steven Yeun, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Steven Yeun",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:32:56"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05651. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_d7bc70bf.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_d7bc70bf.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Steven Yeun at the 2025 Sundance Film Festival 01.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Clothing in 2025",
+						"Steven Yeun in 2025"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Steven Yeun, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Clothing in 2025]]\n[[Category:Steven Yeun in 2025]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_d7bc70bf"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_d7bc70bf.jpg",
+					"size": "portrait",
+					"caption": "Steven Yeun at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_d7bc70bf"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Steven Yeun at the 2025 Sundance Film Festival 01.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Steven_Yeun_at_the_2025_Sundance_Film_Festival_01.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Steven_Yeun_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "e3d8cd8785a9f6e6e177e5a4dd857140b5f67df1",
+						"timestamp": "2025-03-23T18:27:37Z",
+						"width": 3038,
+						"height": 3798,
+						"user": "Jaydixit"
+					},
+					"title": "File:Steven Yeun at the 2025 Sundance Film Festival 01.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Steven_Yeun_at_the_2025_Sundance_Film_Festival_01.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Steven_Yeun_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "27279438f1c92abe7e1108eac40c2d81ad2a0676",
+					"timestamp": "2027-01-02T04:35:29Z",
+					"width": 3038,
+					"height": 3798,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:35:31.704Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3038,
+				"height": 3798,
+				"long_edge": 3798,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1a2b70c9-c9e1-47ef-b704-78dbed9fa1fd"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05656.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05656.jpg",
+			"asset_id": "bcc8b9c3b9e828a23e0fc2ac8bf5f149",
+			"sha256": "ba27565ca349eed0cd0054a10e6ea3eeea497af4ddfbce891205f73598f4de20",
+			"file_size": 7270588,
+			"metadata": {
+				"people": [
+					"Steven Yeun"
+				],
+				"title": "Steven Yeun at the 2025 Sundance Film Festival",
+				"caption": "Steven Yeun, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Steven Yeun",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:32:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05656. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_ba27565c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_ba27565c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Steven Yeun at the 2025 Sundance Film Festival 02.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Clothing in 2025",
+						"Steven Yeun in 2025"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Steven Yeun, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Clothing in 2025]]\n[[Category:Steven Yeun in 2025]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_ba27565c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_ba27565c.jpg",
+					"size": "portrait",
+					"caption": "Steven Yeun at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_ba27565c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Steven Yeun at the 2025 Sundance Film Festival 02.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Steven_Yeun_at_the_2025_Sundance_Film_Festival_02.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Steven_Yeun_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "5ad7b280ad6d7563737968c35447106ad30b26a4",
+						"timestamp": "2025-03-23T18:27:37Z",
+						"width": 3038,
+						"height": 3798,
+						"user": "Jaydixit"
+					},
+					"title": "File:Steven Yeun at the 2025 Sundance Film Festival 02.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Steven_Yeun_at_the_2025_Sundance_Film_Festival_02.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Steven_Yeun_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "15d4bb202456cf8dc957b35d7f7960f5e3b8c41c",
+					"timestamp": "2027-01-02T04:35:47Z",
+					"width": 3038,
+					"height": 3798,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:35:48.709Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3038,
+				"height": 3798,
+				"long_edge": 3798,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "5b926c03-d9b8-4045-ba5e-75028c08f973"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05680.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05680.jpg",
+			"asset_id": "57fdd1fb88e8355243f7a65dc9523c9a",
+			"sha256": "bc8ac25db858d74ac88395ac48d5c6b03e03cc0f730170bd5cec1e312b012167",
+			"file_size": 9282214,
+			"metadata": {
+				"people": [
+					"Christina Oh"
+				],
+				"title": "Christina Oh at the 2025 Sundance Film Festival",
+				"caption": "Christina Oh, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Christina Oh",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:34:23"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05680. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_bc8ac25d.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_bc8ac25d.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Christina Oh at the 2025 Sundance Film Festival.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Christina Oh",
+						"Clothing in 2025"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Christina Oh, producer, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Christina Oh]]\n[[Category:Clothing in 2025]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_bc8ac25d"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_bc8ac25d.jpg",
+					"size": "portrait",
+					"caption": "Christina Oh at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_bc8ac25d"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Christina Oh at the 2025 Sundance Film Festival.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Christina_Oh_at_the_2025_Sundance_Film_Festival.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Christina_Oh_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "dc583dc18d5375268355f95f1fe790e1149bbf3b",
+						"timestamp": "2025-03-23T18:28:00Z",
+						"width": 3200,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Christina Oh at the 2025 Sundance Film Festival.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Christina_Oh_at_the_2025_Sundance_Film_Festival.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Christina_Oh_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d05e38b628c65f5bbddfda8e004a63cd3c928fff",
+					"timestamp": "2027-01-02T04:35:55Z",
+					"width": 3200,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:35:56.760Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3200,
+				"height": 4000,
+				"long_edge": 4000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "96eac7b4-142b-4118-8310-6b6b0503038c"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05737.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05737.jpg",
+			"asset_id": "e6981cbeaf4bcd1c3a834d4ff940a287",
+			"sha256": "4f041d6c91e19f41206bbb3d91a38874946cf07f35791351f436a1e3a2c17022",
+			"file_size": 8534694,
+			"metadata": {
+				"people": [
+					"Himesh Patel"
+				],
+				"title": "Himesh Patel at the 2025 Sundance Film Festival",
+				"caption": "Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Himesh Patel",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:37:11"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05737. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_4f041d6c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_4f041d6c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Himesh Patel at the 2025 Sundance Film Festival 01.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Himesh Patel",
+						"Men with beards"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Himesh Patel]]\n[[Category:Men with beards]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_4f041d6c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_4f041d6c.jpg",
+					"size": "portrait",
+					"caption": "Himesh Patel at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_4f041d6c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Himesh Patel at the 2025 Sundance Film Festival 01.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_01.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Himesh_Patel_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f04dcc93706785a0db4e676d6cfe62af71740249",
+						"timestamp": "2025-03-23T18:29:11Z",
+						"width": 3388,
+						"height": 3828,
+						"user": "Jaydixit"
+					},
+					"title": "File:Himesh Patel at the 2025 Sundance Film Festival 01.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_01.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Himesh_Patel_at_the_2025_Sundance_Film_Festival_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d13e743af2cec63fc15a2151d5661cc5426eeb15",
+					"timestamp": "2027-01-02T04:36:02Z",
+					"width": 3388,
+					"height": 3828,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:36:03.806Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3388,
+				"height": 3828,
+				"long_edge": 3828,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a2648088-0d52-4cf8-9b72-4f285ad6b2a4"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05739.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05739.jpg",
+			"asset_id": "2bec92d30aa14b76132a2d278cf12a76",
+			"sha256": "6d397af9d2c0079e2a97a2543b38af8b95e0fa981842bab6a17e9af9b9edfcda",
+			"file_size": 9054733,
+			"metadata": {
+				"people": [
+					"Himesh Patel"
+				],
+				"title": "Himesh Patel at the 2025 Sundance Film Festival",
+				"caption": "Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Himesh Patel",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:37:12"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05739. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_6d397af9.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_6d397af9.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Himesh Patel at the 2025 Sundance Film Festival 02.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Clothing in 2025",
+						"Himesh Patel"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Clothing in 2025]]\n[[Category:Himesh Patel]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_6d397af9"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_6d397af9.jpg",
+					"size": "portrait",
+					"caption": "Himesh Patel at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_6d397af9"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Himesh Patel at the 2025 Sundance Film Festival 02.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_02.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Himesh_Patel_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "749c116a3559dc71dc48713a0b7eb790e3aa3caa",
+						"timestamp": "2025-03-23T18:29:12Z",
+						"width": 3388,
+						"height": 3828,
+						"user": "Jaydixit"
+					},
+					"title": "File:Himesh Patel at the 2025 Sundance Film Festival 02.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_02.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Himesh_Patel_at_the_2025_Sundance_Film_Festival_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "5b3c37d5fd75f96304d9c828ad668fed60eaad1d",
+					"timestamp": "2027-01-02T04:36:09Z",
+					"width": 3388,
+					"height": 3828,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:36:10.353Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3388,
+				"height": 3828,
+				"long_edge": 3828,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "5906788c-81b1-4fc0-9772-4514dfca93b5"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05804.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05804.jpg",
+			"asset_id": "1501b5beede1448cd2c348ea15ce775d",
+			"sha256": "57b08013501d52d3a3d6a2339213420671d101098bc758a8361ac1f36d832581",
+			"file_size": 12179869,
+			"metadata": {
+				"people": [
+					"Dave Franco"
+				],
+				"title": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\"",
+				"caption": "Dave Franco, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Dave Franco",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:39:16"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05804. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_57b08013.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_57b08013.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 03.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Dave Franco at the premiere of Bubble & Squeak, 2025 Sundance Film Festival",
+						"Men smiling with teeth"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Dave Franco, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Dave Franco at the premiere of Bubble & Squeak, 2025 Sundance Film Festival]]\n[[Category:Men smiling with teeth]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_57b08013"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_57b08013.jpg",
+					"size": "portrait",
+					"caption": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\"",
+					"public_id": "highlights/unidentified-person_event_2025_57b08013"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 03.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_03.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f99bdb2a571b2afe998d7f56c14df8a7997514ce",
+						"timestamp": "2025-03-23T18:28:48Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 03.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_03.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "997d4d78641ad37681f0acd3f5906af71d104366",
+					"timestamp": "2027-01-02T04:36:31Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:36:32.191Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "5d0ebcfe-d7a5-469a-907f-88b74cdc512d"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05813.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05813.jpg",
+			"asset_id": "a9eb53877d23dce4e2d82467083e000b",
+			"sha256": "04367bdb8e42ad302698122df48a242b126360863cfc9121cdddeb005a4af6fe",
+			"file_size": 13999866,
+			"metadata": {
+				"people": [
+					"Himesh Patel"
+				],
+				"title": "Himesh Patel at the 2025 Sundance Film Festival",
+				"caption": "Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Himesh Patel",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.2",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:39:40"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05813. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_04367bdb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_04367bdb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Himesh Patel at the 2025 Sundance Film Festival 03.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"Himesh Patel",
+						"Interviews in the United States"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Himesh Patel, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:Himesh Patel]]\n[[Category:Interviews in the United States]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_04367bdb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_04367bdb.jpg",
+					"size": "landscape",
+					"caption": "Himesh Patel at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_04367bdb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Himesh Patel at the 2025 Sundance Film Festival 03.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_03.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Himesh_Patel_at_the_2025_Sundance_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "b970aeb9597c51366769e348e5bda99f4ff1130e",
+						"timestamp": "2025-03-23T18:29:12Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Himesh Patel at the 2025 Sundance Film Festival 03.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel_at_the_2025_Sundance_Film_Festival_03.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Himesh_Patel_at_the_2025_Sundance_Film_Festival_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "8b6499378b0ed082852505518d89c32408f93836",
+					"timestamp": "2027-01-02T04:36:38Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:36:40.457Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1a6378da-3bbf-43e8-91ed-b11c2ca012e7"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05946.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_05946.jpg",
+			"asset_id": "f0638eceb80e0c45c6d92941bce2592e",
+			"sha256": "d49d59ce85c79438f59f12b5e0cd0d7a59d8b5f0b713d19049e351e8b5a9c6a9",
+			"file_size": 12568789,
+			"metadata": {
+				"people": [
+					"Dave Franco"
+				],
+				"title": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\"",
+				"caption": "Dave Franco, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Dave Franco",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/1.8",
+					"ISO": "100",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:42:44"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 05946. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_d49d59ce.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_d49d59ce.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 04.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Dave Franco at the premiere of Bubble & Squeak, 2025 Sundance Film Festival",
+						"Men smiling with teeth"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Dave Franco, actor, at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Dave Franco at the premiere of Bubble & Squeak, 2025 Sundance Film Festival]]\n[[Category:Men smiling with teeth]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_d49d59ce"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_d49d59ce.jpg",
+					"size": "portrait",
+					"caption": "Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\"",
+					"public_id": "highlights/unidentified-person_event_2025_d49d59ce"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 04.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_04.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "81110073fbbbee9d8eb9f20b7e40169eb01d9800",
+						"timestamp": "2025-03-23T18:29:01Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Dave Franco at the 2025 Sundance Film Festival for \"Bubble & Squeak\" 04.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_04.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Dave_Franco_at_the_2025_Sundance_Film_Festival_for_%22Bubble_%26_Squeak%22_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "61a875ca2da01831fd40ed006aad311fdfc5ae66",
+					"timestamp": "2027-01-02T04:36:48Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:36:49.968Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "8d92f928-f3de-42e8-afdf-38b26a4575e8"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections-sundance-tiff/jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_06115.jpg",
+			"relative_path": "jay-dixit_2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel_06115.jpg",
+			"asset_id": "b872b4db1eaa758fa08e826d980d0d21",
+			"sha256": "6b667d28b38bcf90abe8a433b0b99d6919fa3a134d14cb4428c419bfb48025af",
+			"file_size": 14499688,
+			"metadata": {
+				"people": [
+					"Himesh Patel",
+					"Evan Twohy",
+					"Sarah Goldberg"
+				],
+				"title": "Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival",
+				"caption": "Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival for the movie Bubble & Squeak.",
+				"event": "2025 Sundance Film Festival",
+				"keywords": [
+					"Himesh Patel",
+					"Evan Twohy",
+					"Sarah Goldberg",
+					"2025 Sundance Film Festival",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2025-01-24",
+				"event_date": "2025-01-24",
+				"date": "2025-01-24",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "FE 85mm F1.8",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "640",
+					"Focal length": "85 mm",
+					"Captured": "2025:01:24 19:49:59"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06115. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_6b667d28.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_6b667d28.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2025 Sundance Film Festival premiere of Bubble & Squeak",
+						"2 men with 1 woman",
+						"Evan Twohy",
+						"Himesh Patel",
+						"Sarah Goldberg"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival for the movie Bubble & Squeak.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-01-24\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2025 Sundance Film Festival premiere of Bubble & Squeak]]\n[[Category:2 men with 1 woman]]\n[[Category:Evan Twohy]]\n[[Category:Himesh Patel]]\n[[Category:Sarah Goldberg]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_6b667d28"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_6b667d28.jpg",
+					"size": "landscape",
+					"caption": "Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival",
+					"public_id": "highlights/unidentified-person_event_2025_6b667d28"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel%2C_Evan_Twohy%2C_and_Sarah_Goldberg_at_the_2025_Sundance_Film_Festival.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Himesh_Patel%2C_Evan_Twohy%2C_and_Sarah_Goldberg_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "ab9bd44681aeff43eac8bbea7bd5008c1cdbfd4c",
+						"timestamp": "2025-03-23T18:30:05Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Himesh Patel, Evan Twohy, and Sarah Goldberg at the 2025 Sundance Film Festival.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Himesh_Patel%2C_Evan_Twohy%2C_and_Sarah_Goldberg_at_the_2025_Sundance_Film_Festival.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Himesh_Patel%2C_Evan_Twohy%2C_and_Sarah_Goldberg_at_the_2025_Sundance_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "cf4b4a35b7ef26835ffdaf1b9d4c380b027d5a65",
+					"timestamp": "2027-01-02T04:36:56Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T04:37:28.359Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "dba541b9-4690-4cad-85d2-edc6df7b2494"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T04:34:39.975Z",
+				"completed_at": "2027-01-02T04:34:41.351Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T04:34:41.352Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T04:34:41.353Z",
+				"completed_at": "2027-01-02T04:37:28.362Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T04:37:28.363Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T04:37:28.363Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T04:37:28.363Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T04:37:28.364Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T04:37:28.365Z",
+				"completed_at": "2027-01-02T04:39:03.103Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T04:39:03.105Z",
+				"completed_at": "2027-01-02T04:39:03.856Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T04:39:03.857Z"
+}
