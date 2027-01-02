@@ -1,0 +1,181 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2026-12-31T19:31:47.272Z",
+	"approved_at": "2026-12-31T14:31:47-05:00",
+	"approval_note": "Jay approved the upload with this name and caption on December 31, 2026.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 1,
+		"ready_count": 1
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/flagged-14/x4370.jpg",
+			"relative_path": "x4370.jpg",
+			"asset_id": "cf3332d84c05b5bf483e0557f83e2096",
+			"sha256": "8ae12b1363a1d3ce344fc22a6f195637f8247b6db482896d871fae9985ff188c",
+			"file_size": 17201995,
+			"metadata": {
+				"people": [
+					"Brian Cox",
+					"Nicole Ansari-Cox"
+				],
+				"title": "Brian Cox and Nicole Ansari-Cox at the Toronto International Film Festival, 2025",
+				"caption": "[https://en.wikipedia.org/wiki/Brian_Cox_(actor) Brian Cox] and Nicole Ansari-Cox at the Toronto International Film Festival premiere of Glenrothan in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Brian Cox",
+					"Nicole Ansari-Cox",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "200",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 17:02:24"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04370. Color approved by Jay on December 31, 2026. Name and caption approved by Jay the same day."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_8ae12b13.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_8ae12b13.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Brian Cox and Nicole Ansari-Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04370.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Brian Cox (actor)",
+						"Nicole Ansari",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=[https://en.wikipedia.org/wiki/Brian_Cox_(actor) Brian Cox] and Nicole Ansari-Cox at the Toronto International Film Festival premiere of Glenrothan in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Brian Cox (actor)]]\n[[Category:Nicole Ansari]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_8ae12b13"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_8ae12b13.jpg",
+					"size": "landscape",
+					"caption": "Brian Cox and Nicole Ansari-Cox at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_8ae12b13"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Brian Cox and Nicole Ansari-Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04370.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Brian_Cox_and_Nicole_Ansari-Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04370.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Brian_Cox_and_Nicole_Ansari-Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04370.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4c857e498c246abe61ebcc4a36032521c5a89b11",
+					"timestamp": "2026-12-31T19:32:20Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2026-12-31T19:32:20.761Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a054ad82-31ee-4d21-9f50-02b990696534"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2026-12-31T19:31:55.175Z",
+				"completed_at": "2026-12-31T19:31:56.310Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T19:31:56.311Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T19:31:56.312Z",
+				"completed_at": "2026-12-31T19:32:20.766Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T19:32:20.767Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T19:32:20.768Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T19:32:20.768Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2026-12-31T19:32:20.769Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2026-12-31T19:32:20.770Z",
+				"completed_at": "2026-12-31T19:35:01.510Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2026-12-31T19:35:01.518Z",
+				"completed_at": "2026-12-31T19:35:02.210Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2026-12-31T19:35:02.211Z"
+}

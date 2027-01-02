@@ -1,6 +1,23 @@
 #+TITLE: Work Log - Jay Dixit Photography Portfolio
 #+DATE: 2025-10-12
 
+* 2026-12-31 — Photo decisions
+Jay answered all of these on December 31. The color corrections haven’t started. Only the starting versions have been rendered, and no Lightroom settings have changed.
+- Push: done December 31. Vercel didn’t start a build after the push, cause unknown, so Claude asked Vercel to deploy the same commit (99091e3). Cloudinary’s ~highlights/jason-bateman_tiff_2025~ now has the version without logos. The homepage, Red Carpets page, his page and the press page were checked live on desktop and phone.
+- Wikipedia: done December 31. Jay chose the color-corrected portraits for Ron Howard, Kaia Gerber, Ray Kurzweil, Nick Kroll and Chris Gethard, and his own 2026 portrait for Ed Helms. All six are on English Wikipedia. Paul Schrader’s page already has a newer portrait, from 2026, and Anna Smoroňová has no English page, so neither changed.
+- Color: Jay chose 25 photos to correct next: Sundance 2025 (14), Willem Dafoe (5), Kaia Gerber (4) and Jude Law (2). He left out James Shani (06453, 06454). Show him each new version beside the current one before anything changes on Commons. The full list is in the [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-record.org][color correction record]], along with the crops he asked for and the two Hugh Jackman photos.
+- Frame 04370, Brian Cox and Nicole Ansari-Cox: uploaded to Commons December 31 with her name, after Jay approved it. [[https://www.gettyimages.dk/detail/news-photo/brian-cox-and-nicole-ansari-cox-attend-the-premiere-of-news-photo/2234921048][Getty’s photo from the premiere]] identifies her.
+- Frame 04216, Alexandra Shipp with James Shipp Sr.: Jay chose to keep it on Commons and out of the portfolio.
+- Frame 05340, Alanis Morissette and St. Vincent: Jay decided to leave it as is. Lightroom’s AI fill removed a phone screen from the crowd. Don’t raise it again.
+
+* 2027-01-01 — How to continue the photo corrections
+None of these edits have started, and no Lightroom settings have changed. Jay approved making them. He wants to see each new version beside the current one before anything changes on Commons. The photos, names and his notes are under “Photos that still need correcting” in the [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-record.org][color correction record]].
+- Before switching catalogs, check that Jay and other sessions have finished in Lightroom. The 25 photos he chose are in the [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-catalogs/2024-H2-sunjay-catalog/][2024 catalog]]. Hugh Jackman is in the [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/][2026 catalog]].
+- Originals: the 14 Sundance photos are in [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-photos/2024-H2-photos/2025-01-24_bubble-and-squeak_Sundance_Steven-Yeun_Dave-Franco_Himesh-Patel/][the January 24 folder]], the Dafoe and Gerber photos in [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-photos/2024-H2-photos/2024-09-10_TIFF-Saturday-Night_Toronto/][the Saturday Night folder]], and the two Jude Law photos in [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-photos/2024-H2-photos/2024-09-07_TIFF_Ana-de-Armas_Sydney-Sweeney_Jude-Law/][the September 7 folder]].
+- Frames 05739 (Himesh Patel) and 02428 (Kaia Gerber with Cory Michael Smith) are already corrected in Lightroom. Compare them with their Commons versions first. Their settings are a guide for the other photos in the same light.
+- Untested starting points, based on corrections Jay approved from the same events. Sundance: Temp 5600 or 5250, Vibrance 8–10, Orange and Red Saturation around −8 to −12. Dafoe and Gerber: Temp 5250 or 4850, Vibrance 8, Red −14, Orange −8 to −10. Jude Law: Temp 5550 or 5100, Vibrance 8–9, Red and Orange −8 to −12. Each needs Exposure raised by 0.1 to 0.2 to keep its brightness.
+- John Hopfield at his Nobel lecture: stage light turned his face purple. Codex suggested trying to soften it. Jay hasn’t said whether he wants that.
+
 * 2026-12-31 — Lightroom script runner and color correction tutorial
 - [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/scripts/lightroom-run.sh][scripts/lightroom-run.sh]] runs a short Lua script inside the open Lightroom catalog without bringing Lightroom to the front. It won’t replace another script or an existing export, and it reports a failed render as a failure. Run it once with ~--install~, then quit and reopen Lightroom.
 - The [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-tutorial/index.html][color correction tutorial]] teaches the method with five of the approved photos.
