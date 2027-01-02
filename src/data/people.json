@@ -263,6 +263,14 @@
 		"wikipedia": "https://en.wikipedia.org/wiki/Ron_Livingston"
 	},
 	{
+		"slug": "scarlett-johansson",
+		"name": "Scarlett Johansson",
+		"seoTitle": "Scarlett Johansson Photos",
+		"seoDescription": "A portrait of Scarlett Johansson by Jay Dixit at the 2025 Toronto International Film Festival.",
+		"match": ["scarlett-johansson"],
+		"wikipedia": "https://en.wikipedia.org/wiki/Scarlett_Johansson"
+	},
+	{
 		"slug": "sebastian-stan",
 		"name": "Sebastian Stan",
 		"seoTitle": "Sebastian Stan Photos",

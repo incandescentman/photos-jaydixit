@@ -95,7 +95,8 @@ export const images = [
 	{
 		filename: 'kaia-gerber_cory-michael-smith_saturday-night-sundance-premiere.jpg',
 		size: 'portrait', // 1707x2560 (0.67 ratio - portrait)
-		caption: 'Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival premiere of Saturday Night',
+		caption:
+			'Kaia Gerber and Cory Michael Smith at the 2024 Toronto International Film Festival premiere of Saturday Night',
 	},
 	{
 		filename: 'nicholas-braun_toronto-film-festival.jpg',
@@ -234,5 +235,10 @@ export const images = [
 		filename: 'anna-kendrick_tiff_2026_04298.jpg',
 		size: 'xlportrait', // 2000x3000 (0.67 ratio - portrait, featured)
 		caption: 'Anna Kendrick at the Toronto International Film Festival world premiere of Babies.',
+	},
+	{
+		filename: 'scarlett-johansson_tiff_2025_02014.jpg',
+		size: 'xlportrait',
+		caption: 'Scarlett Johansson at the Toronto International Film Festival in 2025.',
 	},
 ];

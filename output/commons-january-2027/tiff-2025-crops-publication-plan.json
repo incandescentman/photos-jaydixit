@@ -1,0 +1,620 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T05:19:48.509Z",
+	"approved_at": "2027-01-02T05:19:48.573279Z",
+	"approval_note": "Jay picked the crops and color on tmp/color-batch-2 and tmp/scarlett-chest, and approved the file names and captions in chat, January 2, 2027",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 5,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025/alexandra-shipp-alexandra-wilkie-cropped_04125.jpg",
+			"relative_path": "alexandra-shipp-alexandra-wilkie-cropped_04125.jpg",
+			"asset_id": "6edd3f2c1b0afb586cef702a6e54e008",
+			"sha256": "87fbd507e034b2683bda858fd94ed4a24a4dcd6523b4fb1ff7cde7b8c25d4df3",
+			"file_size": 6694847,
+			"metadata": {
+				"people": [
+					"Alexandra Shipp",
+					"Alexandra Wilkie"
+				],
+				"title": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025",
+				"caption": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Alexandra Shipp",
+					"Alexandra Wilkie",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "200",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 16:59:07"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04125. Crop chosen by Jay."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_87fbd507.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_87fbd507.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125 (cropped).jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Alexandra Shipp",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Alexandra Shipp]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_87fbd507"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_87fbd507.jpg",
+					"size": "landscape",
+					"caption": "Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_87fbd507"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Alexandra Shipp and Alexandra Wilkie at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04125 (cropped).jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Shipp_and_Alexandra_Wilkie_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125_(cropped).jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Alexandra_Shipp_and_Alexandra_Wilkie_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04125_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "ef5d2363660a1baac662cfea07912a01cebcad63",
+					"timestamp": "2027-01-02T05:21:03Z",
+					"width": 3504,
+					"height": 3504,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:21:04.128Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3504,
+				"height": 3504,
+				"long_edge": 3504,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "b321f2b3-5f1e-492c-8820-9e088b5ab878"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025/alexandra-shipp_04138.jpg",
+			"relative_path": "alexandra-shipp_04138.jpg",
+			"asset_id": "190dffc5c2c3c102a3a1814663524546",
+			"sha256": "37301bea8f289110593f81174b909370697a129b68031df87680b9a020aa7b71",
+			"file_size": 2286666,
+			"metadata": {
+				"people": [
+					"Alexandra Shipp"
+				],
+				"title": "Alexandra Shipp at the Toronto International Film Festival, 2025",
+				"caption": "Alexandra Shipp at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Alexandra Shipp",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "100",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 16:59:41"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": true,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04138. Crop chosen by Jay."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_37301bea.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_37301bea.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Alexandra Shipp at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04138.jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Alexandra Shipp",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Alexandra Shipp at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Alexandra Shipp]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_37301bea"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_37301bea.jpg",
+					"size": "portrait",
+					"caption": "Alexandra Shipp at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_37301bea"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Alexandra Shipp at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04138.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Alexandra_Shipp_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04138.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Alexandra_Shipp_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6876d8aa0b3a626b628adaa4edfb887712ed6eda",
+					"timestamp": "2027-01-02T05:21:10Z",
+					"width": 1892,
+					"height": 2364,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:21:10.947Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 1892,
+				"height": 2364,
+				"long_edge": 2364,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			},
+			"inventory_id": "856b603e-a603-4684-b036-6e6c976fdcf9"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025/brian-cox-cropped_04285.jpg",
+			"relative_path": "brian-cox-cropped_04285.jpg",
+			"asset_id": "edd3b032c8cf49ffe043e52aefbbeb39",
+			"sha256": "400946a8dd07730d997ba7caa0f1b3a8faa72ef5f6e951bebdd45a6645576ac2",
+			"file_size": 5552867,
+			"metadata": {
+				"people": [
+					"Brian Cox"
+				],
+				"title": "Brian Cox at the Toronto International Film Festival, 2025",
+				"caption": "Brian Cox at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Brian Cox",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "320",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 17:01:28"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04285. Crop chosen by Jay."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_400946a8.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_400946a8.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285 (cropped).jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Brian Cox (actor)",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Brian Cox at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Brian Cox (actor)]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_400946a8"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_400946a8.jpg",
+					"size": "portrait",
+					"caption": "Brian Cox at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_400946a8"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285 (cropped).jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285_(cropped).jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "24b8a0e9384afe3a9c5b1d1208eb8864e293ac11",
+					"timestamp": "2027-01-02T05:21:25Z",
+					"width": 2593,
+					"height": 3242,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:21:26.414Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2593,
+				"height": 3242,
+				"long_edge": 3242,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "262d99f5-e466-443f-94f0-90dd900a217c"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025/brian-cox_04285.jpg",
+			"relative_path": "brian-cox_04285.jpg",
+			"asset_id": "9c8049a4961219daa5e702a410ab3d90",
+			"sha256": "d6c9c51a92f5f287b1f6ff06b9646b051244b2f88cdaf4e28c6eda755c71eb36",
+			"file_size": 19794315,
+			"metadata": {
+				"people": [
+					"Brian Cox"
+				],
+				"title": "Brian Cox at the Toronto International Film Festival, 2025",
+				"caption": "Brian Cox at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Brian Cox",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-11",
+				"event_date": "2025-09-11",
+				"date": "2025-09-11",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "320",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:11 17:01:28"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 04285. Color correction only."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_d6c9c51a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_d6c9c51a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Brian Cox (actor)",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Brian Cox at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-11\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Brian Cox (actor)]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_d6c9c51a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_d6c9c51a.jpg",
+					"size": "landscape",
+					"caption": "Brian Cox at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_d6c9c51a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "81c06fe7698385efad4c233692d8a36dac198ea8",
+						"timestamp": "2026-12-31T17:22:40Z",
+						"width": 7008,
+						"height": 4672,
+						"user": "Jaydixit"
+					},
+					"title": "File:Brian Cox at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 04285.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Brian_Cox_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_04285.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "84a4bd5310aae7edb5b3c5b4a4aa10324619d047",
+					"timestamp": "2027-01-02T05:21:34Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:21:35.829Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "469ebee6-14f4-41dc-9d91-6bd2be0680fc"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/tiff-2025/scarlett-johansson-cropped_02014.jpg",
+			"relative_path": "scarlett-johansson-cropped_02014.jpg",
+			"asset_id": "bb25660e175d5979628d874e167d4cf1",
+			"sha256": "0a87cceb8ef96ac8a78d16ccf886ddd44f58a20971949b002c9d5d2ca0d66d81",
+			"file_size": 4928458,
+			"metadata": {
+				"people": [
+					"Scarlett Johansson"
+				],
+				"title": "Scarlett Johansson at the Toronto International Film Festival, 2025",
+				"caption": "Scarlett Johansson at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Scarlett Johansson",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.2",
+					"ISO": "160",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:11:23"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 02014. Crop chosen by Jay."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_0a87cceb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_0a87cceb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Scarlett Johansson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 02014 (cropped).jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Scarlett Johansson in 2025",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Scarlett Johansson at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Scarlett Johansson in 2025]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_0a87cceb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_0a87cceb.jpg",
+					"size": "portrait",
+					"caption": "Scarlett Johansson at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_0a87cceb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Scarlett Johansson at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 02014 (cropped).jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_02014_(cropped).jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Scarlett_Johansson_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_02014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "3d9acd8ebfbda4c241a8e8d3d85ac5439428b38b",
+					"timestamp": "2027-01-02T05:21:51Z",
+					"width": 2236,
+					"height": 4366,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:21:51.637Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2236,
+				"height": 4366,
+				"long_edge": 4366,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6467be18-7623-4263-ba67-799807938f7e"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:20:30.602Z",
+				"completed_at": "2027-01-02T05:20:31.949Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:20:31.950Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:20:31.951Z",
+				"completed_at": "2027-01-02T05:21:51.640Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:21:51.640Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:21:51.640Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:21:51.641Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:21:51.641Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:21:51.641Z",
+				"completed_at": "2027-01-02T05:25:01.676Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:25:01.681Z",
+				"completed_at": "2027-01-02T05:25:02.193Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T05:25:02.194Z"
+}

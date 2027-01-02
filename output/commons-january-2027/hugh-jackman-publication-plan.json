@@ -1,0 +1,308 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T05:05:40.630Z",
+	"approved_at": "2027-01-02T05:05:49.209838Z",
+	"approval_note": "Jay chose each version on the comparison page, January 2, 2027 (tmp/color-batch-2/index.choices.json)",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/jackman",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 2,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/jackman/hugh-jackman_09645.jpg",
+			"relative_path": "hugh-jackman_09645.jpg",
+			"asset_id": "e96aba2792f5ee7a4cc5ca1089fff34d",
+			"sha256": "3f8c3c956a704ca7a8ee568443e8e065f06e78c440293677af144a659099c8f8",
+			"file_size": 17665914,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "Hugh Jackman at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"Global Citizen NOW",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.5",
+					"ISO": "320",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:46:06"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09645. Color and brightness correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_3f8c3c95.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_3f8c3c95.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+					"replacement_comment": "Color correction: brighter, more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 events in New York City",
+						"Global Citizen",
+						"Hugh Jackman"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Hugh Jackman at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2026 events in New York City]]\n[[Category:Global Citizen]]\n[[Category:Hugh Jackman]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_3f8c3c95"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_3f8c3c95.jpg",
+					"size": "landscape",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_3f8c3c95"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "e13c2fef97ca751bb712e718d4d7555e869b1299",
+						"timestamp": "2026-12-31T17:18:10Z",
+						"width": 6027,
+						"height": 4672,
+						"user": "Jaydixit"
+					},
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09645.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "dc8d0da507517eccdc7d5368c9d25aa9d42749f7",
+					"timestamp": "2027-01-02T05:18:48Z",
+					"width": 6027,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:18:49.738Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6027,
+				"height": 4672,
+				"long_edge": 6027,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "f1b766e8-b9d3-4514-90ef-deea5b6daacd"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/jackman/hugh-jackman_09711.jpg",
+			"relative_path": "hugh-jackman_09711.jpg",
+			"asset_id": "40891b8c394e9d2c21c97b5a16890722",
+			"sha256": "4f8753cc742754b14001fdb680fb83239e0553b79d755c39f2cf256418547df4",
+			"file_size": 11093317,
+			"metadata": {
+				"people": [
+					"Hugh Jackman"
+				],
+				"title": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+				"caption": "Hugh Jackman at Global Citizen NOW in New York City in 2026.",
+				"event": "Global Citizen NOW",
+				"keywords": [
+					"Hugh Jackman",
+					"Global Citizen NOW",
+					"2026"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2026-05-14",
+				"event_date": "2026-05-14",
+				"date": "2026-05-14",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "85mm F1.4 DG DN | Art 020",
+					"Exposure": "1/320 s",
+					"Aperture": "f/2",
+					"ISO": "200",
+					"Focal length": "85 mm",
+					"Captured": "2026:05:14 11:47:19"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 09711. Color and brightness correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2026_4f8753cc.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2026_4f8753cc.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+					"replacement_comment": "Color correction: brighter, more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"2026 events in New York City",
+						"Global Citizen",
+						"Hugh Jackman"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Hugh Jackman at Global Citizen NOW in New York City in 2026.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2026-05-14\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:2026 events in New York City]]\n[[Category:Global Citizen]]\n[[Category:Hugh Jackman]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2026_4f8753cc"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2026_4f8753cc.jpg",
+					"size": "portrait",
+					"caption": "Hugh Jackman at Global Citizen NOW in New York City, 2026",
+					"public_id": "highlights/unidentified-person_event_2026_4f8753cc"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "970131cf057886796d377af9327dc704f3b8d185",
+						"timestamp": "2026-12-31T17:19:01Z",
+						"width": 4205,
+						"height": 4672,
+						"user": "Jaydixit"
+					},
+					"title": "File:Hugh Jackman at Global Citizen NOW in New York City, 2026 - photographed by Jay Dixit - 09711.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Hugh_Jackman_at_Global_Citizen_NOW_in_New_York_City%2C_2026_-_photographed_by_Jay_Dixit_-_09711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "064d0e1f804b55a0068fef9f0e848c407822560b",
+					"timestamp": "2027-01-02T05:18:56Z",
+					"width": 4205,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:18:58.173Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4205,
+				"height": 4672,
+				"long_edge": 4672,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "4b4ef343-14a3-4da1-9b8b-b71adb06dff2"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:18:32.987Z",
+				"completed_at": "2027-01-02T05:18:34.122Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:18:34.123Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:18:34.123Z",
+				"completed_at": "2027-01-02T05:18:58.180Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:18:58.181Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:18:58.182Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:18:58.182Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:18:58.182Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:18:58.183Z",
+				"completed_at": "2027-01-02T05:19:08.779Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:19:08.780Z",
+				"completed_at": "2027-01-02T05:19:09.424Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T05:19:09.425Z"
+}

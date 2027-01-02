@@ -1,0 +1,294 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T05:37:29.835Z",
+	"approved_at": "2027-01-02T05:37:29.868052Z",
+	"approval_note": "Jay picked the crop and brightness on tmp/color-batch-2 and tmp/kellyman-brightness, and approved the crop name, caption and the replacement in chat (questions 50 and 51), January 2, 2027",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/kellyman",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 2,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/kellyman/erin-kellyman-cropped_01444.jpg",
+			"relative_path": "erin-kellyman-cropped_01444.jpg",
+			"asset_id": "f1de3946b48710468349d23df6fe9b1b",
+			"sha256": "95fd8bc119624c5c28a601533f60c50d807e91b2f230a80567a4c1f5fe9bb3d4",
+			"file_size": 7227890,
+			"metadata": {
+				"people": [
+					"Erin Kellyman"
+				],
+				"title": "Erin Kellyman at the Toronto International Film Festival, 2025",
+				"caption": "Erin Kellyman at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Erin Kellyman",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.5",
+					"ISO": "250",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:02:29"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01444. Crop chosen by Jay."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_95fd8bc1.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_95fd8bc1.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new",
+					"filename": "Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444 (cropped).jpg",
+					"replacement_comment": "",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Erin Kellyman",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Erin Kellyman at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Erin Kellyman]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_95fd8bc1"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_95fd8bc1.jpg",
+					"size": "portrait",
+					"caption": "Erin Kellyman at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_95fd8bc1"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "uploaded",
+					"title": "File:Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444 (cropped).jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444_(cropped).jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "37e59109a6fca7ebc4d8734c2ee37724a78266d8",
+					"timestamp": "2027-01-02T05:37:55Z",
+					"width": 2943,
+					"height": 3679,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:37:55.916Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2943,
+				"height": 3679,
+				"long_edge": 3679,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "bf52d445-570f-4e60-8479-a113cb297d3a"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/kellyman/erin-kellyman_01444.jpg",
+			"relative_path": "erin-kellyman_01444.jpg",
+			"asset_id": "8281c50b276d6ecb2800d4c6353253ea",
+			"sha256": "feeb05332a251a212d10018056e1035514a57fbd634cc2e905bb8b18dcd999b9",
+			"file_size": 18225127,
+			"metadata": {
+				"people": [
+					"Erin Kellyman"
+				],
+				"title": "Erin Kellyman at the Toronto International Film Festival, 2025",
+				"caption": "Erin Kellyman at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Erin Kellyman",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.5",
+					"ISO": "250",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:02:29"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01444. Brightness only."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2025_feeb0533.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2025_feeb0533.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444.jpg",
+					"replacement_comment": "Brightened slightly",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Erin Kellyman",
+						"2025 Toronto International Film Festival"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits TIFF 2025}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Erin Kellyman at the Toronto International Film Festival in 2025.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits TIFF 2025}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Erin Kellyman]]\n[[Category:2025 Toronto International Film Festival]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2025_feeb0533"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2025_feeb0533.jpg",
+					"size": "landscape",
+					"caption": "Erin Kellyman at the Toronto International Film Festival, 2025",
+					"public_id": "highlights/unidentified-person_event_2025_feeb0533"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "e42316ed52961475df9ae604ebc031beddbb6bb1",
+						"timestamp": "2026-12-31T17:25:20Z",
+						"width": 7008,
+						"height": 4672,
+						"user": "Jaydixit"
+					},
+					"title": "File:Erin Kellyman at the Toronto International Film Festival, 2025 - photographed by Jay Dixit - 01444.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Erin_Kellyman_at_the_Toronto_International_Film_Festival%2C_2025_-_photographed_by_Jay_Dixit_-_01444.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "9097d8e58e5f39b869cfd34e9672602c058aecb6",
+					"timestamp": "2027-01-02T05:38:35Z",
+					"width": 7008,
+					"height": 4672,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:38:37.102Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 7008,
+				"height": 4672,
+				"long_edge": 7008,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "55d464af-a662-4b4d-b6ae-4e65537d9db1"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:37:43.160Z",
+				"completed_at": "2027-01-02T05:37:44.485Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:37:44.486Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:37:44.486Z",
+				"completed_at": "2027-01-02T05:38:37.264Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:38:37.268Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:38:37.273Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:38:37.275Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:38:37.276Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:38:37.276Z",
+				"completed_at": "2027-01-02T05:41:02.749Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:41:02.758Z",
+				"completed_at": "2027-01-02T05:41:03.265Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T05:41:03.266Z"
+}

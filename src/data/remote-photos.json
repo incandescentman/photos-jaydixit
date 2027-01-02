@@ -15,5 +15,30 @@
 			"xmpRights": {}
 		},
 		"exif": {}
+	},
+	{
+		"gallery": "red-carpet/tiff",
+		"filename": "scarlett-johansson_tiff_2025_02014.jpg",
+		"publicId": "photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014",
+		"version": 1798867630,
+		"width": 2236,
+		"height": 4366,
+		"format": "jpg",
+		"sha256": "0a87cceb8ef96ac8a78d16ccf886ddd44f58a20971949b002c9d5d2ca0d66d81",
+		"caption": "Scarlett Johansson at the Toronto International Film Festival in 2025.",
+		"tags": ["Scarlett Johansson", "Toronto International Film Festival", "TIFF", "2025"],
+		"embedded": {
+			"dc": {},
+			"xmpRights": {}
+		},
+		"exif": {
+			"DateTimeOriginal": "2025-09-08T21:11:23.000Z",
+			"Model": "ILCE-7M4",
+			"LensModel": "FE 50mm F1.2 GM",
+			"FNumber": 3.2,
+			"FocalLength": 50,
+			"ISO": 160,
+			"ExposureTime": 0.003125
+		}
 	}
 ]

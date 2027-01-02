@@ -1,0 +1,198 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T05:21:42.510Z",
+	"approved_at": "2027-01-02T05:21:42.538326Z",
+	"approval_note": "Jay asked for this photo on his portfolio site in chat, January 2, 2027",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/site",
+		"gallery": "red-carpet/tiff",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 1,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/site/scarlett-johansson_tiff_2025_02014.jpg",
+			"relative_path": "scarlett-johansson_tiff_2025_02014.jpg",
+			"asset_id": "bb25660e175d5979628d874e167d4cf1",
+			"sha256": "0a87cceb8ef96ac8a78d16ccf886ddd44f58a20971949b002c9d5d2ca0d66d81",
+			"file_size": 4928458,
+			"metadata": {
+				"people": [
+					"Scarlett Johansson"
+				],
+				"title": "Scarlett Johansson at the Toronto International Film Festival, 2025",
+				"caption": "Scarlett Johansson at the Toronto International Film Festival in 2025.",
+				"event": "Toronto International Film Festival",
+				"keywords": [
+					"Scarlett Johansson",
+					"Toronto International Film Festival",
+					"TIFF",
+					"2025"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [],
+				"credit": "",
+				"rights": "",
+				"capture_date": "2025-09-08",
+				"event_date": "2025-09-08",
+				"date": "2025-09-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M4",
+					"Lens": "FE 50mm F1.2 GM",
+					"Exposure": "1/320 s",
+					"Aperture": "f/3.2",
+					"ISO": "160",
+					"Focal length": "50 mm",
+					"Captured": "2025:09:08 17:11:23"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "great",
+				"favorite": true,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 02014. Crop, shine removal and healing chosen by Jay. Jay asked for it on the homepage."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": true,
+					"delivery": "cloudinary",
+					"gallery": "red-carpet/tiff",
+					"filename": "scarlett-johansson_tiff_2025_02014.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014.jpg"
+				},
+				"commons": {
+					"enabled": false,
+					"mode": "new",
+					"filename": "unidentified person - photographed by Jay Dixit - 0a87cceb.jpg",
+					"replacement_comment": "",
+					"categories": [],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2025-09-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n\n"
+				},
+				"cloudinary": {
+					"enabled": true,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014"
+				},
+				"homepage": {
+					"enabled": true,
+					"derive_filename_from_portfolio": true,
+					"filename": "scarlett-johansson_tiff_2025_02014.jpg",
+					"size": "xlportrait",
+					"caption": "Scarlett Johansson at the Toronto International Film Festival in 2025.",
+					"public_id": "highlights/scarlett-johansson_tiff_2025_02014"
+				}
+			},
+			"receipts": {
+				"cloudinary": {
+					"status": "uploaded",
+					"version": 1798867630,
+					"width": 2236,
+					"height": 4366,
+					"format": "jpg",
+					"public_id": "photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1798867630/photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014.jpg",
+					"verified_at": "2027-01-02T05:27:11.714Z",
+					"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/site/scarlett-johansson_tiff_2025_02014.jpg",
+					"source_sha256": "0a87cceb8ef96ac8a78d16ccf886ddd44f58a20971949b002c9d5d2ca0d66d81"
+				},
+				"portfolio": {
+					"status": "registered",
+					"public_id": "photos/red-carpet/tiff/scarlett-johansson_tiff_2025_02014",
+					"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/site/scarlett-johansson_tiff_2025_02014.jpg",
+					"source_sha256": "0a87cceb8ef96ac8a78d16ccf886ddd44f58a20971949b002c9d5d2ca0d66d81",
+					"verified_at": "2027-01-02T05:27:11.924Z"
+				},
+				"homepage": {
+					"status": "configured",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/highlights/scarlett-johansson_tiff_2025_02014.jpg",
+					"public_id": "highlights/scarlett-johansson_tiff_2025_02014",
+					"secure_url": "https://res.cloudinary.com/dszpm7yps/image/upload/v1798867633/highlights/scarlett-johansson_tiff_2025_02014.jpg",
+					"config": {
+						"config_path": "/Users/jay/Dropbox/github/photos-jaydixit/src/data/homepage-images.js",
+						"metadata_path": "/Users/jay/Dropbox/github/photos-jaydixit/src/data/image-metadata.json",
+						"dimensions": {
+							"width": 2236,
+							"height": 4366
+						}
+					},
+					"verified_at": "2027-01-02T05:27:14.030Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2236,
+				"height": 4366,
+				"long_edge": 4366,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6467be18-7623-4263-ba67-799807938f7e"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:09.711Z",
+				"completed_at": "2027-01-02T05:27:09.842Z"
+			},
+			"portfolio": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:09.843Z",
+				"completed_at": "2027-01-02T05:27:09.846Z"
+			},
+			"commons": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:27:09.846Z"
+			},
+			"cloudinary": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:09.847Z",
+				"completed_at": "2027-01-02T05:27:11.845Z"
+			},
+			"remote-portfolio": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:11.846Z",
+				"completed_at": "2027-01-02T05:27:11.927Z"
+			},
+			"homepage": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:11.927Z",
+				"completed_at": "2027-01-02T05:27:14.032Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:27:14.032Z"
+			},
+			"inventory-commons": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:27:14.033Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:27:14.033Z",
+				"completed_at": "2027-01-02T05:27:14.707Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T05:27:14.707Z"
+}

@@ -22,6 +22,14 @@ Jay answered all of these on December 31. The color corrections haven’t starte
 - The other 25 photos were compared at tmp/color-batch and are done. See the Sundance and Toronto entry above.
 - When you replace a site photo that has a record in ~src/data/photo-publications.json~, update the record’s key to the new file’s SHA-256. Otherwise the photo loses its Commons license and download link. The James Robinson and Conan O’Brien replacements on December 31 missed this step, and both are fixed.
 
+* 2027-01-02 — Scarlett Johansson on the site and nine Commons uploads
+- Scarlett Johansson is on the homepage wall beside Anna Kendrick, and on the Red Carpet index, the TIFF gallery and her own page. All 26 earlier wall photographs keep their size. Demis Hassabis moved up under Stephen Root and Ella Hunt. Jay chose this layout after Claude wrongly told him that another photo had to be removed or shrunk to make room. The rule is beside ~wallEntries~ in index.astro and in the developer reference.
+- Commons: new versions of two Hugh Jackman photos, Brian Cox and Erin Kellyman, and new files for Brian Cox (cropped), Alexandra Shipp and Alexandra Wilkie (cropped), Alexandra Shipp, Scarlett Johansson (cropped) and Erin Kellyman (cropped). All nine match the exports. The plans are in [[file+emacs:/Users/jay/Dropbox/github/photos-jaydixit/output/commons-january-2027/][the January 2027 folder]].
+- Alexandra Shipp’s Wikipedia page now leads with frame 04138.
+- To confirm an upload, ask the Commons API about one file at a time. A single request for several files returned old checksums just after an upload.
+- She is the first TIFF photo that exists only in the remote photo registry, so the framing test now reads her dimensions from there.
+- Nine browser tests were already out of date and also fail against the live site: the Sundance gallery, blog, about and before-and-after pages, the exhibition viewer (two), gallery discovery (two) and exhibition attribution.
+
 * 2027-01-01 — How to continue the photo corrections
 John Hopfield and the 25 Sundance and Toronto photos are done (see the entries above). Hugh Jackman, the crops Jay asked for, and the SXSW 2024 photos are still to do. Show him each new version beside the current one before anything changes on Commons. The photos, names and his notes are under “Photos that still need correcting” in the [[file+emacs:/Users/jay/Dropbox/roam/photography/color-correction-record.org][color correction record]].
 - Before switching catalogs, check that Jay and other sessions have finished in Lightroom. The 25 photos he chose are in the [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-catalogs/2024-H2-sunjay-catalog/][2024 catalog]]. Hugh Jackman is in the [[file+emacs:/Volumes/Pantheon/lightroom/lightroom-catalogs/2026-catalog/][2026 catalog]].

@@ -1,7 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+
+const remotePhotos: { gallery: string; filename: string; width: number; height: number }[] =
+	JSON.parse(readFileSync('src/data/remote-photos.json', 'utf8'));
 
 type SmokeRoute = {
 	name: string;
@@ -256,7 +259,7 @@ test('mobile homepage does not repeat hero photographs in the wall', async ({ pa
 		links.map((link) => link.getAttribute('data-full-src')),
 	);
 
-	await expect(mobileWallLinks).toHaveCount(16);
+	await expect(mobileWallLinks).toHaveCount(17);
 	expect(
 		await page
 			.locator('[data-wall-card][data-mobile-duplicate="true"]')
@@ -265,20 +268,21 @@ test('mobile homepage does not repeat hero photographs in the wall', async ({ pa
 	expect(wallSources.filter((source) => heroSources.includes(source))).toEqual([]);
 	await expect(
 		page.locator('[data-wall-card]:not([data-mobile-duplicate="true"]) .wall-number-mobile'),
-	).toHaveText(Array.from({ length: 16 }, (_, index) => String(index + 1)));
+	).toHaveText(Array.from({ length: 17 }, (_, index) => String(index + 1)));
 
 	for (const [index, caption] of [
 		[8, 'Seth Rogen at the Toronto International Film Festival world premiere of Babies.'],
-		[12, 'Anna Kendrick at the Toronto International Film Festival world premiere of Babies.'],
+		[12, 'Scarlett Johansson at the Toronto International Film Festival in 2025.'],
+		[13, 'Anna Kendrick at the Toronto International Film Festival world premiere of Babies.'],
 	] as const) {
 		await expect(mobileWallCards.nth(index)).toHaveClass(/wall-portrait-feature/);
 		await expect(mobileWallLinks.nth(index)).toHaveAttribute('data-pswp-caption', caption);
 	}
 
 	for (const [index, caption] of [
-		[13, 'Jack Johnson at SXSW 2026'],
-		[14, 'Nobel Peace Prize Torchlight Procession in Oslo, 2024'],
+		[14, 'Jack Johnson at SXSW 2026'],
 		[15, 'Nobel Peace Prize Torchlight Procession in Oslo, 2024'],
+		[16, 'Nobel Peace Prize Torchlight Procession in Oslo, 2024'],
 	] as const) {
 		await expect(mobileWallCards.nth(index)).toHaveClass(/wall-full-landscape/);
 		await expect(mobileWallLinks.nth(index)).toHaveAttribute('data-pswp-caption', caption);
@@ -287,7 +291,7 @@ test('mobile homepage does not repeat hero photographs in the wall', async ({ pa
 	await mobileWallLinks.first().scrollIntoViewIfNeeded();
 	await expect(mobileWallLinks.first()).toBeVisible();
 	await mobileWallLinks.first().click();
-	await expect(page.locator('.pswp__counter')).toHaveText('1 / 16');
+	await expect(page.locator('.pswp__counter')).toHaveText('1 / 17');
 });
 
 for (const route of ['/', '/gallery/red-carpet/sundance/']) {
@@ -390,7 +394,7 @@ test('red-carpet index renders editorial person cards from generated data', asyn
 	await waitForInitialImages(page);
 
 	const cards = page.locator('.rc-card');
-	await expect(cards).toHaveCount(43);
+	await expect(cards).toHaveCount(46);
 	for (const name of ['Ed Helms', 'Rick Hansen', 'Seth Rogen']) {
 		await expect(cards.filter({ hasText: name })).toHaveCount(1);
 	}
@@ -414,14 +418,14 @@ test('TIFF gallery renders the metadata-reviewed set with truthful captions', as
 	await waitForInitialImages(page);
 
 	const cards = page.locator('.masonry-item');
-	await expect(cards).toHaveCount(10);
+	await expect(cards).toHaveCount(13);
 	await expect(
 		page.locator('.masonry-item', {
 			has: page.getByAltText('Jason Bateman at the Toronto Film Festival.'),
 		}),
 	).toHaveCount(1);
 	await expect(
-		page.getByAltText('Jason Bateman, Jude Law, and Ben Jackson at the Toronto Film Festival.'),
+		page.getByAltText('Jason Bateman, Jude Law, Kate Susman, and Ben Jackson at the Toronto Film Festival.'),
 	).toHaveCount(1);
 
 	for (const card of await cards.all()) {
@@ -1034,9 +1038,13 @@ for (const viewport of [
 			}
 		}
 		for (const photo of photos) {
-			const original = await sharp(
-				path.join('src/gallery/photos/red-carpet/tiff', photo.filename),
-			).metadata();
+			const remote = remotePhotos.find(
+				({ gallery, filename }) =>
+					gallery === 'red-carpet/tiff' && filename === photo.filename,
+			);
+			const original =
+				remote ??
+				(await sharp(path.join('src/gallery/photos/red-carpet/tiff', photo.filename)).metadata());
 			const sourceRatio = original.width! / original.height!;
 			const response = await request.get(photo.source);
 			expect(response.ok()).toBe(true);
