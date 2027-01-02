@@ -1,0 +1,552 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T05:52:24.387Z",
+	"approved_at": "2027-01-02T05:52:57.544627Z",
+	"approval_note": "Jay picked each corrected version on tmp/nobel-2024-color, January 2, 2027: David Baker C, John Jumper C, Demis Hassabis at the lectern B, Demis Hassabis with the glass C. Same shots as the files they replace.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/nobel",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 4,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/nobel/david-baker_00970.jpg",
+			"relative_path": "david-baker_00970.jpg",
+			"asset_id": "8f38d96bdd8cdf41a21df0ef56b5786a",
+			"sha256": "45e8796fe8ff469eeeffd419744e9f9a6b4d46074fbf1248db7ec9e29fd2f5f1",
+			"file_size": 13859442,
+			"metadata": {
+				"people": [
+					"David Baker"
+				],
+				"title": "David Baker at the 2024 Nobel Lectures in Stockholm",
+				"caption": "David Baker at the 2024 Nobel Lectures in Stockholm.",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"David Baker",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/2.8",
+					"ISO": "4000",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 04:57:51"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00970. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_45e8796f.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_45e8796f.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "David Baker at the 2024 Nobel Lectures.jpg",
+					"replacement_comment": "Color correction: less purple light on his face",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"WikiPortraits at 2024 Nobel Prizes",
+						"David Baker"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits Nobel 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=David Baker at the 2024 Nobel Lectures in Stockholm.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Nobel 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:WikiPortraits at 2024 Nobel Prizes]]\n[[Category:David Baker]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_45e8796f"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_45e8796f.jpg",
+					"size": "landscape",
+					"caption": "David Baker at the 2024 Nobel Lectures in Stockholm",
+					"public_id": "highlights/unidentified-person_event_2024_45e8796f"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:David Baker at the 2024 Nobel Lectures.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:David_Baker_at_the_2024_Nobel_Lectures.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/David_Baker_at_the_2024_Nobel_Lectures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "d95df4b19e16f3b773caad98d5b05ce6fae8844c",
+						"timestamp": "2024-12-12T01:06:19Z",
+						"width": 4848,
+						"height": 3878,
+						"user": "Jaydixit"
+					},
+					"title": "File:David Baker at the 2024 Nobel Lectures.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:David_Baker_at_the_2024_Nobel_Lectures.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/David_Baker_at_the_2024_Nobel_Lectures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "631d69cb297a0786e3c064f937b0d477f8f98489",
+					"timestamp": "2027-01-02T05:53:12Z",
+					"width": 4844,
+					"height": 3875,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:53:13.961Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4844,
+				"height": 3875,
+				"long_edge": 4844,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "7e429872-60fa-491d-951b-fdc1e530d0fd"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/nobel/demis-hassabis-glass_01457.jpg",
+			"relative_path": "demis-hassabis-glass_01457.jpg",
+			"asset_id": "31f98a5b8bbcbb2abe62c8a9dfe563ce",
+			"sha256": "fb84946dbf1bb57aae1246aae1e5f38d8c720137b87309666d2ad7c7f0aeeb34",
+			"file_size": 16903609,
+			"metadata": {
+				"people": [
+					"Demis Hassabis"
+				],
+				"title": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm",
+				"caption": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm.",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"Demis Hassabis",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/4",
+					"ISO": "6400",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 05:58:52"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01457. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_fb84946d.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_fb84946d.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Demis Hassabis at the 2024 Nobel Lectures 3.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"WikiPortraits at 2024 Nobel Prizes",
+						"Demis Hassabis"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits Nobel 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Demis Hassabis at the 2024 Nobel Lectures in Stockholm.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Nobel 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:WikiPortraits at 2024 Nobel Prizes]]\n[[Category:Demis Hassabis]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_fb84946d"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_fb84946d.jpg",
+					"size": "landscape",
+					"caption": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm",
+					"public_id": "highlights/unidentified-person_event_2024_fb84946d"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Demis Hassabis at the 2024 Nobel Lectures 3.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_the_2024_Nobel_Lectures_3.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Demis_Hassabis_at_the_2024_Nobel_Lectures_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "092a9c869d59e6e692ba512fc758c4857ca3339d",
+						"timestamp": "2024-12-12T01:04:04Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Demis Hassabis at the 2024 Nobel Lectures 3.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_the_2024_Nobel_Lectures_3.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Demis_Hassabis_at_the_2024_Nobel_Lectures_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "cc56ba5f0ed1b5f25e1da1b1e5dbc02030337ca7",
+					"timestamp": "2027-01-02T05:53:33Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:53:36.105Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "67219388-2ffc-4047-9675-fbe24dd6e0a2"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/nobel/demis-hassabis_01232.jpg",
+			"relative_path": "demis-hassabis_01232.jpg",
+			"asset_id": "4061ccaf4dc75edf873f47a634ee0be3",
+			"sha256": "7688872a2121f73ec29f62b2883c76f4c72e884f11f7a264e665b0928f44f95d",
+			"file_size": 7230046,
+			"metadata": {
+				"people": [
+					"Demis Hassabis"
+				],
+				"title": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm",
+				"caption": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm.",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"Demis Hassabis",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/4",
+					"ISO": "3200",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 05:35:48"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01232. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_7688872a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_7688872a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm - photographed by Jay Dixit - 01232.jpg",
+					"replacement_comment": "Color correction: less purple light on his face",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"WikiPortraits at 2024 Nobel Prizes",
+						"Demis Hassabis"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits Nobel 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Demis Hassabis at the 2024 Nobel Lectures in Stockholm.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Nobel 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:WikiPortraits at 2024 Nobel Prizes]]\n[[Category:Demis Hassabis]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_7688872a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_7688872a.jpg",
+					"size": "landscape",
+					"caption": "Demis Hassabis at the 2024 Nobel Lectures in Stockholm",
+					"public_id": "highlights/unidentified-person_event_2024_7688872a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Demis Hassabis at the 2024 Nobel Lectures in Stockholm - photographed by Jay Dixit - 01232.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_the_2024_Nobel_Lectures_in_Stockholm_-_photographed_by_Jay_Dixit_-_01232.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Demis_Hassabis_at_the_2024_Nobel_Lectures_in_Stockholm_-_photographed_by_Jay_Dixit_-_01232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "acfbc5bc6c6fbfd69465fa837edf06c0a08899b0",
+						"timestamp": "2026-10-10T23:36:38Z",
+						"width": 3000,
+						"height": 2400,
+						"user": "Jaydixit"
+					},
+					"title": "File:Demis Hassabis at the 2024 Nobel Lectures in Stockholm - photographed by Jay Dixit - 01232.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis_at_the_2024_Nobel_Lectures_in_Stockholm_-_photographed_by_Jay_Dixit_-_01232.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Demis_Hassabis_at_the_2024_Nobel_Lectures_in_Stockholm_-_photographed_by_Jay_Dixit_-_01232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "b1013805982791ea187ee6453f5413b0245f61ec",
+					"timestamp": "2027-01-02T05:53:42Z",
+					"width": 3965,
+					"height": 3172,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:53:44.297Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 3965,
+				"height": 3172,
+				"long_edge": 3965,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "2884900a-2b48-43c2-82bc-06afc3529d57"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/nobel/john-jumper_01530.jpg",
+			"relative_path": "john-jumper_01530.jpg",
+			"asset_id": "eb70f3720124e78d647af9c4377d1471",
+			"sha256": "7d2f4dcbb4dd2f7f92670f181bf2694868cbe860be8fdceb692739679a096cab",
+			"file_size": 3230296,
+			"metadata": {
+				"people": [
+					"John M. Jumper"
+				],
+				"title": "John M. Jumper at the 2024 Nobel Lectures in Stockholm",
+				"caption": "John M. Jumper at the 2024 Nobel Lectures in Stockholm.",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"John M. Jumper",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/4",
+					"ISO": "3200",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 06:01:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": true,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 01530. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_7d2f4dcb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_7d2f4dcb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "John M. Jumper presenting his Nobel Lecture at the 2024 Nobel Prizes.jpg",
+					"replacement_comment": "Color correction: less purple light on his face",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"WikiPortraits at 2024 Nobel Prizes",
+						"John M. Jumper"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits Nobel 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=John M. Jumper at the 2024 Nobel Lectures in Stockholm.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Nobel 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:WikiPortraits at 2024 Nobel Prizes]]\n[[Category:John M. Jumper]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_7d2f4dcb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_7d2f4dcb.jpg",
+					"size": "portrait",
+					"caption": "John M. Jumper at the 2024 Nobel Lectures in Stockholm",
+					"public_id": "highlights/unidentified-person_event_2024_7d2f4dcb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:John M. Jumper presenting his Nobel Lecture at the 2024 Nobel Prizes.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:John_M._Jumper_presenting_his_Nobel_Lecture_at_the_2024_Nobel_Prizes.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/John_M._Jumper_presenting_his_Nobel_Lecture_at_the_2024_Nobel_Prizes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f54303e88c2ecc7d610f77cf656e1476c9d80b25",
+						"timestamp": "2026-08-22T10:42:33Z",
+						"width": 2400,
+						"height": 3000,
+						"user": "Jaydixit"
+					},
+					"title": "File:John M. Jumper presenting his Nobel Lecture at the 2024 Nobel Prizes.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:John_M._Jumper_presenting_his_Nobel_Lecture_at_the_2024_Nobel_Prizes.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/John_M._Jumper_presenting_his_Nobel_Lecture_at_the_2024_Nobel_Prizes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f54c97a2bc42d3e4e4f6084fea591415d3456525",
+					"timestamp": "2027-01-02T05:53:48Z",
+					"width": 1884,
+					"height": 2355,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T05:53:50.152Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 1884,
+				"height": 2355,
+				"long_edge": 2355,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			},
+			"inventory_id": "9cbc09f2-1a2e-4281-9f97-cdb589540b70"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:53:01.967Z",
+				"completed_at": "2027-01-02T05:53:03.130Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:53:03.130Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:53:03.131Z",
+				"completed_at": "2027-01-02T05:53:50.154Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:53:50.155Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:53:50.155Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:53:50.155Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T05:53:50.156Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:53:50.156Z",
+				"completed_at": "2027-01-02T05:55:06.616Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T05:55:06.625Z",
+				"completed_at": "2027-01-02T05:55:07.482Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T05:55:07.485Z"
+}

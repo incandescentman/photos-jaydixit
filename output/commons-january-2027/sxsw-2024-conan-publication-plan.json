@@ -1,0 +1,4080 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T06:03:01.925Z",
+	"approved_at": "2027-01-02T06:03:24.575986Z",
+	"approval_note": "Jay picked each version on tmp/sxsw-2024-color, January 2, 2027: Conan O'Brien well-lit B, darker C, Nick Kroll B, ASSSSCAT B. Same shots as the files they replace.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 34,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06624.jpg",
+			"relative_path": "conan-obrien-sxsw_06624.jpg",
+			"asset_id": "ab238f5b30b64e9b422311969fd3af5b",
+			"sha256": "19ffa39c692bb54a418933244716ad10b0afcd71dd53addf83d496138128a143",
+			"file_size": 14926311,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/3.5",
+					"ISO": "400",
+					"Focal length": "81 mm",
+					"Captured": "2024:03:09 15:34:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06624. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_19ffa39c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_19ffa39c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06624.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_19ffa39c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_19ffa39c.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien in conversation with Nick Kroll at South by Southwest 2024",
+					"public_id": "highlights/unidentified-person_event_2024_19ffa39c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06624.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06624.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "8d6fbc9e86d08afcb38335ada68d2fcc13c8ef31",
+						"timestamp": "2024-03-11T03:02:41Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06624.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06624.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "afba67963106a867452d16dc3766d561230595dd",
+					"timestamp": "2027-01-02T06:07:08Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:08:00.832Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1969b85f-3d2c-4a7e-a792-d2e63e5eff69"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06631.jpg",
+			"relative_path": "conan-obrien-sxsw_06631.jpg",
+			"asset_id": "2df49fc1cb0e44ab52090921c087cb60",
+			"sha256": "8bf673cd23b4fce95d1153de1aa99116a86aa829f49bbb3a6084914d669625fc",
+			"file_size": 16193133,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/3.5",
+					"ISO": "640",
+					"Focal length": "93 mm",
+					"Captured": "2024:03:09 15:35:00"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06631. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_8bf673cd.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8bf673cd.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06631.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_8bf673cd"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_8bf673cd.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien speaking at South by Southwest 2024",
+					"public_id": "highlights/unidentified-person_event_2024_8bf673cd"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06631.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06631.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06631.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "8115c5b177e3e0213a2fb6b6e762502ad491b5f2",
+						"timestamp": "2024-03-11T03:03:02Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06631.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06631.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06631.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "82b63e943a08b3fa332a628bd387339ef529e9f2",
+					"timestamp": "2027-01-02T06:08:11Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:09:01.113Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "83c61d1f-a8ff-4f1c-8177-693e18cdeb89"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06701.jpg",
+			"relative_path": "conan-obrien-sxsw_06701.jpg",
+			"asset_id": "332d68b7337f9ea3b2c4c020f27f8ffd",
+			"sha256": "e9d65b5026515ca5456fc31923c4fc001a6a63f9d3f0eca31213914341ff8c7d",
+			"file_size": 17454299,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 15:36:22"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06701. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_e9d65b50.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_e9d65b50.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06701.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_e9d65b50"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_e9d65b50.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_e9d65b50"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06701.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06701.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "d1ba3da22cf0e3e38e4ef70c1145f2d86dec1d1c",
+						"timestamp": "2024-03-11T03:04:00Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06701.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06701.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4032cf8a0ec58c907eead391a12f549d62fd73b5",
+					"timestamp": "2027-01-02T06:09:18Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:09:20.167Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "89e8d41a-099e-404c-b0bc-7cc2831ac50b"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06733.jpg",
+			"relative_path": "conan-obrien-sxsw_06733.jpg",
+			"asset_id": "cba20490f21c775b77bf9308934a82fc",
+			"sha256": "fd6357f08ec7357bf75d5c02b72de139fdda755a0575315e0872956653757448",
+			"file_size": 16381488,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 15:36:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06733. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_fd6357f0.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_fd6357f0.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06733.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_fd6357f0"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_fd6357f0.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien speaking at South by Southwest 2024",
+					"public_id": "highlights/unidentified-person_event_2024_fd6357f0"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06733.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06733.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06733.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "61c49e13f33262f00ce147c9210708922fd9c3ea",
+						"timestamp": "2024-03-11T03:04:23Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06733.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06733.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06733.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "da0bf108b1d67cd883f66572ccdf2931082fd79f",
+					"timestamp": "2027-01-02T06:09:29Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:09:30.315Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "325cfa1a-a8bf-41bf-a1e0-9d72dc429147"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06790.jpg",
+			"relative_path": "conan-obrien-sxsw_06790.jpg",
+			"asset_id": "0b2fedd73281554695906030e6a89ecb",
+			"sha256": "aa30ef63ade3f6d2287c20e4d82c269661ee7ee40993ac2c646db49640504d89",
+			"file_size": 16688792,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 15:52:53"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06790. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_aa30ef63.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_aa30ef63.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06790.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_aa30ef63"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_aa30ef63.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_aa30ef63"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06790.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06790.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "ec21a23010f264f4de6387130d4823fc223bdcce",
+						"timestamp": "2024-03-11T03:05:11Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06790.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06790.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "5853fbddf1ab83f9fce3085016e3b6ea17d0e8a4",
+					"timestamp": "2027-01-02T06:09:49Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:10:20.866Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "8f8742a9-7598-4bfe-b515-76552e61b79c"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06837.jpg",
+			"relative_path": "conan-obrien-sxsw_06837.jpg",
+			"asset_id": "c8b9464f2ffdee14b67bf980df042243",
+			"sha256": "78baf6376cb3bd625413d68ed53e54881437d82209384da6357502589ae29d28",
+			"file_size": 16675362,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "800",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:03:36"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06837. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_78baf637.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_78baf637.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06837.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_78baf637"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_78baf637.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_78baf637"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06837.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06837.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "4d890196a1236eb7d757e28afb9bf997c2fad078",
+						"timestamp": "2024-03-11T03:05:34Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06837.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06837.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4f75411d1a10cd1f3b750df70f3cc9eeb065bc58",
+					"timestamp": "2027-01-02T06:10:31Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:10:32.487Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e81cdf05-4074-4663-ba77-202a7f875772"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06846.jpg",
+			"relative_path": "conan-obrien-sxsw_06846.jpg",
+			"asset_id": "9a761f8da59eb0c825ceb5f2d1866577",
+			"sha256": "0752929adf925959b73cb434c4d4310f7b078fb4ef06a56ea34e16e522e61aa8",
+			"file_size": 17032169,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:05:09"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06846. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_0752929a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0752929a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06846.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_0752929a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_0752929a.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_0752929a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06846.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06846.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "32428c1d7ebc9a5136cbabdb498b1117e027372a",
+						"timestamp": "2024-03-11T03:05:54Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06846.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06846.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "01888797ec294b288dcd2a838accbfd13e8abc3d",
+					"timestamp": "2027-01-02T06:10:44Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:10:46.379Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "7ea13201-7ef2-4f06-b2b2-f29bd348d5f9"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_06971.jpg",
+			"relative_path": "conan-obrien-sxsw_06971.jpg",
+			"asset_id": "f8c4d3685b4bf8fc0fd367a10198ed55",
+			"sha256": "930e7f2c123c82dbeeb21f7627c9695591ba6efb95bf3dd0687a465567a8679f",
+			"file_size": 19248084,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1600",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:07:43"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06971. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_930e7f2c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_930e7f2c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06971.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_930e7f2c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_930e7f2c.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_930e7f2c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06971.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06971.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "557c7bac6f87c533f7a44e89cff8b2991d164fbe",
+						"timestamp": "2024-03-11T03:06:22Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06971.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06971.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "a9fc59b23b822ce3279ee20eab61a59cfe010616",
+					"timestamp": "2027-01-02T06:10:56Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:10:58.562Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "55c8af04-3334-48e6-84d1-afa024d26718"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07032.jpg",
+			"relative_path": "conan-obrien-sxsw_07032.jpg",
+			"asset_id": "c935e6801f147ae33f0e722861beb4d5",
+			"sha256": "59f745ead73845123b8fc8c3a9e2215bdcb56b67a4f797132c2c1b2aa0fd60b4",
+			"file_size": 15909776,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:12:40"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07032. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_59f745ea.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_59f745ea.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07032.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_59f745ea"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_59f745ea.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_59f745ea"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07032.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07032.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "50db3de96d113923a42dad791c6af7ebd2c080b2",
+						"timestamp": "2024-03-11T03:06:41Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07032.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07032.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "0d3c190f6293e667789919dccace2a35aa2742dd",
+					"timestamp": "2027-01-02T06:11:26Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:11:30.725Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e64d3a48-6a43-465e-aa1a-4b45cb42b96e"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07035.jpg",
+			"relative_path": "conan-obrien-sxsw_07035.jpg",
+			"asset_id": "7c2fd874e21ff9f6bbde3432e65331e5",
+			"sha256": "e7974bc463711d0101af5d665c5120f6d914d96a942de2b1ca267b17bcc086d5",
+			"file_size": 17019051,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:12:41"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07035. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_e7974bc4.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_e7974bc4.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07035.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_e7974bc4"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_e7974bc4.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien speaking at South by Southwest 2024",
+					"public_id": "highlights/unidentified-person_event_2024_e7974bc4"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07035.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07035.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "9fbd80f8257746b41284a343474af6eb97325f3c",
+						"timestamp": "2024-03-11T02:32:52Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07035.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07035.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f7fcef3562be0094231fd54c1036afc7c9fd308f",
+					"timestamp": "2027-01-02T06:11:47Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:11:49.111Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a4558853-a11f-4601-9aaa-a284d8543767"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07090.jpg",
+			"relative_path": "conan-obrien-sxsw_07090.jpg",
+			"asset_id": "b55df540cac7effbbcfd12cba8a92ed3",
+			"sha256": "5a1047234379f698232232c4358573be89c611d95bb9747e700bc019d771275f",
+			"file_size": 17053167,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:21:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07090. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_5a104723.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_5a104723.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07090.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_5a104723"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_5a104723.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_5a104723"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07090.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07090.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "380e5df9fbf760e465a7652ca74abdec1e30b486",
+						"timestamp": "2024-03-11T03:07:08Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07090.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07090.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6de5d534f6f144208afa03b3f72f75b41ce84f2a",
+					"timestamp": "2027-01-02T06:12:06Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:12:08.502Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "3f039ba6-afbb-4896-9029-cfbfb9f657ac"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07123.jpg",
+			"relative_path": "conan-obrien-sxsw_07123.jpg",
+			"asset_id": "aa62c4942c94c57fa9e83a034b8de9da",
+			"sha256": "ccd873f0227256e06f7bd6c9220d667f73101f12b6d24ae205ab698537d5ff90",
+			"file_size": 17348751,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:23:16"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07123. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_ccd873f0.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_ccd873f0.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07123.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_ccd873f0"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_ccd873f0.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_ccd873f0"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07123.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07123.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "bea7e1ab340ce864aa66cf5a12dc20a7ab593552",
+						"timestamp": "2024-03-11T03:07:31Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07123.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07123.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "7fd3e676ec49712a5eb20ce04bf9493044e7bb29",
+					"timestamp": "2027-01-02T06:12:28Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:12:30.171Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6738fb50-fc74-4b6a-ae0e-662142e9a748"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07125.jpg",
+			"relative_path": "conan-obrien-sxsw_07125.jpg",
+			"asset_id": "2f09467eef37f8cbbaf9d7c6a952de5c",
+			"sha256": "74d4d56fe7c191d258d7a07c0e85e653449c649e82e73777f35549d89b582fb2",
+			"file_size": 18169553,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1250",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:23:20"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07125. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_74d4d56f.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_74d4d56f.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07125.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_74d4d56f"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_74d4d56f.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_74d4d56f"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07125.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07125.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "3c403c7dd7260951a8424362840912543fccfddb",
+						"timestamp": "2024-03-11T03:07:55Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07125.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07125.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "b825400d519aec73e5170ffd53edf77f90323b3f",
+					"timestamp": "2027-01-02T06:12:38Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:12:40.054Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a6a15462-dbc3-4725-b1c0-0356ba1d5653"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07137.jpg",
+			"relative_path": "conan-obrien-sxsw_07137.jpg",
+			"asset_id": "0a76a30ad1a6a3300d3561d4efe5a5be",
+			"sha256": "47518b0a70104ca7c7354411a41fd9902bbfa6219767bb45f8b3f3dbaf0fd78b",
+			"file_size": 15548297,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "109 mm",
+					"Captured": "2024:03:09 16:23:46"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07137. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_47518b0a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_47518b0a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07137.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_47518b0a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_47518b0a.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_47518b0a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07137.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07137.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "01df7d0f371acc1ebd0dfdda66b1398246375b85",
+						"timestamp": "2024-03-11T03:08:25Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07137.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07137.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07137.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4b26933824d3948c007fc4dff4e2788c2856ea77",
+					"timestamp": "2027-01-02T06:12:49Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:12:50.769Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "c94ee6e7-afaf-4790-b41e-2d78948655f6"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07139.jpg",
+			"relative_path": "conan-obrien-sxsw_07139.jpg",
+			"asset_id": "0149dd9021ef02f646977f9a47e891cd",
+			"sha256": "edcd9befe2ca8032c22e05c00db1dcff8747eb39125c638f6cbfa7d752f581da",
+			"file_size": 16754021,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "109 mm",
+					"Captured": "2024:03:09 16:23:46"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07139. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_edcd9bef.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_edcd9bef.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07139.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_edcd9bef"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_edcd9bef.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_edcd9bef"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07139.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07139.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "be101c3ba5f7bbc03e6bd7c608dd6c35b4fe8ddb",
+						"timestamp": "2024-03-11T03:08:57Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07139.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07139.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "c1e9c46eac4199e6d532eeafbe8e8913bfab4ec3",
+					"timestamp": "2027-01-02T06:13:09Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:13:11.094Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "1a38e940-a775-4930-9f6f-87ff791d9d31"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07148.jpg",
+			"relative_path": "conan-obrien-sxsw_07148.jpg",
+			"asset_id": "9022b5b38574cf2acbf4b6628dbf349b",
+			"sha256": "0c1b1b5676b40f5e2db1525537a67309ae2bfeb11ebb6452618a13bf632aa275",
+			"file_size": 14292021,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "105 mm",
+					"Captured": "2024:03:09 16:23:56"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07148. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_0c1b1b56.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0c1b1b56.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07148.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_0c1b1b56"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_0c1b1b56.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_0c1b1b56"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07148.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07148.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "0fcb865eb31d7ee826f41d1dbd581f93a6e97f53",
+						"timestamp": "2024-03-11T03:09:48Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07148.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07148.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "3ab386d8eeb193b258ea8eff9497d2b7814e6cdf",
+					"timestamp": "2027-01-02T06:13:20Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:13:21.795Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e38d9a80-b7c5-433e-8914-86bb2cd2fed5"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07150.jpg",
+			"relative_path": "conan-obrien-sxsw_07150.jpg",
+			"asset_id": "b18a27bdf7aba5c78cc63898ecc6747a",
+			"sha256": "92ec6ab87bd15c0bf39a8a13845f6ec8585ea32303b4b84ec65295bbb791c4e5",
+			"file_size": 14334279,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "105 mm",
+					"Captured": "2024:03:09 16:23:56"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07150. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_92ec6ab8.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_92ec6ab8.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07150.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_92ec6ab8"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_92ec6ab8.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_92ec6ab8"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07150.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07150.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "fb9ed7ec3d2370b060d8547b02de76c04d1fea90",
+						"timestamp": "2024-03-11T03:10:05Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07150.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07150.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "8e436f2c2345df7f43045b5f83464f893962a509",
+					"timestamp": "2027-01-02T06:13:29Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:13:31.137Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "02b75fce-78be-443c-9531-94b95abfbdab"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07153.jpg",
+			"relative_path": "conan-obrien-sxsw_07153.jpg",
+			"asset_id": "1f0a4e0f7211c2d70e13091c4638c0aa",
+			"sha256": "9214c9359af815b9bbdddd3542c7e4b09d3cbd54e9243f60ebaac08467a79be1",
+			"file_size": 15313183,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "74 mm",
+					"Captured": "2024:03:09 16:23:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07153. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_9214c935.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_9214c935.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07153.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_9214c935"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_9214c935.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_9214c935"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07153.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07153.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "75336a528cc5fc77a11d186feaf26d18737bdb40",
+						"timestamp": "2024-03-11T03:10:24Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07153.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07153.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "151f060bc3c3c9b01612af6d9062eb4f6379e0f8",
+					"timestamp": "2027-01-02T06:13:54Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:13:56.406Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "7c92c85b-11f9-416f-a764-12b3e30c994b"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07154.jpg",
+			"relative_path": "conan-obrien-sxsw_07154.jpg",
+			"asset_id": "dac25df8f58d49963740e21cabe86415",
+			"sha256": "5dce83607f2dbe354b861627bc7d1e5d8f6b66346dac2a938edae5e7bf9ab257",
+			"file_size": 15658358,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "74 mm",
+					"Captured": "2024:03:09 16:23:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07154. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_5dce8360.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_5dce8360.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07154.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_5dce8360"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_5dce8360.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_5dce8360"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07154.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07154.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f81eecad001ac226c39150ea5927438c341962da",
+						"timestamp": "2024-03-11T03:10:46Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07154.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07154.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07154.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d7f82aaea25da39059d63722289067b29f25637d",
+					"timestamp": "2027-01-02T06:14:06Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:14:07.684Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "467b655a-37f4-459b-bc57-cba69c23203a"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07155.jpg",
+			"relative_path": "conan-obrien-sxsw_07155.jpg",
+			"asset_id": "c0ee5a100093c75108641bb62d9c9487",
+			"sha256": "f9ac30698f60377763389f24f55a13cf748df0d65a1af66c369940abffcf76fe",
+			"file_size": 15929360,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "74 mm",
+					"Captured": "2024:03:09 16:23:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07155. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_f9ac3069.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_f9ac3069.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07155.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_f9ac3069"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_f9ac3069.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_f9ac3069"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07155.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07155.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "36e7bd10c077b63c5d71bd1cca56792c173a1f97",
+						"timestamp": "2024-03-11T03:11:08Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07155.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07155.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4079c52b7a93ad00bb1374dc659717875b7e7cba",
+					"timestamp": "2027-01-02T06:14:24Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:14:26.078Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "c875ee72-6440-4350-a77e-4f983f4637f3"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07156.jpg",
+			"relative_path": "conan-obrien-sxsw_07156.jpg",
+			"asset_id": "afe4a52699f6719f9ccd6c28c5cf786f",
+			"sha256": "b70424417b309cad49ace9305dcfe07b154dc04dc054c85f6bf915c4f95ea216",
+			"file_size": 15904752,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "74 mm",
+					"Captured": "2024:03:09 16:23:57"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07156. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_b7042441.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_b7042441.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07156.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_b7042441"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_b7042441.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_b7042441"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07156.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07156.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "a98a2839c316a1c08345dac2191397cca4ac4562",
+						"timestamp": "2024-03-11T03:11:27Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07156.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07156.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07156.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "a209cd81a85431b0ac33596858cb64d74729c56d",
+					"timestamp": "2027-01-02T06:14:33Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:14:35.385Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "aad25b6a-41e9-4952-8c72-130d294cd554"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07159.jpg",
+			"relative_path": "conan-obrien-sxsw_07159.jpg",
+			"asset_id": "e7ced2dae291907e8a61d2ad9d7a0add",
+			"sha256": "48e05835c97e74a06d6e3a218d0526997026afffbc68478d3de443d5fc08504e",
+			"file_size": 16345600,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:23:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07159. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_48e05835.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_48e05835.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07159.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_48e05835"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_48e05835.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_48e05835"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07159.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07159.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "779f01b75bbf6784798ddba1a92de127e9b44bb0",
+						"timestamp": "2024-03-11T03:11:50Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07159.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07159.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "bca95b05d899e6676cf8d1585b642e3db1861487",
+					"timestamp": "2027-01-02T06:14:43Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:14:44.392Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "def9bb75-58d7-460e-a65c-8b8bae1cbab8"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07160.jpg",
+			"relative_path": "conan-obrien-sxsw_07160.jpg",
+			"asset_id": "c9ab839e21ab00109e456c9af6aadd1c",
+			"sha256": "e5031067b4611833f31d11a9ea3e52032a40c839d700aa0db090450b93a56e79",
+			"file_size": 16434478,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:23:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07160. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_e5031067.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_e5031067.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07160.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_e5031067"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_e5031067.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_e5031067"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07160.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07160.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "47be96030ee8b088f3cd6797a3aba1198b241cf7",
+						"timestamp": "2024-03-11T03:12:11Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07160.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07160.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "187d5e4734c902e04d4aa128f25abcbaabc37b1a",
+					"timestamp": "2027-01-02T06:14:59Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:15:01.080Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "aebd5473-c35e-48c6-84e8-47762212e8d3"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07161.jpg",
+			"relative_path": "conan-obrien-sxsw_07161.jpg",
+			"asset_id": "ff474eb4054a7b1d42f2d920455ebaf8",
+			"sha256": "c86198ca363e8f8c7b251580251a66abb7f70b7b52f424f84e9ab0e982fe2d62",
+			"file_size": 15780522,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:23:58"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07161. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_c86198ca.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_c86198ca.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07161.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_c86198ca"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_c86198ca.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_c86198ca"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07161.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07161.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "4a7c3bdda85b0bad4f95b5328acd0b08b8fdd5c3",
+						"timestamp": "2024-03-11T03:12:30Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07161.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07161.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "341220a308a36aa2fd8bb80bf39a1c2508c718a0",
+					"timestamp": "2027-01-02T06:15:23Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:15:24.510Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "90ac2f5f-a753-422f-8f0e-3f442faeb402"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07163.jpg",
+			"relative_path": "conan-obrien-sxsw_07163.jpg",
+			"asset_id": "c3bb8194ea0072aec5e6387398022cf7",
+			"sha256": "db85f9f3a78dc5a34c3fe606ec8031be3d6c93204a8e02a87ba674edc1403920",
+			"file_size": 14819173,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:00"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07163. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_db85f9f3.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_db85f9f3.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07163.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_db85f9f3"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_db85f9f3.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_db85f9f3"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07163.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07163.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "0594a441c036dbb382574bbce358bd40d341de95",
+						"timestamp": "2024-03-11T03:13:11Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07163.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07163.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "13e93428f1b89527e0083ac8afd84c4523da5526",
+					"timestamp": "2027-01-02T06:15:31Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:15:32.935Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "d94d05da-62cd-4825-b341-8311620ca88d"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07164.jpg",
+			"relative_path": "conan-obrien-sxsw_07164.jpg",
+			"asset_id": "3d6a1aae22074a50de519e7ef73d64f7",
+			"sha256": "78f72c40532b32acb7c6ddb0b92733fda32088a6423f6a015f471afc74719c11",
+			"file_size": 14816641,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:00"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07164. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_78f72c40.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_78f72c40.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07164.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_78f72c40"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_78f72c40.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_78f72c40"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07164.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07164.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "6ccb9b7442487a1a9dfa810440b3c47b64fa1c05",
+						"timestamp": "2024-03-11T03:13:36Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07164.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07164.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07164.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "a60a7e83130bfdd2995183cb6af58c6ab80ea789",
+					"timestamp": "2027-01-02T06:15:51Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:15:52.786Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "311f166e-7cbb-4b27-85d6-5a47ae548dc6"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07165.jpg",
+			"relative_path": "conan-obrien-sxsw_07165.jpg",
+			"asset_id": "835b9d364472a920e82060579c30daca",
+			"sha256": "46e72d1861ffa30a8112d79b85ec80723e88e82d5e678c9ebe3eb486b39606a3",
+			"file_size": 14499628,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:00"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07165. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_46e72d18.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_46e72d18.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07165.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_46e72d18"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_46e72d18.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_46e72d18"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07165.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07165.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "5e22b0d31993baca13f05d1d4b9c60ad7a0e7674",
+						"timestamp": "2024-03-11T03:13:54Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07165.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07165.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07165.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "3972a3dc53b529e4cf86aeb491d2929d24199c68",
+					"timestamp": "2027-01-02T06:16:04Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:16:05.916Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "cff34e60-fe63-4137-970a-d23585628264"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07173.jpg",
+			"relative_path": "conan-obrien-sxsw_07173.jpg",
+			"asset_id": "b4067a1ece54d90a28222e43708dabeb",
+			"sha256": "3557b6051b5707f5b20c0340a871bd8d63ccbb43d28fceb305f0db11db5a12ef",
+			"file_size": 14867060,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07173. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_3557b605.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_3557b605.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07173.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_3557b605"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_3557b605.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_3557b605"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07173.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07173.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "b63323ba1e29b162caf1a6a97a73075bface86f7",
+						"timestamp": "2024-03-11T03:14:11Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07173.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07173.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "cf6bdbe5de0c6d1b46a62e4f9d8480f183f41ddf",
+					"timestamp": "2027-01-02T06:16:19Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:16:20.796Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "3151eb4d-f526-4ab3-9799-d7d0fe2fdd85"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07174.jpg",
+			"relative_path": "conan-obrien-sxsw_07174.jpg",
+			"asset_id": "af670bbf786c24b434ef81c4ea484a3d",
+			"sha256": "37867b0495b8eaa6dd34c1592ad2ab4bd40961683a6a26d5047e958206288b15",
+			"file_size": 15021011,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07174. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_37867b04.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_37867b04.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07174.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_37867b04"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_37867b04.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_37867b04"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07174.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07174.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "252b6ddf2621c654bf756ea4f825ed229a40b2a0",
+						"timestamp": "2024-03-11T03:14:31Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07174.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07174.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "ab965f2cb1b502785fd14b036e736cbefec08ad9",
+					"timestamp": "2027-01-02T06:16:27Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:16:29.088Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "4e97ef31-7254-4a43-816a-7c31b5ac71b0"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07175.jpg",
+			"relative_path": "conan-obrien-sxsw_07175.jpg",
+			"asset_id": "2a3fb7bef006b82697b733c91271e18b",
+			"sha256": "cc77aaba4ab82589989aca078d0e5d7718f67b7dc825d25d9fdca1d16e996d7d",
+			"file_size": 15301177,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07175. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_cc77aaba.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_cc77aaba.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07175.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_cc77aaba"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_cc77aaba.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_cc77aaba"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07175.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07175.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "cf04b6e8b3c0cd076b6af11927519536c25642a4",
+						"timestamp": "2024-03-11T03:14:49Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07175.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07175.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "37d5674cff0f66dc21e0b09c4ada306abc43aaab",
+					"timestamp": "2027-01-02T06:16:41Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:16:42.928Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "8b50848f-fa19-40ac-8232-065496d3912d"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07176.jpg",
+			"relative_path": "conan-obrien-sxsw_07176.jpg",
+			"asset_id": "75b137c12e1bdddf6ee220727bcaf371",
+			"sha256": "96686dc3d781358051429878204b8b5497e388fe53b25ec22fa1425490e2ac06",
+			"file_size": 15165008,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07176. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_96686dc3.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_96686dc3.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07176.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_96686dc3"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_96686dc3.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_96686dc3"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07176.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07176.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "4c9a0b97e820d0d40e56a25d10d6980b1e0c158b",
+						"timestamp": "2024-03-11T03:15:06Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07176.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07176.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d8a17d3fc353c85b3fe4a3e6af6f5bd1fa9b9702",
+					"timestamp": "2027-01-02T06:16:52Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:16:54.246Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "4c838588-2568-494b-afd1-663df3aa0f45"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07177.jpg",
+			"relative_path": "conan-obrien-sxsw_07177.jpg",
+			"asset_id": "0976a1552283ff8962084acbb25c549b",
+			"sha256": "8d9d3f0a6a7f1f4e5d7a7a76cdee6543349b97a5d08a45ab607590b4b9a4d559",
+			"file_size": 15645550,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07177. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_8d9d3f0a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_8d9d3f0a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07177.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_8d9d3f0a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_8d9d3f0a.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_8d9d3f0a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07177.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07177.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "33b634d18e4a9a0e5fbaf5f9af160986a9da9d49",
+						"timestamp": "2024-03-11T03:15:23Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07177.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07177.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "bd5b9b92962550afdaf8a11112917a83caa231ec",
+					"timestamp": "2027-01-02T06:17:04Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:17:05.992Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "c734901e-6b00-40a5-8be3-1a65f789a292"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07178.jpg",
+			"relative_path": "conan-obrien-sxsw_07178.jpg",
+			"asset_id": "ef57e63cb36246bfa7d8b78c0c0dd254",
+			"sha256": "fa7a5f00038af9ea50c6d506b6138009ac18b71781e8056027de244c7b579811",
+			"file_size": 15456748,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "800",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:03"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07178. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_fa7a5f00.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_fa7a5f00.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07178.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_fa7a5f00"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_fa7a5f00.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_fa7a5f00"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07178.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07178.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "833a5f43b4ac341c63392572ec3d6df3ed47c94f",
+						"timestamp": "2024-03-11T03:15:39Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07178.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07178.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07178.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6104cae43bd27fd02f265e7f9cf60f4686f41d5b",
+					"timestamp": "2027-01-02T06:18:21Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:18:23.550Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "dc9eda05-b204-4bc7-9deb-440cc4fb1707"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-conan/conan-obrien-sxsw_07180.jpg",
+			"relative_path": "conan-obrien-sxsw_07180.jpg",
+			"asset_id": "16a12cc1313ebe8ab9ba4059f1c747ee",
+			"sha256": "e712ae118e9e16ab99454414017fcd66c574d3ecd18cc4f32dc73a46d00a05a5",
+			"file_size": 15511790,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 16:24:04"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07180. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_e712ae11.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_e712ae11.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07180.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_e712ae11"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_e712ae11.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_e712ae11"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07180.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07180.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f3516cc1ae0a010c0a30b0a97c50adc804c32898",
+						"timestamp": "2024-03-11T03:15:57Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07180.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07180.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07180.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f57c328115d19c0209c89c99252e0868bac9f663",
+					"timestamp": "2027-01-02T06:18:33Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:18:34.814Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "ba81b5c6-e35e-459d-b91c-102a926ac784"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:18:10.345Z",
+				"completed_at": "2027-01-02T06:18:14.187Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:18:14.189Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:18:14.190Z",
+				"completed_at": "2027-01-02T06:18:34.825Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:18:34.826Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:18:34.827Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:18:34.828Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:18:34.829Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:18:34.830Z",
+				"completed_at": "2027-01-02T06:21:03.729Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:21:03.740Z",
+				"completed_at": "2027-01-02T06:21:04.480Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T06:21:04.481Z"
+}

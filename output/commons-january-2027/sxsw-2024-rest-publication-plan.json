@@ -1,0 +1,2782 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T06:06:06.318Z",
+	"approved_at": "2027-01-02T06:06:06.365040Z",
+	"approval_note": "Jay picked each version on tmp/sxsw-2024-color, January 2, 2027: Conan O'Brien well-lit B, darker C, Nick Kroll B, ASSSSCAT B. Same shots as the files they replace.",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 23,
+		"ready_count": 0
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw-second-copy_07035.jpg",
+			"relative_path": "conan-obrien-sxsw-second-copy_07035.jpg",
+			"asset_id": "7c2fd874e21ff9f6bbde3432e65331e5",
+			"sha256": "2fe064e1b06596c038ac42b193218e6647050f776bb2986155ff726645cd60a0",
+			"file_size": 17021496,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "1000",
+					"Focal length": "180 mm",
+					"Captured": "2024:03:09 16:12:41"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07035. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_2fe064e1.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_2fe064e1.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "Jay-dixit 2024-03-09 SXSW Conan Nick-Kroll Office-Space 07035.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_2fe064e1"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_2fe064e1.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien speaking at South by Southwest 2024",
+					"public_id": "highlights/unidentified-person_event_2024_2fe064e1"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:Jay-dixit 2024-03-09 SXSW Conan Nick-Kroll Office-Space 07035.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:Jay-dixit_2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_07035.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jay-dixit_2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_07035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "790a73bfd2479951dde1b6c829b73483921774ce",
+						"timestamp": "2024-03-11T02:31:52Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:Jay-dixit 2024-03-09 SXSW Conan Nick-Kroll Office-Space 07035.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:Jay-dixit_2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_07035.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Jay-dixit_2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_07035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "5b414b52211aeff90b6126c02d2dd69b7bfeb4f9",
+					"timestamp": "2027-01-02T06:22:03Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:22:05.065Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "a4558853-a11f-4601-9aaa-a284d8543767"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_06748.jpg",
+			"relative_path": "conan-obrien-sxsw_06748.jpg",
+			"asset_id": "86ac96edf3a77d4a7e11a38d8ee1efd2",
+			"sha256": "0b4bd1b06638f24c562ed23cfde57bc85e26ca7685747db14651fe957e25f785",
+			"file_size": 15803752,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "640",
+					"Focal length": "172 mm",
+					"Captured": "2024:03:09 15:37:26"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06748. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_0b4bd1b0.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_0b4bd1b0.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06748.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_0b4bd1b0"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_0b4bd1b0.jpg",
+					"size": "portrait",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_0b4bd1b0"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06748.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06748.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "45cfdcd57108ceabcb4d257a8889592069ce2fab",
+						"timestamp": "2024-03-11T03:04:49Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06748.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06748.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "4af9eec66bf5a844817b655255e9ee18183ae31a",
+					"timestamp": "2027-01-02T06:22:16Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:22:17.436Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "fa7ae3cc-f6dd-42e5-9ab2-6e642f60de32"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_07215.jpg",
+			"relative_path": "conan-obrien-sxsw_07215.jpg",
+			"asset_id": "1b68e83c6ae1a8a241091efade10f35a",
+			"sha256": "81cfdacbeeb4de7da4fe1bd2a9169c889ebb899e3e1ab7f2b66525b2441fcae8",
+			"file_size": 15863511,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.2",
+					"ISO": "400",
+					"Focal length": "131 mm",
+					"Captured": "2024:03:09 16:31:02"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07215. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_81cfdacb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_81cfdacb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07215.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_81cfdacb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_81cfdacb.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_81cfdacb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07215.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07215.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "70ff4eb8e9c9f8c37407a12a31cd5a04bd4cc406",
+						"timestamp": "2024-03-11T03:16:16Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 07215.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07215.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_07215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f52c234d46cb53a02d6c066f12af6f748068a2e9",
+					"timestamp": "2027-01-02T06:22:24Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:22:26.454Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "99a7ab2e-108b-4e38-82ed-e8c518b45a32"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_07235.jpg",
+			"relative_path": "conan-obrien-sxsw_07235.jpg",
+			"asset_id": "8f359bb422d865327618bde3e718415e",
+			"sha256": "f48ed929618d15a6811dc05cd28a3b0d54b17b19dab70f6a6f7ee2d1b4a74f0a",
+			"file_size": 18367107,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4.5",
+					"ISO": "640",
+					"Focal length": "89 mm",
+					"Captured": "2024:03:09 16:31:14"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07235. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_f48ed929.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_f48ed929.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space1.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_f48ed929"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_f48ed929.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_f48ed929"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space1.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space1.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "db262bdaa4c064245f4b193215cdaf77addce5bb",
+						"timestamp": "2024-03-11T03:23:43Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space1.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space1.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "cd347df1512d740144d07bffde68a6c0756afea4",
+					"timestamp": "2027-01-02T06:22:37Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:22:38.594Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "6a72e099-b976-4817-a61f-76277944ebea"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_07245.jpg",
+			"relative_path": "conan-obrien-sxsw_07245.jpg",
+			"asset_id": "66bdd798e3eb6656aa57c01b54155ef2",
+			"sha256": "4eb35aeb5a20a34163667111f23f38b543e8520f825c233ef351e73b2c5b62ab",
+			"file_size": 18527425,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4.5",
+					"ISO": "640",
+					"Focal length": "89 mm",
+					"Captured": "2024:03:09 16:31:18"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07245. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_4eb35aeb.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_4eb35aeb.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space2.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_4eb35aeb"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_4eb35aeb.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_4eb35aeb"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space2.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space2.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "68627d7258019204219704a4760bebaddce50fa3",
+						"timestamp": "2024-03-11T03:23:54Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space2.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space2.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "9e626f529cc6b0a37619136e8ff248119e17b578",
+					"timestamp": "2027-01-02T06:23:04Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:23:05.907Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "16384cdd-9555-48e3-adb5-e73ecf2739c6"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_07247.jpg",
+			"relative_path": "conan-obrien-sxsw_07247.jpg",
+			"asset_id": "1437940d98c9f18bb182c91aef1d8995",
+			"sha256": "61b81e06ecd3f69822229c6d9cff2e329399c5662ae5fd182901f737e011409b",
+			"file_size": 18633313,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4.5",
+					"ISO": "640",
+					"Focal length": "89 mm",
+					"Captured": "2024:03:09 16:31:18"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07247. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_61b81e06.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_61b81e06.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space3.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_61b81e06"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_61b81e06.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_61b81e06"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space3.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space3.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "6536f1c6a3d69e48a1bdaa47895abe432a08a2b7",
+						"timestamp": "2024-03-11T03:24:06Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space3.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space3.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "32f69a727b87f3715d6d417b5a3fdabc0e979148",
+					"timestamp": "2027-01-02T06:23:17Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:23:19.064Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "71ba26b5-3663-4c89-ba56-dadd3e98dc46"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/conan-obrien-sxsw_07249.jpg",
+			"relative_path": "conan-obrien-sxsw_07249.jpg",
+			"asset_id": "3180565bb95a592e8d2e667744c329df",
+			"sha256": "a54586d30e66f01d387f5bd9e3754299582360c58d9ee8d499ab802ebd1b75b8",
+			"file_size": 18380963,
+			"metadata": {
+				"people": [
+					"Conan O'Brien"
+				],
+				"title": "Conan O'Brien at South by Southwest in Austin in 2024",
+				"caption": "Conan O'Brien at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2024",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4.5",
+					"ISO": "640",
+					"Focal length": "89 mm",
+					"Captured": "2024:03:09 16:31:19"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07249. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_a54586d3.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_a54586d3.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space4.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Conan O'Brien at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_a54586d3"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_a54586d3.jpg",
+					"size": "landscape",
+					"caption": "Conan O'Brien at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_a54586d3"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space4.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space4.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "1e8bf4a959817b97969b1fa516dc97d30a40181f",
+						"timestamp": "2024-03-11T03:24:16Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space4.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space4.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "8d032cbc44e2378fdd6376e7f6a1e10422ddd3c0",
+					"timestamp": "2027-01-02T06:23:29Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:23:30.538Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "bb02e7cc-f436-4a73-a2a6-9ee1020f1c6e"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/nick-kroll-sxsw_06577.jpg",
+			"relative_path": "nick-kroll-sxsw_06577.jpg",
+			"asset_id": "3a2bc89ec6c0ea11afcb3db48c897b99",
+			"sha256": "5b7133752c3cbc513c001f0f6266b40393af7cebcd04b3ffd68db400417a35c7",
+			"file_size": 16826307,
+			"metadata": {
+				"people": [
+					"Nick Kroll"
+				],
+				"title": "Nick Kroll at South by Southwest in Austin in 2024",
+				"caption": "Nick Kroll at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/2.8",
+					"ISO": "200",
+					"Focal length": "138 mm",
+					"Captured": "2024:03:09 15:34:08"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06577. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_5b713375.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_5b713375.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06577.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Nick Kroll at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_5b713375"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_5b713375.jpg",
+					"size": "portrait",
+					"caption": "Nick Kroll at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_5b713375"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06577.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06577.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "eef471fcebceef61b224183c723aa2f1d452c1ea",
+						"timestamp": "2024-03-11T03:01:53Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06577.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06577.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "2fd9738e2820657918f4a80c72418bc19b5e8eda",
+					"timestamp": "2027-01-02T06:23:41Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:23:43.133Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "b31e21e1-13ef-482b-9919-13b75d86093f"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/nick-kroll-sxsw_06597.jpg",
+			"relative_path": "nick-kroll-sxsw_06597.jpg",
+			"asset_id": "8b8a71b0b94015c1bfa9e69655588831",
+			"sha256": "e25f2b24fd9feef027a298862d5582b6ad7a9ee99b3ab02acf5994e0e15df8a8",
+			"file_size": 15329842,
+			"metadata": {
+				"people": [
+					"Nick Kroll"
+				],
+				"title": "Nick Kroll at South by Southwest in Austin in 2024",
+				"caption": "Nick Kroll at South by Southwest in Austin in 2024.",
+				"event": "South by Southwest",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/200 s",
+					"Aperture": "f/3.5",
+					"ISO": "320",
+					"Focal length": "129 mm",
+					"Captured": "2024:03:09 15:34:40"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 06597. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_e25f2b24.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_e25f2b24.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06597.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=Nick Kroll at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_e25f2b24"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_e25f2b24.jpg",
+					"size": "landscape",
+					"caption": "Nick Kroll at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_e25f2b24"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06597.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06597.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06597.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "233fd5832f68dcf53323a1662764547c5be11ee7",
+						"timestamp": "2024-03-11T03:02:24Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW Conan Nick-Kroll Office-Space events 06597.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06597.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/2024-03-09_SXSW_Conan_Nick-Kroll_Office-Space_events_06597.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "7cefe3222029d2400c389c914112c164cc4ba598",
+					"timestamp": "2027-01-02T06:23:55Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:23:56.777Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "3e8bbeed-3ee3-4da4-ae0c-3d280eb05934"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07496.jpg",
+			"relative_path": "ucb-asssscat_07496.jpg",
+			"asset_id": "41750b7353d2c5321047c2af4f622ac4",
+			"sha256": "08ae198c58789ea9619fa9824926f8e9614b9c0c3c48856190bb41b27c7f459c",
+			"file_size": 12004964,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "1250",
+					"Focal length": "124 mm",
+					"Captured": "2024:03:09 21:10:33"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07496. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_08ae198c.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_08ae198c.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 1.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_08ae198c"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_08ae198c.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_08ae198c"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 1.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_1.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-09_SXSW_UCB_ASSSSCAT_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "22c1977151f9f76f9c0b23f88caf362601698100",
+						"timestamp": "2024-03-11T04:07:16Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 1.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_1.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/2024-03-09_SXSW_UCB_ASSSSCAT_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "d793b462b09d01a8d8da8b3bcf1366ea561457c1",
+					"timestamp": "2027-01-02T06:24:05Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:24:06.934Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "11a2320e-f11e-41a5-ae9a-03b7401a11bc"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07521.jpg",
+			"relative_path": "ucb-asssscat_07521.jpg",
+			"asset_id": "cd1b4f317b09781a372cd0ad8b9cf909",
+			"sha256": "ef7a7ce61b07f1c40b07a8525b38b1ea61a92b5d811bf30b1ccfa76fe2512df1",
+			"file_size": 7248081,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/2.8",
+					"ISO": "500",
+					"Focal length": "160 mm",
+					"Captured": "2024:03:09 21:11:59"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07521. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_ef7a7ce6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_ef7a7ce6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 5.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_ef7a7ce6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_ef7a7ce6.jpg",
+					"size": "landscape",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_ef7a7ce6"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 5.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_5.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/2024-03-09_SXSW_UCB_ASSSSCAT_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "c0a7ee56a964e649aae725dbdd99417b3d9fc7e7",
+						"timestamp": "2024-03-11T04:07:47Z",
+						"width": 6000,
+						"height": 4000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 5.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_5.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/2024-03-09_SXSW_UCB_ASSSSCAT_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "c15ba04dc8fab79dcdadfc337f16905e1672b3cc",
+					"timestamp": "2027-01-02T06:24:13Z",
+					"width": 6000,
+					"height": 4000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:24:14.852Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 6000,
+				"height": 4000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "d13822b1-5b9d-40f5-9595-bb41bbab1942"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07599.jpg",
+			"relative_path": "ucb-asssscat_07599.jpg",
+			"asset_id": "586c4b90033e5af59bf14f07bbf2bed8",
+			"sha256": "7cb3154d4f58560b3b7d0efea7d9599a15c79bfaee310ed096acf3a19544baa1",
+			"file_size": 12434219,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "1600",
+					"Focal length": "139 mm",
+					"Captured": "2024:03:09 21:19:43"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07599. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_7cb3154d.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_7cb3154d.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 9.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_7cb3154d"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_7cb3154d.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_7cb3154d"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 9.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_9.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024-03-09_SXSW_UCB_ASSSSCAT_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "c3d61cbf08f57251cf9b3b3c07696af8d557e75b",
+						"timestamp": "2024-03-11T04:08:18Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 9.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_9.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/2024-03-09_SXSW_UCB_ASSSSCAT_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "6dfde6c6c88e04c965bbb309c8ddfd0ae5960b64",
+					"timestamp": "2027-01-02T06:24:21Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:24:23.365Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "520281eb-3b04-4c3f-b2ec-da29f0f5ff7f"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07603.jpg",
+			"relative_path": "ucb-asssscat_07603.jpg",
+			"asset_id": "6abb53b39af02c13507c4b67b226fba8",
+			"sha256": "5ceea739fdf06c5c0e14d69b76474b12c48f08d3e150f8bdb9f31d8e4138a1d2",
+			"file_size": 13764529,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "2000",
+					"Focal length": "139 mm",
+					"Captured": "2024:03:09 21:19:48"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07603. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_5ceea739.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_5ceea739.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 11.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_5ceea739"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_5ceea739.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_5ceea739"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 11.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_11.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2024-03-09_SXSW_UCB_ASSSSCAT_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "1bcfcbe723b051b6a907e32626eb26b73170efea",
+						"timestamp": "2024-03-11T04:08:35Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 11.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_11.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/2024-03-09_SXSW_UCB_ASSSSCAT_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "3669c23955fa25e7654f4132530fac606648a5be",
+					"timestamp": "2027-01-02T06:24:29Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:24:31.458Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "07026d5e-d205-4aeb-b5ea-5b34c49fc33c"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07605.jpg",
+			"relative_path": "ucb-asssscat_07605.jpg",
+			"asset_id": "3f2794ba23b2bda6ed1df4e18a6a606a",
+			"sha256": "b43439f8effaa03585a7fb8235eef01366b5bba2cffcf8befe5cc74d5f11a159",
+			"file_size": 11775265,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "2000",
+					"Focal length": "139 mm",
+					"Captured": "2024:03:09 21:19:50"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07605. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_b43439f8.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_b43439f8.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 12.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_b43439f8"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_b43439f8.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_b43439f8"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 12.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_12.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2024-03-09_SXSW_UCB_ASSSSCAT_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "4f817ea49c404705d75656957f2d2cc77f089d6e",
+						"timestamp": "2024-03-11T04:08:43Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 12.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_12.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/2024-03-09_SXSW_UCB_ASSSSCAT_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "2c5dd74930fbb6793be6fc62b25d6d4ce3243b5f",
+					"timestamp": "2027-01-02T06:24:57Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:24:59.296Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "846ca91c-7c8a-46af-bdc4-4d7c1687708b"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07665.jpg",
+			"relative_path": "ucb-asssscat_07665.jpg",
+			"asset_id": "5c63e20a49e0b5115da14b94b0cf7116",
+			"sha256": "27c696e6c15dd82f6808986f2f6217f4571dc453fd46a9670c1900bb5160d24e",
+			"file_size": 11282761,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "1250",
+					"Focal length": "124 mm",
+					"Captured": "2024:03:09 21:37:28"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07665. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_27c696e6.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_27c696e6.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 14.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_27c696e6"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_27c696e6.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_27c696e6"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 14.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_14.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2024-03-09_SXSW_UCB_ASSSSCAT_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "022427f62ce0fc8d3c5bb27829e4f64781e9ff5f",
+						"timestamp": "2024-03-11T04:08:58Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 14.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_14.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2024-03-09_SXSW_UCB_ASSSSCAT_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "93e2c9c0958a6c8ff6e64381dc9c2cfc1b74e47d",
+					"timestamp": "2027-01-02T06:25:07Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:25:09.259Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "502bdd19-f48d-417c-bb42-c557b1108ef4"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07682.jpg",
+			"relative_path": "ucb-asssscat_07682.jpg",
+			"asset_id": "935a40f655177a42764573f965e4d186",
+			"sha256": "530d012e7f20fee548faef47e06521e779201c6c1f7483396c0396a55319ed8a",
+			"file_size": 9876894,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/4",
+					"ISO": "640",
+					"Focal length": "122 mm",
+					"Captured": "2024:03:09 21:42:27"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07682. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_530d012e.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_530d012e.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 16.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_530d012e"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_530d012e.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_530d012e"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 16.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_16.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2024-03-09_SXSW_UCB_ASSSSCAT_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "75b783788b8186be1a1a287239381920d63be156",
+						"timestamp": "2024-03-11T04:09:14Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 16.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_16.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2024-03-09_SXSW_UCB_ASSSSCAT_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "a3dfe02d85a3f2f3c4e489333a2ac0f9770fbf5d",
+					"timestamp": "2027-01-02T06:25:16Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:25:17.481Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "9b943dd6-a2b7-498a-813f-aa2b2707b8bc"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07713.jpg",
+			"relative_path": "ucb-asssscat_07713.jpg",
+			"asset_id": "12a973144d650eb6793f4de819966c3e",
+			"sha256": "14b2ffa779357cca5e542e0afa7296de82c179c0e51fa9ba86809c1d541b0268",
+			"file_size": 8904624,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "1600",
+					"Focal length": "81 mm",
+					"Captured": "2024:03:09 21:47:01"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07713. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_14b2ffa7.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_14b2ffa7.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 18.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_14b2ffa7"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_14b2ffa7.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_14b2ffa7"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 18.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_18.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/2024-03-09_SXSW_UCB_ASSSSCAT_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "72d00c0e86d20289b5c03eb5038325a8c7d586dc",
+						"timestamp": "2024-03-11T04:09:29Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 18.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_18.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/2024-03-09_SXSW_UCB_ASSSSCAT_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "0ef89d0781b0ac61f264a2583484fbb50c8febec",
+					"timestamp": "2027-01-02T06:25:22Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:25:24.008Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e70c61f0-66a3-49d7-8f18-213c311c50ee"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07754.jpg",
+			"relative_path": "ucb-asssscat_07754.jpg",
+			"asset_id": "cddac421c03a2cdf5bcbf2f871e8527e",
+			"sha256": "6165c2658cbeb34699691265002261867ce548d019bded45d5b9ae7510f36790",
+			"file_size": 11930565,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "2000",
+					"Focal length": "81 mm",
+					"Captured": "2024:03:09 21:48:43"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07754. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_6165c265.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_6165c265.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 20.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_6165c265"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_6165c265.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_6165c265"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 20.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_20.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2024-03-09_SXSW_UCB_ASSSSCAT_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "d73f6db57386bc25f22cd7fba5b0a40789e2d025",
+						"timestamp": "2024-03-11T04:09:46Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 20.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_20.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2024-03-09_SXSW_UCB_ASSSSCAT_20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "a8a7f3898ef28951b6859f443d02f4d10ab89dab",
+					"timestamp": "2027-01-02T06:25:33Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:25:35.380Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "81a591d0-1d71-4457-a10c-e8d579e63ad8"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07755.jpg",
+			"relative_path": "ucb-asssscat_07755.jpg",
+			"asset_id": "96693884c5ad689cb4d181ceca4b5f39",
+			"sha256": "407f4e26d0094b8ac703f684d066469810720c9c1906537226dff82d452455d4",
+			"file_size": 12005422,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "2500",
+					"Focal length": "78 mm",
+					"Captured": "2024:03:09 21:48:43"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07755. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_407f4e26.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_407f4e26.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 21.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_407f4e26"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_407f4e26.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_407f4e26"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 21.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_21.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-03-09_SXSW_UCB_ASSSSCAT_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "6a8e1387e9d4f9c58c415b48e15e93427418494f",
+						"timestamp": "2024-03-11T04:09:54Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 21.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_21.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/2024-03-09_SXSW_UCB_ASSSSCAT_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "99fc4142c80fff940e3a4b9a1a53bcd6d350ceb0",
+					"timestamp": "2027-01-02T06:25:41Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:25:42.898Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "f4610d52-6c1e-4a01-a1be-19b5b6467d2e"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07758.jpg",
+			"relative_path": "ucb-asssscat_07758.jpg",
+			"asset_id": "bc9bc4ae2c7bff26503fc2394326beee",
+			"sha256": "bbd6edb1dee98e9465d2c6db2788099f35c918fafb4527d39d081c2997fd144c",
+			"file_size": 12073291,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "2000",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 21:48:44"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07758. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_bbd6edb1.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_bbd6edb1.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 22.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_bbd6edb1"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_bbd6edb1.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_bbd6edb1"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 22.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_22.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/2024-03-09_SXSW_UCB_ASSSSCAT_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "e03d8cf8b9c73ae2cee1d936083c4860887304e0",
+						"timestamp": "2024-03-11T04:10:02Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 22.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_22.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/2024-03-09_SXSW_UCB_ASSSSCAT_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "750348394e2b937d64d2b78745615fa3655c6fa2",
+					"timestamp": "2027-01-02T06:25:50Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:26:21.971Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "55c56f0b-4699-4d0b-b10e-c7df0b6816b0"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07771.jpg",
+			"relative_path": "ucb-asssscat_07771.jpg",
+			"asset_id": "796d30bb2b9ea8379f20078e48642e09",
+			"sha256": "91abe58574a0ec01ee5090d9780f8fcf9355655f10fa9924d8c4475a15b3776b",
+			"file_size": 13803709,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "4000",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 21:48:49"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07771. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_91abe585.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_91abe585.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 23.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_91abe585"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_91abe585.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_91abe585"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 23.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_23.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2024-03-09_SXSW_UCB_ASSSSCAT_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "dca8c5973164eb6bd2f1e13976afaa83f0527624",
+						"timestamp": "2024-03-11T04:10:11Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 23.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_23.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/2024-03-09_SXSW_UCB_ASSSSCAT_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "ec9b362952c10b40c6c16a42aeb7728127604971",
+					"timestamp": "2027-01-02T06:26:29Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:26:31.718Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "724838ae-3868-495d-bfa7-be703bda6ea8"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07773.jpg",
+			"relative_path": "ucb-asssscat_07773.jpg",
+			"asset_id": "6bc01df854a8ad89ee22c290dbf56e3f",
+			"sha256": "19d9a34acf1d1317b2af1d926f3cc5382d38ae93af4b69d5dd3208554fd48cec",
+			"file_size": 14231934,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "4000",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 21:48:49"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07773. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_19d9a34a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_19d9a34a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 24.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_19d9a34a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_19d9a34a.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_19d9a34a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 24.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_24.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/2024-03-09_SXSW_UCB_ASSSSCAT_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "fd05bf95565656ab250a6dffcd2ba11e2385207b",
+						"timestamp": "2024-03-11T04:10:20Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 24.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_24.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/2024-03-09_SXSW_UCB_ASSSSCAT_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "213ef22ac2d44cf8854826d202652ae741aadd73",
+					"timestamp": "2027-01-02T06:26:43Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:26:45.715Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "48099522-a3d2-49d8-ae7d-b427cc45504d"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2026-12-31_color-corrections/january-2/sxsw-rest/ucb-asssscat_07777.jpg",
+			"relative_path": "ucb-asssscat_07777.jpg",
+			"asset_id": "8574db626feedc3abd851b276bb9f24e",
+			"sha256": "45cd89b1844ea9c5f18ab25c373ea61779a7d0d6cd6ec28f84495e1076f3f73b",
+			"file_size": 13242538,
+			"metadata": {
+				"people": [
+					"ASSSSCAT cast member"
+				],
+				"title": "ASSSSCAT at South by Southwest in Austin in 2024",
+				"caption": "ASSSSCAT at South by Southwest in Austin in 2024.",
+				"event": "ASSSSCAT at SXSW",
+				"keywords": [
+					"SXSW",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-03-09",
+				"event_date": "2024-03-09",
+				"date": "2024-03-09",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/5",
+					"ISO": "2500",
+					"Focal length": "70 mm",
+					"Captured": "2024:03:09 21:48:50"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 07777. Color correction only. Same photo and framing."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_45cd89b1.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_45cd89b1.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "2024-03-09 SXSW UCB ASSSSCAT 25.jpg",
+					"replacement_comment": "Color correction: more natural skin tones",
+					"categories": [
+						"Photographs by Jay Dixit"
+					],
+					"license": "{{Cc-by-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits SXSW 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=ASSSSCAT at South by Southwest in Austin in 2024.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-03-09\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{Cc-by-4.0}}\n\n{{WikiPortraits SXSW 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_45cd89b1"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_45cd89b1.jpg",
+					"size": "portrait",
+					"caption": "ASSSSCAT at South by Southwest in Austin in 2024",
+					"public_id": "highlights/unidentified-person_event_2024_45cd89b1"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:2024-03-09 SXSW UCB ASSSSCAT 25.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_25.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2024-03-09_SXSW_UCB_ASSSSCAT_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "cd9e433dd3c4ae78398426ffffbb4b296b9917f0",
+						"timestamp": "2024-03-11T04:10:28Z",
+						"width": 4000,
+						"height": 6000,
+						"user": "Jaydixit"
+					},
+					"title": "File:2024-03-09 SXSW UCB ASSSSCAT 25.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:2024-03-09_SXSW_UCB_ASSSSCAT_25.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/2024-03-09_SXSW_UCB_ASSSSCAT_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "8cc73ebe790950691f8e842bd9e11f7b176fec7b",
+					"timestamp": "2027-01-02T06:26:52Z",
+					"width": 4000,
+					"height": 6000,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T06:26:54.450Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 4000,
+				"height": 6000,
+				"long_edge": 6000,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "e1654b64-dc75-494c-ba88-55a044e1731f"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:21:49.969Z",
+				"completed_at": "2027-01-02T06:21:52.749Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:21:52.751Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:21:52.751Z",
+				"completed_at": "2027-01-02T06:26:54.461Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:26:54.463Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:26:54.464Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:26:54.464Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T06:26:54.465Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:26:54.465Z",
+				"completed_at": "2027-01-02T06:29:04.743Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T06:29:04.751Z",
+				"completed_at": "2027-01-02T06:29:05.551Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T06:29:05.552Z"
+}
