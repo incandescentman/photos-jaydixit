@@ -30,6 +30,7 @@ Jay answered all of these on December 31. The color corrections haven’t starte
 - The site’s Gilroy photo doesn’t match the settings in Lightroom, which are pinker. Compare new versions with the file on the site.
 - Draining the purple out of stage light leaves gray patches. On Gilroy, moving Magenta Hue toward red first kept her skin a natural color.
 - Lightroom can fail to reopen if it’s launched right after it quits. Check that the catalog window is open before running a script. Don’t send a quit command when Lightroom is already closed.
+- On phones, the homepage cut off Ana de Armas’s face in her photo with Sydney Sweeney. ~wall-feature~ switches to a 3:2 frame there, so a vertical photo also needs ~wall-portrait-feature~. Added it. The computer layout is unchanged. Not pushed yet.
 - The Commons uploader crashed once in Pywikibot partway through the Conan set. Running the same plan again uploaded only the files that were left.
 
 * 2027-01-02 — Scarlett Johansson on the site and nine Commons uploads
