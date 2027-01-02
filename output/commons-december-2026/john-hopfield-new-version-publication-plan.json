@@ -1,0 +1,309 @@
+{
+	"manifest_version": 1,
+	"generated_at": "2027-01-02T03:57:24.237Z",
+	"approved_at": "2027-01-02T03:57:36.856372Z",
+	"approval_note": "Jay, January 1, 2027, on the comparison page: \"E. Softer purple\"",
+	"batch": {
+		"source_root": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections",
+		"gallery": "unused",
+		"inventory_path": "/Users/jay/Dropbox/roam/photography/20260823235900-celebrity-photograph-inventory.org",
+		"required_fields": [
+			"title",
+			"caption",
+			"keywords",
+			"people",
+			"event"
+		],
+		"photo_count": 2,
+		"ready_count": 2
+	},
+	"photos": [
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections/john-hopfield_nobel-lecture_2024_00491.jpg",
+			"relative_path": "john-hopfield_nobel-lecture_2024_00491.jpg",
+			"asset_id": "af5f11026f0b8c6b4fdf55f4baef3448",
+			"sha256": "313c8c2ad23eec0bd80e1dfff62d876cfe26e6f14bd32b70eac2471f92267cdd",
+			"file_size": 13150843,
+			"metadata": {
+				"people": [
+					"John Hopfield"
+				],
+				"title": "John Hopfield at the 2024 Nobel Lectures",
+				"caption": "John Hopfield at the 2024 Nobel Lectures for Physics, Chemistry, and Economic Sciences, taking place at Stockholm University.",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"John Hopfield",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "2500",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 03:38:05"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": false,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00491. Purple Saturation -40, Magenta Saturation -35. Same framing and size as before."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_313c8c2a.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_313c8c2a.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "John Hopfield at the 2024 Nobel Lectures 5.jpg",
+					"replacement_comment": "Less purple stage light on his face",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"John Hopfield",
+						"WikiPortraits at 2024 Nobel Prizes"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "{{WikiPortraits Nobel 2024}}",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=John Hopfield at the 2024 Nobel Lectures for Physics, Chemistry, and Economic Sciences, taking place at Stockholm University.}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits Nobel 2024}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:John Hopfield]]\n[[Category:WikiPortraits at 2024 Nobel Prizes]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_313c8c2a"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_313c8c2a.jpg",
+					"size": "landscape",
+					"caption": "John Hopfield at the 2024 Nobel Lectures",
+					"public_id": "highlights/unidentified-person_event_2024_313c8c2a"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:John Hopfield at the 2024 Nobel Lectures 5.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:John_Hopfield_at_the_2024_Nobel_Lectures_5.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/John_Hopfield_at_the_2024_Nobel_Lectures_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "aa0c583dcaf554851004cc6689cc73a38a4376d8",
+						"timestamp": "2024-12-12T00:53:01Z",
+						"width": 5823,
+						"height": 3882,
+						"user": "Jaydixit"
+					},
+					"title": "File:John Hopfield at the 2024 Nobel Lectures 5.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:John_Hopfield_at_the_2024_Nobel_Lectures_5.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/John_Hopfield_at_the_2024_Nobel_Lectures_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "f1a2b6de49171c789167d2e64b8967599d585918",
+					"timestamp": "2027-01-02T03:58:24Z",
+					"width": 5823,
+					"height": 3882,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T03:58:25.869Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 5823,
+				"height": 3882,
+				"long_edge": 5823,
+				"acknowledgment_required": false,
+				"acknowledged": false,
+				"warning": null
+			},
+			"inventory_id": "fabe085f-4f2f-4108-aeea-5c8876cf89b0"
+		},
+		{
+			"source": "/Volumes/Pantheon/lightroom/lightroom-exports/2027-01-01_color-corrections/john-hopfield_nobel-lecture_2024_portrait_00491.jpg",
+			"relative_path": "john-hopfield_nobel-lecture_2024_portrait_00491.jpg",
+			"asset_id": "1a9e45943aeeae43f9bfeff743c614cd",
+			"sha256": "20aa2259e079e1d0e15d0b721157558a10c10aa8c4af6609af7256c12883bda2",
+			"file_size": 3929525,
+			"metadata": {
+				"people": [
+					"John Hopfield"
+				],
+				"title": "John Hopfield at the 2024 Nobel Lectures",
+				"caption": "John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm",
+				"event": "2024 Nobel Lectures",
+				"keywords": [
+					"John Hopfield",
+					"Nobel Prize",
+					"2024"
+				],
+				"city": "",
+				"state": "",
+				"country": "",
+				"creator": [
+					"Jay Dixit"
+				],
+				"credit": "",
+				"rights": "Jay Dixit 2021. All rights reserved.",
+				"capture_date": "2024-12-08",
+				"event_date": "2024-12-08",
+				"date": "2024-12-08",
+				"camera": {
+					"Camera": "SONY ILCE-7M3",
+					"Lens": "E 70-180mm F2.8 A056",
+					"Exposure": "1/250 s",
+					"Aperture": "f/3.5",
+					"ISO": "2500",
+					"Focal length": "180 mm",
+					"Captured": "2024:12:08 03:38:05"
+				}
+			},
+			"review": {
+				"approved": true,
+				"commons_small_image_acknowledged": true,
+				"quality": "unreviewed",
+				"favorite": false,
+				"event_date_approved": true,
+				"identity_notes": [],
+				"unidentified_people": [],
+				"publication_notes": "Original frame 00491. Purple Saturation -40, Magenta Saturation -35. Same crop as the published portrait, at 2345x2931 instead of 1080x1350."
+			},
+			"issues": [],
+			"destinations": {
+				"portfolio": {
+					"enabled": false,
+					"delivery": "cloudinary",
+					"gallery": "unused",
+					"filename": "unidentified-person_event_2024_20aa2259.jpg",
+					"path": "/Users/jay/Dropbox/github/photos-jaydixit/src/gallery/photos/unused/unidentified-person_event_2024_20aa2259.jpg"
+				},
+				"commons": {
+					"enabled": true,
+					"mode": "new-version",
+					"filename": "John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm.jpg",
+					"replacement_comment": "Less purple stage light on his face, higher resolution",
+					"categories": [
+						"Photographs by Jay Dixit",
+						"Physicists from the United States"
+					],
+					"license": "{{self|cc-by-sa-4.0}}",
+					"campaign_wikitext": "",
+					"gallery_urls": [],
+					"description": "== {{int:filedesc}} ==\n{{Information\n|Description={{en|1=John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm}}\n|Source={{Own}}\n|Author=[[User:Jaydixit|Jay Dixit]]\n|Date=2024-12-08\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-4.0}}\n\n{{WikiPortraits}}\n\n[[Category:Photographs by Jay Dixit]]\n[[Category:Physicists from the United States]]\n"
+				},
+				"cloudinary": {
+					"enabled": false,
+					"derive_public_id_from_portfolio": true,
+					"public_id": "photos/unused/unidentified-person_event_2024_20aa2259"
+				},
+				"homepage": {
+					"enabled": false,
+					"derive_filename_from_portfolio": true,
+					"filename": "unidentified-person_event_2024_20aa2259.jpg",
+					"size": "portrait",
+					"caption": "John Hopfield at the 2024 Nobel Lectures",
+					"public_id": "highlights/unidentified-person_event_2024_20aa2259"
+				}
+			},
+			"receipts": {
+				"commons": {
+					"status": "replaced-with-new-version",
+					"previous": {
+						"title": "File:John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm.jpg",
+						"page_url": "https://commons.wikimedia.org/wiki/File:John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg",
+						"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+						"sha1": "f157f7985793a0daddda7553fa582e378e0b9518",
+						"timestamp": "2025-11-14T06:01:44Z",
+						"width": 1080,
+						"height": 1350,
+						"user": "Jaydixit"
+					},
+					"title": "File:John J. Hopfield delivering his lecture at the 2024 Nobel Prize Lectures in Stockholm.jpg",
+					"page_url": "https://commons.wikimedia.org/wiki/File:John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg",
+					"image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/John_J._Hopfield_delivering_his_lecture_at_the_2024_Nobel_Prize_Lectures_in_Stockholm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+					"sha1": "9f96b9d08ec4e8ae9de1633bb23bd90e00ee7985",
+					"timestamp": "2027-01-02T03:58:36Z",
+					"width": 2345,
+					"height": 2931,
+					"user": "Jaydixit",
+					"verified_at": "2027-01-02T03:58:37.729Z"
+				}
+			},
+			"commons_size_review": {
+				"width": 2345,
+				"height": 2931,
+				"long_edge": 2931,
+				"acknowledgment_required": true,
+				"acknowledged": false,
+				"warning": "Long edge is 3,000 pixels or less. Check Resize to Fit; a small crop may be intentional. Explicit acknowledgment is required before upload."
+			},
+			"inventory_id": "4c250c9d-77f8-4c10-a981-4161e8a9b947"
+		}
+	],
+	"execution": {
+		"phases": {
+			"preflight": {
+				"status": "complete",
+				"started_at": "2027-01-02T03:58:02.551Z",
+				"completed_at": "2027-01-02T03:58:03.566Z"
+			},
+			"portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T03:58:03.567Z"
+			},
+			"commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T03:58:03.567Z",
+				"completed_at": "2027-01-02T03:58:37.732Z"
+			},
+			"cloudinary": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T03:58:37.732Z"
+			},
+			"remote-portfolio": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T03:58:37.733Z"
+			},
+			"homepage": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T03:58:37.733Z"
+			},
+			"commons-gallery": {
+				"status": "skipped",
+				"completed_at": "2027-01-02T03:58:37.734Z"
+			},
+			"inventory-commons": {
+				"status": "complete",
+				"started_at": "2027-01-02T03:58:37.734Z",
+				"completed_at": "2027-01-02T03:59:08.476Z"
+			},
+			"inventory-site": {
+				"status": "complete",
+				"started_at": "2027-01-02T03:59:08.480Z",
+				"completed_at": "2027-01-02T03:59:09.131Z"
+			}
+		},
+		"current_phase": null
+	},
+	"completed_at": "2027-01-02T03:59:09.132Z"
+}
